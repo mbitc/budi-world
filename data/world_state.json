@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179328,
-  "last_updated": "2026-11-28",
+  "cycle_id": 179329,
+  "last_updated": "2026-11-29",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.8,
+    "emotional_load": 0.7,
     "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_vauris_dechloris",
-      "chapter": "Budi liūdesys",
-      "character_id": "vauris",
-      "setting": "Senoji dechlorizacijos stotis, Budi pakraštys",
-      "text": "Po švininio atspalvio sukaustytu dangumi driekėsi surūdijusio geležies miestas. Sename dechlorizacijos bokšte Vaurio beprasmiškos dienos slinko lėtai, kaip rytais blėstantis rūkas. Buveinės viduryje visada šnypšdavo propano-azoto rūgšties židinys, slopinamai ramindamas praeities ilgesį."
+      "id": "fragment_pijus_16th_floor",
+      "chapter": "Šešioliktas Pijaus aukštas",
+      "character_id": "pijus",
+      "setting": "Viešbučio 16-as aukštas",
+      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
     },
-    "real_world_fact": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
-    "emotional_load": 0.8
+    "real_world_fact": "Alcaraz and Spain through to Davis Cup final after 2-0 win against Britain",
+    "emotional_load": 0.7
   },
   "characters": [
     {
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 90,
+        "fatigue": 92,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -158,7 +158,7 @@
       "archetype": "Aukštojo rango Majų administracijos vadovė",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 95,
+        "fatigue": 97,
         "isolation_index": 35,
         "obsession": "Aukštuomenės elegancija ir senų Žemės ryšių transformacija"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179324,
-      "fact": "Zelensky urges four-way peace talks with Russia, Europe and US 'as soon as possible'",
-      "fragment_id": "fragment_vauris_dechloris",
-      "summary": "### DIENOS ĮRAŠAS: ENTROPIJA IR KETURIŲ ŠALIŲ LINIJA\n\nSeni reliniai jungikliai Budi pakraštyje tądien traškėjo kitaip. 206-osios paralelės dumbležuose sintetinių vaivorykščių švies..."
-    },
-    {
       "cycle": 179325,
       "fact": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
       "fragment_id": "fragment_pijus_16th_floor",
@@ -265,6 +259,12 @@
       "fact": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
       "fragment_id": "fragment_vauris_dechloris",
       "summary": "### DIENOS ĮRAŠAS: ENTROPIJOS INDEKSAS 0.8 / LOKACIJA: BUDI / 206-OJI PARALELĖ\n\nPo švininio atspalvio sukaustytu dangumi driekėsi surūdijusio geležies miestas. Sename dechlorizacij..."
+    },
+    {
+      "cycle": 179329,
+      "fact": "Alcaraz and Spain through to Davis Cup final after 2-0 win against Britain",
+      "fragment_id": "fragment_pijus_16th_floor",
+      "summary": "Šešioliktas aukštas kvepėjo suodžiais, prarūgusiu linoleumu ir šalta celiulioze. Pijus tūnojo melsvame senuolių fotelyje, kojų pirštais remdamas skardines plokštes, ir stebėjo, kai..."
     }
   ]
 }
