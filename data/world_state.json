@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179329,
-  "last_updated": "2026-11-29",
+  "cycle_id": 179330,
+  "last_updated": "2026-11-30",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,8 +23,8 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.7,
-    "dominant_sentiment": "industrial_paranoia"
+    "emotional_load": 0.5,
+    "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
     "pulse": -0.3,
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_16th_floor",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio 16-as aukštas",
-      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
+      "id": "fragment_bauder_reception",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "Bauderio ir Ko. klientų priimamasis",
+      "text": "Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Vauris įžengė į Bauderio ir Ko. priimamąjį, kur smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija. Įsmukęs į minkštą krėslą su karštu šokoladu, iš pasąmonės išritino klausimą apie Marso bandzinų plantacijas."
     },
-    "real_world_fact": "Alcaraz and Spain through to Davis Cup final after 2-0 win against Britain",
-    "emotional_load": 0.7
+    "real_world_fact": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+    "emotional_load": 0.5
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179325,
-      "fact": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
-      "fragment_id": "fragment_pijus_16th_floor",
-      "summary": "Šešioliktame aukšte vandens lašas krito į emaliuotą kriauklę kas tiksliai 4,2 sekundės. Pijus patraukė ploną, alyvų aromato dūmą kvepiančią RIP cigaretę ir užpūtė į plazminio monit..."
-    },
-    {
       "cycle": 179326,
       "fact": "Macy’s Thanksgiving Day Parade postponed to Saturday due to expected bad weather",
       "fragment_id": "fragment_wau_ku_meeting",
@@ -265,6 +259,12 @@
       "fact": "Alcaraz and Spain through to Davis Cup final after 2-0 win against Britain",
       "fragment_id": "fragment_pijus_16th_floor",
       "summary": "Šešioliktas aukštas kvepėjo suodžiais, prarūgusiu linoleumu ir šalta celiulioze. Pijus tūnojo melsvame senuolių fotelyje, kojų pirštais remdamas skardines plokštes, ir stebėjo, kai..."
+    },
+    {
+      "cycle": 179330,
+      "fact": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+      "fragment_id": "fragment_bauder_reception",
+      "summary": "Bauderio ir Ko. priimamajame smėliavo plastiko plokštės. Saulės pluoštas, prasiskverbęs pro tonuotą polikarbonatą, virto melsvo barhato fantazija – sunkia, dirbtine, kaupiančia dul..."
     }
   ]
 }

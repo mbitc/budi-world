@@ -1006,3 +1006,26 @@ Pijus pabeldė nagu į stiklinį stalą. Tarakonas pajudėjo, palikdamas mikrosk
 
 ---
 
+## [ CIKLAS 179330 ] — 2026-11-30
+- **Faktas:** "Israel: Eisenkot, Netanyahu hold 'unity government' talks"
+- **Fragmentas:** Bauderio ir Ko. klientų priimamasis (`fragment_bauder_reception`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+Bauderio ir Ko. priimamajame smėliavo plastiko plokštės. Saulės pluoštas, prasiskverbęs pro tonuotą polikarbonatą, virto melsvo barhato fantazija – sunkia, dirbtine, kaupiančia dulkes ir drėgmę. Vauris įsmuko į minkštą krėslą, o jo elektrinio skuterio padangos dar vis garavo nuo purvinų 206-osios paralelės dumbležų. Ant stalo gulėjo karšto šokolado puodelis; skystis lėtai traukėsi plėvele, o indikatorius ant šoninio skydelio rodė 0.5 dalies miligrame – leistiną hormoninio disbalanso normą.
+
+– Vienybės vyriausybė, Vauri, – tarė Bauderis, pirštais bakstelėdamas į silicio tirpalo užpildymo sistemą. Jos relė subrazdėjo, praleisdama dozę į rezervuarą. – Eisenkotas su Netanjahu vėl derisi bunkeryje po C4 kvadratu. Senos taisyklės, naujos kėdės. Koalicijos protokolas reikalauja kompromiso, net jei azotas baigiasi abiejuose rezervuaruose.
+
+Vauris tylėjo. Jo izoliacijos indeksas siekė 85 punktus; protas tebekibirkščiavo propano-azoto rūgšties židinio liepsnomis iš senosios dechlorizacijos stoties, kur dulkės nusėsdavo ant nerūdijančio plieno svirčių. Jis pirštu palietė kišenėje gulintį portatyvą – celiuliozės ir metalo bloką, saugantį deimantinio laikotarpio prisiminimus. 
+
+Tuo tarpu per priimamojo garsiakalbį, sklandžiai persipindamas su *acid jazz* ritmu, skambėjo Garleto P. pranešimas. Senas Žemės makleris, tiesindamas kostiumo siūles pagal Marso laiką, stumdė Majų bandzinų plantacijų verslo planą poniai Wau Ku. Ponia Wau Ku, švelniai palietusi Garleto petį manikiūruotu pirštu, nusišypsojo raudonų plaukų aureolėje.
+
+– Kredite žetone vis dar yra vietos, Garletai, – jos balsas skambėjo kaip trintis tarp dviejų sausų frikcinių diskų. – Tačiau vienybės sutartis reikalauja 0.5 koeficiento nuolaidos biopradų stebėsenai. Jei Eisenkotas pasirašys, Marso stikliniai stogai privalės praleisti daugiau šviesos.
+
+16-ajame viešbučio aukšte Pijus tuo metu spoksojo į lubas. Spengianti tyla džiūvo kartu su vandens lašu kriauklėje. Šalia jo plazminio monitoriaus vienišas indiškas tarakonas nužygiavo tris centimetrus per betoninio tinko įtrūkimą ir sustojo. Pijus užtraukė lengvą RIP cigaretę su alyvų aromatu; dūmas akimirksniu nusėdo ant melsvo senuolių fotelio. Aja, užėmusi naujosios administratorės pareigas, tyliai įžengė su padėklu, nešdama triušio troškinį. Berėmiai akinukai slidžiai laikėsi ant nosies nugarėlės.
+
+– Ponia Wau Ku patvirtino dokumentus, – pranešė ji, žymėdamasi užrašinėje. – Tačiau sistema kvaksi. Marso C4 sektoriuje trūksta silicio. 
+
+Vauris Bauderiui nieko neatsakė. Jis gėrė karštą šokoladą, kurio tirštumas priminė tepalą, ir galvojo apie Marso bandzinųplantacijas, kurios augo raudoname smėlyje, kol virš jų, abejingas ir šaltas, svyravo Deimas. Pasaulis traškėjo per jungiklius, o biurokratiniai prietaisai tyliai matavo kiekvieno iš jų pulsą.
+
+---
+
