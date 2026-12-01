@@ -1029,3 +1029,28 @@ Vauris Bauderiui nieko neatsakė. Jis gėrė karštą šokoladą, kurio tirštum
 
 ---
 
+## [ CIKLAS 179331 ] — 2026-12-01
+- **Faktas:** "Anthropic's models uncover potential cybersecurity weakness"
+- **Fragmentas:** 206-oji paralelė link Askezi (`fragment_scooter_206`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Rėmas traškėjo po septynių dešimčių kilogramų svoriu, o pakojyje gulinti kuro talpa dundėjo į metalinį korpusą. Pakelėje pasimatė dumbležiai, dvokiantys išmatomis ir prasto kuro degėsiais, o viršuje žaižaravo sintetinės vaivorykštės. Skuterį perjungęs į auto pilotą, Vauris pasinėrė į ci-di grotuvo garsus. Mechaninės galvutės adata šokinėjo per subraižytą polikarbonatą, leidžianti monotonišką, nulinio dažnio dūzgimą. 
+
+Isoliacijos indeksas siekė 85 punktus. Vaurio pirštai, pripratę prie propano-azoto rūgšties židinio šnypštimo, nervingai spaudė gumines vairo rankenas. Skuteris riedėjo per 206-ąją paralelę, kurios dulkėtame asfaltas gulėjo išmesti pranešimai iš Anthropic tinklo mazgų. Centriniai serveriai fiksavo saugumo silpnumą: silicio matricos algoritmų lūžį, leidžiantį išoriniams skaitmeniniams parazitams įsiskverbti į vietinius biometrinius vartus. Žalsvas dangus mirgėjo nuo perkrovos.
+
+Tuo tarpu Bauderio ir Ko. klientų priimamajame kondicionierius vėsino orą iki nustatytų šešiolikos laipsnių. Bau (Bauderis), buvęs Marso C4 vadovas, stovėjo prie silicio tirpalo užpildymo sistemos ir stebėjo, kaip skaitiklis kalibruoja litrus. Jo nuovargis siekė šimtą procentų, bet IRC kanalas `#budi` dūzgė pranešimais apie sisteminius kodo plyšius.
+– Vėl tie pačios kilmės vėžiai, – murmėjo Bau, spausdamas klaviatūros mygtukus. – Kriptografinė sienelė praleidžia srautą kaip kiauras plastiko bakas.
+
+16-ajame viešbučio aukšte Pijus spoksojo į plazminį monitorių. Sienomis ropojantis vienišas indiškas tarakonas kirto ekrano rėmo liniją. Pijus patraukė RIP cigaretę, užpūsdamas melsvą alyvų aromato dūmą tiesiai į lango stiklą. Jo dinaminiame pulte degė įspėjimas: „Pažeidžiamumas aptiktas. Vartotojo tapatybės autentifikavimas anuliuotas.“ Šalia sėdinti Aja, vilkinti beremiais akinukais, kruopščiai įrašinėjo į užrašinę klaidų kodus, gurkšnodama karštą šokoladą iš keramikinio puodelio.
+
+– Administracijos serveriai lūžta, – pasakė ji, keldama akis į Pijujų.
+– Tegul lūžta, – atsakė Pijus, stebėdamas, kaip laša vanduo iš nesandaraus kriauklės čiaupo. – Tikrosios tapatybės niekas nebesaugo nuo Antrojo pasaulinio karo.
+
+Majų administracijos centre Garletas P., tikrindamas savo kostiumo siūlių tiesumą, guldė ant stalo dokumentų paketą poniai Wau Ku. Jo rankinis laikrodis rodė Marso laiką, o portatyve ausinėse grojo acid jazz. Wau Ku, paliesdama jo rankovę manikiūruotais pirštais, nusišypsojo per raudonų plaukų aureolę.
+
+– Žinių tinklai kritę, Garletai, – tarė ji ramiu balsu. – Bandzinų plantacijų C4 kvadrate registruojamas duomenų nutekėjimas. Silicio tirpalas baigiasi ne tik Vaurio stotyje.
+
+Skuteris kelyje subrazdėjo per gilią duobę. Vauris išjungė autopilotą, pasuko droselį ir pajuto, kaip karštas variklio tvaikas muša į kelius. Ekranėlyje sumirgėjo raudona eilutė: *„Saugumo protokolų griūtis. Prieiga atvira.“* Jis išsitraukė portatyvą, bet linija tylėjo. Tik dūzgiančios vaivorykštės ir silicio trūkumo nuojauta lydėjo jį toliau link Askezi.
+
+---
+

@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179330,
-  "last_updated": "2026-11-30",
+  "cycle_id": 179331,
+  "last_updated": "2026-12-01",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -35,13 +35,13 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_bauder_reception",
+      "id": "fragment_scooter_206",
       "chapter": "Budi liūdesys",
       "character_id": "vauris",
-      "setting": "Bauderio ir Ko. klientų priimamasis",
-      "text": "Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Vauris įžengė į Bauderio ir Ko. priimamąjį, kur smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija. Įsmukęs į minkštą krėslą su karštu šokoladu, iš pasąmonės išritino klausimą apie Marso bandzinų plantacijas."
+      "setting": "206-oji paralelė link Askezi",
+      "text": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Pakelėje pasimatė dumbležiai, dvokiantys išmatomis ir prasto kuro degėsiais, o viršuje žaižaravo sintetinės vaivorykštės. Skuterį perjungęs į auto pilotą, Vauris pasinėrė į ci-di grotuvo garsus."
     },
-    "real_world_fact": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+    "real_world_fact": "Anthropic's models uncover potential cybersecurity weakness",
     "emotional_load": 0.5
   },
   "characters": [
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179326,
-      "fact": "Macy’s Thanksgiving Day Parade postponed to Saturday due to expected bad weather",
-      "fragment_id": "fragment_wau_ku_meeting",
-      "summary": "Majų administracijos centro vestibiulyje dešimčių kvadratinių metrų polikarbonato vitrinos praleido išretėjusį, rausvą Marso vidurdienį. Oro kondicionieriai dūzgė tonu žemiau normo..."
-    },
-    {
       "cycle": 179327,
       "fact": "Sanchez's big gamble: Will Spain swing from Socialists to hard right?",
       "fragment_id": "fragment_pijus_aje_meeting",
@@ -265,6 +259,12 @@
       "fact": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
       "fragment_id": "fragment_bauder_reception",
       "summary": "Bauderio ir Ko. priimamajame smėliavo plastiko plokštės. Saulės pluoštas, prasiskverbęs pro tonuotą polikarbonatą, virto melsvo barhato fantazija – sunkia, dirbtine, kaupiančia dul..."
+    },
+    {
+      "cycle": 179331,
+      "fact": "Anthropic's models uncover potential cybersecurity weakness",
+      "fragment_id": "fragment_scooter_206",
+      "summary": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Rėmas traškėjo po septynių dešimčių kilogramų svori..."
     }
   ]
 }
