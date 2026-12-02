@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179331,
-  "last_updated": "2026-12-01",
+  "cycle_id": 179332,
+  "last_updated": "2026-12-02",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.5,
+    "emotional_load": 0.54,
     "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_scooter_206",
-      "chapter": "Budi liūdesys",
-      "character_id": "vauris",
-      "setting": "206-oji paralelė link Askezi",
-      "text": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Pakelėje pasimatė dumbležiai, dvokiantys išmatomis ir prasto kuro degėsiais, o viršuje žaižaravo sintetinės vaivorykštės. Skuterį perjungęs į auto pilotą, Vauris pasinėrė į ci-di grotuvo garsus."
+      "id": "fragment_wau_ku_meeting",
+      "chapter": "Bioprimatų streikas",
+      "character_id": "wau_ku",
+      "setting": "Majų administracijos centro vestibiulis ir užeigėlė",
+      "text": "Zujant robotams ir kvaksint automatams, Garleto petį palietė manikiūruoti pirštai. Tai buvo Ponia Wau Ku – atpažintas vaikystės draugas Ilis raudonais plaukais. Sėdint užeigėlėje prie besileidžiančios saulės, pokalbis liejosi bendromis formuluotėmis apie transformaciją ir Marso realybę."
     },
-    "real_world_fact": "Anthropic's models uncover potential cybersecurity weakness",
-    "emotional_load": 0.5
+    "real_world_fact": "Christmas tree farmers adapt to extreme weather to keep trees green",
+    "emotional_load": 0.54
   },
   "characters": [
     {
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 92,
+        "fatigue": 93,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -158,7 +158,7 @@
       "archetype": "Aukštojo rango Majų administracijos vadovė",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 97,
+        "fatigue": 98,
         "isolation_index": 35,
         "obsession": "Aukštuomenės elegancija ir senų Žemės ryšių transformacija"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179327,
-      "fact": "Sanchez's big gamble: Will Spain swing from Socialists to hard right?",
-      "fragment_id": "fragment_pijus_aje_meeting",
-      "summary": "Šešioliktajame aukšte oras smirdėjo drėgnu tinku ir alyvų dūmais. Pijus spaudė dešinės rankos nykščiu plazminio monitoriaus briauną, tikrindamas pikselių blukimą. Ekrano gelmėje, p..."
-    },
-    {
       "cycle": 179328,
       "fact": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
       "fragment_id": "fragment_vauris_dechloris",
@@ -265,6 +259,12 @@
       "fact": "Anthropic's models uncover potential cybersecurity weakness",
       "fragment_id": "fragment_scooter_206",
       "summary": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Rėmas traškėjo po septynių dešimčių kilogramų svori..."
+    },
+    {
+      "cycle": 179332,
+      "fact": "Christmas tree farmers adapt to extreme weather to keep trees green",
+      "fragment_id": "fragment_wau_ku_meeting",
+      "summary": "Betono dulkės Majų administracijos centro vestibiulyje sėdo ant poliruotų grindų plonu, pilkšvu sluoksniu. Oro kondicionieriai ūžė suimtu dažniu, palaikydami sausą, +18 laipsnių Ma..."
     }
   ]
 }

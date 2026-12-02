@@ -1054,3 +1054,34 @@ Skuteris kelyje subrazdėjo per gilią duobę. Vauris išjungė autopilotą, pas
 
 ---
 
+## [ CIKLAS 179332 ] — 2026-12-02
+- **Faktas:** "Christmas tree farmers adapt to extreme weather to keep trees green"
+- **Fragmentas:** Majų administracijos centro vestibiulis ir užeigėlė (`fragment_wau_ku_meeting`)
+- **Emocinis krūvis:** 0.54 | **Sentimentas:** neutral_drift
+
+Betono dulkės Majų administracijos centro vestibiulyje sėdo ant poliruotų grindų plonu, pilkšvu sluoksniu. Oro kondicionieriai ūžė suimtu dažniu, palaikydami sausą, +18 laipsnių Marso normą. Automatai kampuose kvaksėjo, spjaudydami plastikinius talonus, o salės gilumoje, po stikliniu kupolu, biopradų plantacijų žalumos apšvietimas spaudė akis. Tai buvo dirbtinis, chemikalais pamaitintas gyvybės atspalvis.
+
+Garletas P. tikrino kostiumo siūlių tiesumą. Jo pirštai, apsivilkę plonomis sintetinėmis pirštinėmis, braukė per atlapą. Portatyve ausinėse tyliai blykčiojo *acid jazz* takto lemputė, o rankinis laikrodis rodė Marso laiką, kuris ir vėl skyrėsi nuo Žemės bioritmų šešiomis minutėmis. 
+
+Per salę, pro zuojančius valymo robotus ir metalinius stulpelius, prie jo priartėjo pėdsakų negirdėti bateliai. Garleto petį palietė manikiūruoti pirštai. 
+
+– Garletai, – balsas buvo tas pats, tik dabar išdžiovintas kondicionuoto oro.
+
+Tai buvo Ponia Wau Ku – Ilis. Jos raudoni plaukai spindėjo po neoninėmis lempomis lyg techninis kabelis. Ji stovėjo su administracijos prieigos koda rankoje, o jos žvilgsnis matavo Garletą su tokiu pačiu tikslumu, kaip centrinis kompiuteris matuoja silicio luitų grynumą. 
+
+– Ilis, – tarė Garletas, mintyse perskaičiuodamas bandzinų plantacijų verslo plano maržą ir dabartinę klimato adaptacijos kainą. 
+
+Užeigėlėje prie besileidžiančios saulės, kuri per Marso atmosferą leidosi kruvinu, dulkėtu disku, pokalbis liejosi bendromis formuluotėmis apie transformaciją. Žemės naujienos, pasiekusios stotį per lėtus retransliatorius, kalbėjo apie spygliuočių ūkius, priverstus taikytis prie ekstremalių šilumos bangų, purškiant medžius baltu kalkių tirpalu, kad šie neišdžiūtų po UV spinduliais. Čia, po kupolu, problemos buvo identiškos, tik vietoj pušų augo modifikuoti bandzinai.
+
+– Žemėje medžiai balinami, kad neparuduotų, – pasakė Ilis, gurkšnodama vandenį iš stiklinės užeigos staliuko prieigos. – Čia mes baliname šaknis. Viskas reikalauja papildomo sluoksnio. Apsauginio.
+
+Garletas linktelėjo, spustelėjo kelioninio krepšio sagtį. Jo nuovargis siekė šimtą procentų – tą sunkų, kaulus laužiantį nuovargį, kai net mintys stringa lyg užsikirtusi relinė jungianti svirtis. 
+
+Tuo tarpu dešimtajame sektoriuje, Bauderio ir Ko. priimamajame, dūzgė silicio tirpalo užpildymo sistema. Bauderis, stebėdamas ekraną, kur #budi kanale riedėjo eilinės žinutės apie hormonų auditus, gurkšnojo karštą kavą. Jo izoliacijos indeksas siekė tik keturiasdešimt – jis vis dar mokėjo juoktis iš šio metalinio absurdo. 
+
+O šešioliktame viešbučio aukšte Pijus tiesiog sėdėjo melsvame senuolių fotelyje, rankose laikydamas pusiau sudegusią RIP cigaretę su alyvų aromatu. Sienomis, lyg lėtas, mechaninis laikrodis, ropoja vienišas indiškas tarakonas. Kriauklėje kas tris sekundes lašėjo vanduo. Čia tyla buvo tiršta, kaip propano-azoto rūgšties garai Vaurio gūžtoje dechlorizacijos stotyje, kur pats Vauris stebėjo liepsną, spausdamas dūzgiančio skuterio vairą ir laukdamas, kol sistema vėl praneš apie silicio stoką.
+
+Visi jie sukinėjosi toje pačioje uždaroje visatoje, kur kiekvienas kvėptelėjimas buvo apskaičiuotas, o kiekviena diena kainavo tam tikrą kiekį kurui naudojamų litrų.
+
+---
+
