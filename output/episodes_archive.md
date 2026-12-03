@@ -1085,3 +1085,34 @@ Visi jie sukinėjosi toje pačioje uždaroje visatoje, kur kiekvienas kvėptelė
 
 ---
 
+## [ CIKLAS 179333 ] — 2026-12-03
+- **Faktas:** "Federal government unveils $60-million Atlantic salmon conservation fund"
+- **Fragmentas:** Senoji dechlorizacijos stotis, Budi pakraštys (`fragment_vauris_dechloris`)
+- **Emocinis krūvis:** 0.85 | **Sentimentas:** industrial_paranoia
+
+Švininio atspalvio danga kaustė Budi pakraštį. Senojo dechlorizacijos bokšto viduje oro slėgis laikėsi ties 98 kilopaskaliais, o propano-azoto rūgšties židinys šnypštė tolygiai, degindamas angliavandenilių likučius. Vauris sėdėjo ant drėgno betono bloko, spausdamas dūzgiančio skuterio vairą. Izoliacijos indeksas siekė 85 – skaičius, kurio nebebuvo verta kalibruoti. Portatyvo ekranas blyksėjo monotoniškai. 
+
+Federalinės administracijos transliacija per 743-ąjį biopradų stebėsenos kanalą kirto Budi dažnius be jokių pertraukų. Žemės biudžeto komitetas atvėrė šešiasdešimties milijonų dolerių fondą Atlanto lašišų populiacijai atkurti. Skaičiai plaukė per terminalą: genetiniai bankai, nerštaviečių betonavimas, rūšių išsaugojimo algoritmai. Vauris pažvelgė į delne suspaustą asmens identifikavimo žetoną. Vanduo čia, Budi pakraštyje, jau dešimtmečius kvepėjo rūgštimi ir tirpintu siliciu. Jokių lašišų čia nebuvo. Nebuvo net dumblių, kurie išgyventų po ketvirtojo lygio filtracijos. 
+
+– Šešiasdešimt milijonų, – sumurmėjo Vauris, balsu užpildydamas bokšto aidą. 
+
+Skuterio akumuliatorius dūzgė, pranešdamas apie 45 procentų entropiją. Pavojus neturėti kuro buvo abstrakčiausias dalykas šiame pasaulyje. Tolėliau, 206-osios paralelės dumbležuose, Bauderis tikriausiai jau skaičiavo silicio tirpalo pildymo cikluose, kiek kainuotų nusipirkti toną švaraus vandens iš Marso transportų, jei sistema sugalvotų imituoti upę.
+
+Bauderio ir Ko. krautuvėlėje melsvas barhatas sugėrė triukšmą. Bauderis pasuko kavos aparato svirtį, stebėdamas, kaip permatomu vamzdeliu bėga tirštas skystis. 
+
+– Leisk jiems investuoti į lašišas, Vauri, – pasakė jis per IRC kanalą, kurio terminalas papsėjo ant medinio stalviršio. – Kol kas nors nepakeis formulės, mes tik šildome vandenį.
+
+Viesbučio 16-ajame aukšte Pijus tuo tarpu stebėjo, kaip ant plazminio monitoriaus krašto sustingo indiškas tarakonas. Sienomis tįso RIP cigarečių alyvų kvapas. Pijaus nuovargis siekė šimtą procentų – riba, kurioje mintys nustoja judėti ir virsta kristalais. Aja vestibulyje tiesė beremius akinius ant nosies, tikrindama padėklą su triušio troškiniu, o ponia Wau Ku Majų administracijos centre kalbėjo su Garletu P. apie bandzinų plantacijų kreditus, kurie atrodė tokik patys realūs kaip tie šešiasdešimt milijonų dolerių žuvims, kurių niekas nematė nuo devyniasdešimtųjų.
+
+Vauris nusuko žvilgsnį nuo ekrano. Židinio liepsna suvirpėjo, užpildydama kambarį degėsių tvaiku. Jis pasuko starterį. Skuterio guma trinktelėjo į betonines grindis. Kelionė į dumbležus reikalavo bent trijų litrų degalų, o švininis dangus virš bokšto net neketino prašvisti.
+
+***
+
+**DIENOS ĮRAŠAS: 2144-04-12**
+- **Vieta:** Senoji dechlorizacijos stotis, Budi pakraštys.
+- **Sistemos būsena:** Propano-azoto slėgis – stabilus. Ciklo klaidos – 0.03%.
+- **Aplinkos rodikliai:** Atmosferos drėgmė 91%. Radioaktyvių dulkių nusėdimas: 4.2 mg/m².
+- **Atlikti veiksmai:** Peržiūrėtas Žemės fondų pranešimas Nr. 889-SF dėl Atlanto lašišų atstatymo. Rezultatas: nulinė įtaka vietiniam biotopui. Degalų atsargos patikrintos. Skuteris paruoštas judėjimui link 206-osios paralelės.
+
+---
+
