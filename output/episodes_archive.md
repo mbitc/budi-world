@@ -1116,3 +1116,33 @@ Vauris nusuko žvilgsnį nuo ekrano. Židinio liepsna suvirpėjo, užpildydama k
 
 ---
 
+## [ CIKLAS 179334 ] — 2026-12-04
+- **Faktas:** "6 more world records set at short-course swim worlds in Beijing capped by Zhang in men's 400 free"
+- **Fragmentas:** Viešbučio stiklinis vestibiulis (`fragment_pijus_aje_meeting`)
+- **Emocinis krūvis:** 0.77 | **Sentimentas:** industrial_paranoia
+
+Šešioliktame aukšte plazminis monitorius cypė aukštu, trijų kilohercų dažniu. Aja braukė delnu per sintetinio stalo briauną, tikrindama dulkių sluoksnio tankį. Berėmiai akinukai spaudė nosies kremzlę, palikdami du raudonus taškus. Ant emaliuoto padėklo garavo triušio troškinys – riebalų plėvelė ant padažo viršaus traukėsi nuo drėgmės trūkumo patalpoje. 
+
+Pijus sėdėjo melsvame senuolių fotelyje, pasukęs galvą į langą. Per neplautą stiklą matėsi apatiniai kvartalai. Prieš kelias akimirkas optinis tinklas pertransliavo suvestinę iš Pekino baseino trumpajame vandenyje. Šeši pasaulio rekordai per vieną vakarą, o dugno grandinėje – Zhang laimėtas keturių šimtų metrų laisvu stiliumi plaukimas. Duomenų srautas sėmėsi tranzitu pro viešbučio serverius, sukeldamas nedidelę vibraciją grindjuostėse. Vandens pasipriešinimas, kūno slėgis į starto tiltelį, titano plokštelės atsispyrimo koeficientas. Pijus uostė RIP cigaretės alyvų dūmą ir skaičiavo sekundes. Tarakonas ant sienos džiūvo, prispaustas prie tinklo relės.
+
+– Valgyk, – pasakė Aja. Jos balsas skambėjo plokščiai, be rezonanso. – Kalorijų norma apskaičiuota trims paroms į priekį. 
+
+Pijus nepajudėjo. Jo nuovargio indeksas siekė šimtą proc., izoliacija - devyniasdešimt. Mintyse jis vis dar plaukė per chloruotą tūrį, kurio seniai nebuvo Žemėje. 
+
+Tuo metu Bauderis savo krautuvėlėje stebėjo, kaip silicio tirpalo užpildymo sistema bando kompensuoti slėgio kritimą vamzdynuose. Variklis dūzgė žemu tonu, vibruodamas į betonines grindis. Kanale `#budi` niekas nerašė jau keturiasdešimt valandų. Vauris sėdėjo Dechlorizacijos stotyje, spoksodamas į propano-azoto rūgšties židinio liepsną. Jo rankos, atpratusios nuo bet kokių prisilietimų, spaudė nešiojamo portatyvo kraštą. Ten, ekrane, irgi šmėžavo Pekino baseino skaitmenys – 3:37.58. Vandens masė, spaudžianti krūtinės ląstą, atrodė kaip vienintelis apčiuopjamas dalykas šioje visatoje, kurio nesugebėjo suardyti nei radiacija, nei biurokratinė tyla.
+
+Majų administracijos centre Garletas P. tikrino kostiumo siūlių tiesumą. Jo rankinis laikrodis jau trečią kartą per valandą nustatinėjo Marso laiką, o ausinėse tyliai grojo pasenęs *acid jazz*. Ponia Wau Ku, sėdėdama prie terminalo, palietė jo petį manikiūruotu pirštu. 
+
+– Pekinas vėl pagerino metriką, – ištarė ji, žiūrėdama į blyksinčią švieslentę. – Žmonės vis dar stengiasi judėti greičiau už chlorą.
+
+Garletas sumirksėjo. Jo lagaminas stovėjo ant linoleumo, pilnas bandzinų plantacijų verslo planų, kurie kvepėjo pasenusiu popieriumi ir pelėsiu. Apatiniuose kvartaluose dumbležų gyventojai vėl kūreno nekokybišką kurą. Oras tustėjo, prarasdamas deguonį.
+
+***
+
+**DIENOS ĮRAŠAS: 206-oji paralelė / Pijaus 16-as aukštas**
+* **Sistemos būsena:** Ventiliacija dirba 18 proc. pajėgumu. Filtrai persipildę organinėmis dulkėmis.
+* **Fizinis rodiklis:** Vandens slėgis magistralėje krito iki 1.2 baro. Troškinio riebalai stingsta kambario temperatūroje per 4 minutes.
+* **Stebėsena:** Pekino baseino retransliacija baigėsi. Serveriai atvėsinti iki saugaus lygio. Tarakonas pajudino vieną anteną.
+
+---
+

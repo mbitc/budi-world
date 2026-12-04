@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179333,
-  "last_updated": "2026-12-03",
+  "cycle_id": 179334,
+  "last_updated": "2026-12-04",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.85,
+    "emotional_load": 0.77,
     "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_vauris_dechloris",
-      "chapter": "Budi liūdesys",
-      "character_id": "vauris",
-      "setting": "Senoji dechlorizacijos stotis, Budi pakraštys",
-      "text": "Po švininio atspalvio sukaustytu dangumi driekėsi surūdijusio geležies miestas. Sename dechlorizacijos bokšte Vaurio beprasmiškos dienos slinko lėtai, kaip rytais blėstantis rūkas. Buveinės viduryje visada šnypšdavo propano-azoto rūgšties židinys, slopinamai ramindamas praeities ilgesį."
+      "id": "fragment_pijus_aje_meeting",
+      "chapter": "Šešioliktas Pijaus aukštas",
+      "character_id": "pijus",
+      "setting": "Viešbučio stiklinis vestibiulis",
+      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
     },
-    "real_world_fact": "Federal government unveils $60-million Atlantic salmon conservation fund",
-    "emotional_load": 0.85
+    "real_world_fact": "6 more world records set at short-course swim worlds in Beijing capped by Zhang in men's 400 free",
+    "emotional_load": 0.77
   },
   "characters": [
     {
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 97,
+        "fatigue": 100,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179329,
-      "fact": "Alcaraz and Spain through to Davis Cup final after 2-0 win against Britain",
-      "fragment_id": "fragment_pijus_16th_floor",
-      "summary": "Šešioliktas aukštas kvepėjo suodžiais, prarūgusiu linoleumu ir šalta celiulioze. Pijus tūnojo melsvame senuolių fotelyje, kojų pirštais remdamas skardines plokštes, ir stebėjo, kai..."
-    },
-    {
       "cycle": 179330,
       "fact": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
       "fragment_id": "fragment_bauder_reception",
@@ -265,6 +259,12 @@
       "fact": "Federal government unveils $60-million Atlantic salmon conservation fund",
       "fragment_id": "fragment_vauris_dechloris",
       "summary": "Švininio atspalvio danga kaustė Budi pakraštį. Senojo dechlorizacijos bokšto viduje oro slėgis laikėsi ties 98 kilopaskaliais, o propano-azoto rūgšties židinys šnypštė tolygiai, de..."
+    },
+    {
+      "cycle": 179334,
+      "fact": "6 more world records set at short-course swim worlds in Beijing capped by Zhang in men's 400 free",
+      "fragment_id": "fragment_pijus_aje_meeting",
+      "summary": "Šešioliktame aukšte plazminis monitorius cypė aukštu, trijų kilohercų dažniu. Aja braukė delnu per sintetinio stalo briauną, tikrindama dulkių sluoksnio tankį. Berėmiai akinukai sp..."
     }
   ]
 }
