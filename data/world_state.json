@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179334,
-  "last_updated": "2026-12-04",
+  "cycle_id": 179335,
+  "last_updated": "2026-12-05",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,8 +23,8 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.77,
-    "dominant_sentiment": "industrial_paranoia"
+    "emotional_load": 0.3,
+    "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
     "pulse": -0.3,
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_aje_meeting",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio stiklinis vestibiulis",
-      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
+      "id": "fragment_garlet_broker_mars",
+      "chapter": "Bandzinai–Marso ateitis / Bioprimatų streikas",
+      "character_id": "garlet_p",
+      "setting": "Transporteris link Majų centro",
+      "text": "Senas Žemės makleris Garletas P. perskaitė apie Marse dalinamus sklypus ir bandzinų derlių. Persistatęs rankinį laikrodį į Marso laiką ir ausinėse pasileidęs acid jazz, jis skrodė raudonąją atmosferą transporteriu, pasiruošęs kurti kreditus savo žetone."
     },
-    "real_world_fact": "6 more world records set at short-course swim worlds in Beijing capped by Zhang in men's 400 free",
-    "emotional_load": 0.77
+    "real_world_fact": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "emotional_load": 0.3
   },
   "characters": [
     {
@@ -51,7 +51,7 @@
       "archetype": "Dechlorizacijos bokšto atsiskyrėlis ir keliautojas",
       "location": "senoji_dechlorizacijos_stotis",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 85,
         "obsession": "Propano-azoto rūgšties židinio liepsna ir deimantinio laikotarpio prisiminimai"
       },
@@ -73,7 +73,7 @@
       "archetype": "Funkse rekrutas, buvęs Marso C4 vadovas, dabartinis krautuvėlės savininkas",
       "location": "bauder_and_co_krautuvele",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 40,
         "obsession": "IRC channel #budi, lengvabūdiškas požiūris į gyvenimą ir hormonų auditai"
       },
@@ -94,7 +94,7 @@
       "archetype": "Viešbučio 16-o aukšto algoritmuotojas ir mąstytojas",
       "location": "viesbucio_16_aukstas",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 90,
         "obsession": "Sąmoningos sistemos sukūrimas ir indiškas tarakonas"
       },
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -137,7 +137,7 @@
       "archetype": "Senas Žemės makleris ir finansų laimės ieškotojas",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 50,
         "obsession": "Bandzinų plantacijų verslo planas ir kreditai žetone"
       },
@@ -158,7 +158,7 @@
       "archetype": "Aukštojo rango Majų administracijos vadovė",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 35,
         "obsession": "Aukštuomenės elegancija ir senų Žemės ryšių transformacija"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179330,
-      "fact": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
-      "fragment_id": "fragment_bauder_reception",
-      "summary": "Bauderio ir Ko. priimamajame smėliavo plastiko plokštės. Saulės pluoštas, prasiskverbęs pro tonuotą polikarbonatą, virto melsvo barhato fantazija – sunkia, dirbtine, kaupiančia dul..."
-    },
-    {
       "cycle": 179331,
       "fact": "Anthropic's models uncover potential cybersecurity weakness",
       "fragment_id": "fragment_scooter_206",
@@ -265,6 +259,12 @@
       "fact": "6 more world records set at short-course swim worlds in Beijing capped by Zhang in men's 400 free",
       "fragment_id": "fragment_pijus_aje_meeting",
       "summary": "Šešioliktame aukšte plazminis monitorius cypė aukštu, trijų kilohercų dažniu. Aja braukė delnu per sintetinio stalo briauną, tikrindama dulkių sluoksnio tankį. Berėmiai akinukai sp..."
+    },
+    {
+      "cycle": 179335,
+      "fact": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "fragment_id": "fragment_garlet_broker_mars",
+      "summary": "Transporterio hermetinės durys atsidarė su sausiu pneumatiniu pokštelėjimu, įleisdamos į Majų administracijos centro vestibiulį raudoną Marso dulkíų srautą. Garletas P. patraukė ko..."
     }
   ]
 }

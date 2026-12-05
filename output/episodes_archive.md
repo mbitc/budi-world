@@ -1146,3 +1146,24 @@ Garletas sumirksėjo. Jo lagaminas stovėjo ant linoleumo, pilnas bandzinų plan
 
 ---
 
+## [ CIKLAS 179335 ] — 2026-12-05
+- **Faktas:** "Ex-Trump adviser John Bolton jailed for mishandling classified material"
+- **Fragmentas:** Transporteris link Majų centro (`fragment_garlet_broker_mars`)
+- **Emocinis krūvis:** 0.3 | **Sentimentas:** neutral_drift
+
+Transporterio hermetinės durys atsidarė su sausiu pneumatiniu pokštelėjimu, įleisdamos į Majų administracijos centro vestibiulį raudoną Marso dulkíų srautą. Garletas P. patraukė kostiumo atlapą, patikrino siūlių tiesumą ir perregimame delne pasvėrė savo asmens zetoną. Rankinis laikrodis, perdėtai persuktas į Marso laiką, tiksėjo beprasmiškai greitai. Ausinėse trūkinėjo acid jazz ritmas, susiliedamas su fone kvaksintimis sisteminių automatų galvutėmis. 
+
+– Jūsų dokumentai, Garletai P., – ponia Wau Ku pakėlė akis. Jos raudonų plaukų aureolė spmėjo po stikliniu užeigos stogo gaubtu, o manikiūruoti pirštai lengvai bakstelėjo į stalinį terminalą. – Sprendžiant iš archyvų, jūsų ankstesni biurokratiniai įgaliojimai Žemėje buvo anuliuoti dėl slaptų klasifikuotų bylų perstumdymų. Čia, C4 kvadrate, tokių klaidų netoleruojame. Už netinkamą failų saugojimą buvę konsultantai keliauja tiesiai į izoliatorių bloką.
+
+Garletas P. nepajudėjo. Jo nuovargio indeksas siekė devyniasdešimt aštuonis procentus, o izoliacija nuo tikrovės kvepėjo pasenusiu popieriumi ir plastiku. 
+
+Tuo metu pusrutulyje, Bauderio ir Ko. priimamajame, silicio tirpalo užpildymo sistema tolygiai pypsėjo, skaičiuodama skystį. Bau valė kavinuko stiklą, stebėdamas per portatyvą veikiančio IRC kanalo `#budi` srautus. 
+
+– Žemė vėl skyla iš nuobodulio, – pasakė Bau, užsivesdamas kavos aparatą. – Kažkoks buvęs patarėjas vėl gavo celiuliarinę nuobaudą už popierius. Jie vis dar galvoja, kad popierius turi svorį.
+
+Tuo tarpu 16-ajame viešbučio aukšte Pijus spoksojo į saulės spindulį, kuriame lėtai dulkėjo laiko nuolaužos. Plazminis monitorius mirksėjo, siųsdamas duomenis į niekur. Ant melsvo senuolių fotelio atlošo gulinčios RIP cigaretės galiukas smilko alyvų dūmu. Kairėje, prie nerūdijančio plieno kriauklės, ritmiškai lašėjo vanduo: *laš... laš...* Sienomis ropoja vienišas indiškas tarakonas, ignoruodamas bet kokius administracinius protokolus.
+
+Vauris, pasiekęs senąją dechlorizacijos stotį, spaudė dūzgiančio skuterio vairą. Jo pirštai buvo nutirpę nuo propano-azoto rūgšties židinio šnypštimo. Centrinis stoties monitorius mirgėjo pranešimu apie kritinę silicio stoką, bet Vaurio tai nejaudino. Jis išjungė portatyvą, paliko ci-di grotuvą tūnoti ant aprūkusios palangės ir ilgai žiūrėjo į liepsnos vilnijimą, kuri vienintelė palaikė jo mechaninį kvėpavimą šiame akmenų ir metalo lavone.
+
+---
+
