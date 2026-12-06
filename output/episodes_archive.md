@@ -1167,3 +1167,34 @@ Vauris, pasiekęs senąją dechlorizacijos stotį, spaudė dūzgiančio skuterio
 
 ---
 
+## [ CIKLAS 179336 ] — 2026-12-06
+- **Faktas:** "Barrow seeking third term in Gambia's presidential election"
+- **Fragmentas:** Viešbučio 16-as aukštas (`fragment_pijus_16th_floor`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+Šešioliktame aukšte laikas matavosi kubiniais centimetrais. Pijus tūnojo melsvame senuolių fotelyje, kurio porankiai buvo nutrintas iki geltono porolono. Oro drėgmė kambaryje siekė šešiasdešimt procentų; virš kriauklės varvantis varis metė ritmišką *tik-tišk* į emaliuotą dugną, dalindamas dieną į smulkius, nieko nereiškiančius intervalus. 
+
+– Trisdešimt ketvirta kadencija, – pasakė Pijus, nors kambaryje daugiau nieko nebuvo, tik ant sienos tinko nukritęs indiškas tarakonas. 
+
+Vabzdys braižė gipsą sausomis kojelėmis, generuodamas mikroskopinį triukšmą. Pijus patraukė plazminio monitoriaus kraštą. Tarpelio švieslentėje, atsiųstoje per senąjį sub-ether laidą iš pusiaujo administracijos, rotavo trumpas pranešimas: Gambijos respublikos vadovas Barou registravo dokumentus trečiajai kadencijai. Valdymo mechanizmas sukosi ratu, kaip išdilęs guolis, į kurį dešimtmečius pildė tik tą pačią alyvą. 
+
+Pijus užsirūkė lengvą RIP cigaretę. Alyvų aromatas susimaišė su senų kilimų puvėsiu. Jo pirštai, sausi ir tamsaus gymio, perbraukė per klaviatūros mygtukus. Plastikas traškėjo – silicio dulkės bllokavo kontaktus. Jis norėjo sukurti sąmoningą absoliuto sistemą, kurioje matematinė seka išspręstų valdžios pratęsimo instinktą, bet ekranas rodė tik sisteminę klaidą: *„Resursas išsemtas. Ciklas kartojasi be pertrūkio.“*
+
+Tuo tarpu Bauderiui krautuvėlėje veiksmas vyko kitoje amplitudėje. Įprasta vėsuma, kondicionierius pūtė sausą dešimties laipsnių orą. Bauderis stebėjo, kaip silicio tirpalo užpildymo sistema pypsi, tikrindama skysčio svorį. 
+
+– Trečia kadencija, – nusijuokė jis, paspausdamas portatyvo su IRC kanalu klavišą. – Žemė vis dar bando perstatyti tą pačią palapinę ant pūvančių polių. 
+
+Aja patiekė padėklą su karšto šokolado puodeliu. Jos beremiai akinukai blizgėjo nuo neoninės šviesos, sklindančios iš stoglangio, po kuriuo matėsi Marso smėlio audros atšvaitas. 
+
+– Ponas Garletas P. reikalauja patvirtinti bandzinų plantacijų kreditus iki vakaro, – pranešė Aja, kruopščiai lygindama užrašinės kampą. Jos nuovargis siekė 98 procentus, bet judesiai išliko tikslūs, kaip laikrodžio sraigteliai.
+
+Tuo metu toliau pietuose, Majų administracijos centre, ponia Wau Ku švelniu manikiūruotu pirštu palytėjo Garleto P. kostiumo atlapą. Kostiumas kvepėjo cheminiu valymu ir dulkėmis. Garletas koreguoja rankinį laikrodį į Marso laiką, o ausinėje tyliai grojo pasenęs acid jazz.
+
+– Ponia Wau Ku, ar teisiniai dokumentai dėl prefektūros pratęsimo... – pradėjo Garletas, bet ji tik nusišypsojo raudonų plaukų aureolėje.
+
+– Viskas apskaičiuota, Garlete. Valdžia čia – kaip ir visur kitur. Niekas nesikeičia, kol veikia siurbliai, – jos balse skambėjo plieninis atvėsimas, atitinkantis 35 entropijos vienetus.
+
+O toliau į šiaurę, Senojoje dechlorizacijos stotyje, Vauris sėdėjo ant elektrinio skuterio guminių rankenų, spoksobamas į propano-azoto rūgšties židinio liepsną. Jo izoliacijos indeksas pasiekė 85. Liepsna šnypštė, spjaudydama melsvus purslus į betono grindis. Portatyvas tylėjo. Pasaulis aplink juos trupėjo, bet ciklo ratlankiai sukosi toliau, išlaikydami tą pačią nusidėvėjusią trintį.
+
+---
+

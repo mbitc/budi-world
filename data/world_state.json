@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179335,
-  "last_updated": "2026-12-05",
+  "cycle_id": 179336,
+  "last_updated": "2026-12-06",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.3,
+    "emotional_load": 0.5,
     "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_garlet_broker_mars",
-      "chapter": "Bandzinai–Marso ateitis / Bioprimatų streikas",
-      "character_id": "garlet_p",
-      "setting": "Transporteris link Majų centro",
-      "text": "Senas Žemės makleris Garletas P. perskaitė apie Marse dalinamus sklypus ir bandzinų derlių. Persistatęs rankinį laikrodį į Marso laiką ir ausinėse pasileidęs acid jazz, jis skrodė raudonąją atmosferą transporteriu, pasiruošęs kurti kreditus savo žetone."
+      "id": "fragment_pijus_16th_floor",
+      "chapter": "Šešioliktas Pijaus aukštas",
+      "character_id": "pijus",
+      "setting": "Viešbučio 16-as aukštas",
+      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
     },
-    "real_world_fact": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "emotional_load": 0.3
+    "real_world_fact": "Barrow seeking third term in Gambia's presidential election",
+    "emotional_load": 0.5
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179331,
-      "fact": "Anthropic's models uncover potential cybersecurity weakness",
-      "fragment_id": "fragment_scooter_206",
-      "summary": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Rėmas traškėjo po septynių dešimčių kilogramų svori..."
-    },
-    {
       "cycle": 179332,
       "fact": "Christmas tree farmers adapt to extreme weather to keep trees green",
       "fragment_id": "fragment_wau_ku_meeting",
@@ -265,6 +259,12 @@
       "fact": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "fragment_id": "fragment_garlet_broker_mars",
       "summary": "Transporterio hermetinės durys atsidarė su sausiu pneumatiniu pokštelėjimu, įleisdamos į Majų administracijos centro vestibiulį raudoną Marso dulkíų srautą. Garletas P. patraukė ko..."
+    },
+    {
+      "cycle": 179336,
+      "fact": "Barrow seeking third term in Gambia's presidential election",
+      "fragment_id": "fragment_pijus_16th_floor",
+      "summary": "Šešioliktame aukšte laikas matavosi kubiniais centimetrais. Pijus tūnojo melsvame senuolių fotelyje, kurio porankiai buvo nutrintas iki geltono porolono. Oro drėgmė kambaryje siekė..."
     }
   ]
 }
