@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179336,
-  "last_updated": "2026-12-06",
+  "cycle_id": 179337,
+  "last_updated": "2026-12-07",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -35,13 +35,13 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_16th_floor",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio 16-as aukštas",
-      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
+      "id": "fragment_vauris_dechloris",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "Senoji dechlorizacijos stotis, Budi pakraštys",
+      "text": "Po švininio atspalvio sukaustytu dangumi driekėsi surūdijusio geležies miestas. Sename dechlorizacijos bokšte Vaurio beprasmiškos dienos slinko lėtai, kaip rytais blėstantis rūkas. Buveinės viduryje visada šnypšdavo propano-azoto rūgšties židinys, slopinamai ramindamas praeities ilgesį."
     },
-    "real_world_fact": "Barrow seeking third term in Gambia's presidential election",
+    "real_world_fact": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
     "emotional_load": 0.5
   },
   "characters": [
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179332,
-      "fact": "Christmas tree farmers adapt to extreme weather to keep trees green",
-      "fragment_id": "fragment_wau_ku_meeting",
-      "summary": "Betono dulkės Majų administracijos centro vestibiulyje sėdo ant poliruotų grindų plonu, pilkšvu sluoksniu. Oro kondicionieriai ūžė suimtu dažniu, palaikydami sausą, +18 laipsnių Ma..."
-    },
-    {
       "cycle": 179333,
       "fact": "Federal government unveils $60-million Atlantic salmon conservation fund",
       "fragment_id": "fragment_vauris_dechloris",
@@ -265,6 +259,12 @@
       "fact": "Barrow seeking third term in Gambia's presidential election",
       "fragment_id": "fragment_pijus_16th_floor",
       "summary": "Šešioliktame aukšte laikas matavosi kubiniais centimetrais. Pijus tūnojo melsvame senuolių fotelyje, kurio porankiai buvo nutrintas iki geltono porolono. Oro drėgmė kambaryje siekė..."
+    },
+    {
+      "cycle": 179337,
+      "fact": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "fragment_id": "fragment_vauris_dechloris",
+      "summary": "Dangus virš senosios dechlorizacijos stoties laikėsi įtemptas kaip švininė plokštė. Budi pakraštyje šįryt dvelkė suodžiais ir drėgnu betonu. Vauris sėdėjo ant nusidėvėjusio silicio..."
     }
   ]
 }

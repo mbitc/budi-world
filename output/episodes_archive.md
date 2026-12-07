@@ -1198,3 +1198,30 @@ O toliau į šiaurę, Senojoje dechlorizacijos stotyje, Vauris sėdėjo ant elek
 
 ---
 
+## [ CIKLAS 179337 ] — 2026-12-07
+- **Faktas:** "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence"
+- **Fragmentas:** Senoji dechlorizacijos stotis, Budi pakraštys (`fragment_vauris_dechloris`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+Dangus virš senosios dechlorizacijos stoties laikėsi įtemptas kaip švininė plokštė. Budi pakraštyje šįryt dvelkė suodžiais ir drėgnu betonu. Vauris sėdėjo ant nusidėvėjusio silicio atlošo, stebėdamas, kaip buveinės viduryje šnypščia propano-azoto rūgšties židinys. Jo nuovargio indeksas siekė 98 procentus, o izoliacija – 85. Centrinis monitorius mirksėjo, įspėdamas apie silicio stoką kuro sistemoje, tačiau Vauris tik lėtai pasuko galvą link portatyvo. 
+
+Ekranas siuntė transliaciją per tarpplanetinius kanalus iš Brazilijos Aukščiausiojo Teismo posėdžių salės. Teisėjų kolegija nubalsavo už įstatymo pataisą, galinčią sutrumpinti buvusio prezidento Bolsonaro bausmės terminą. Sprendimo svoris dulkėse neturėjo jokios vertės, bet biurokratinė mašina veikia nepaisydama gravitacijos – ji tik perstato skaitmenis teismo archyvuose, kol celiuliozės ir silicio jungtys dega. Vauris paspaudė dūzgiančio skuterio vairą, pajusdamas delne metalo vėsą.
+
+Tuo tarpu 206-osios paralelės dumbležuose, kur entropija siekė 70, Garletas P. tikrino savo kostiumo siūlių tiesumą. Jis stovėjo Majų administracijos centro vestibiulyje, klausydamas *acid jazz* per portatyvo ausines, ir žiūrėjo į rankinį laikrodį, persuktą į Marso laiką. Ponia Wau Ku, sėdėdama šalia stiklinio užeigos staliuko, švelniai palietė jo petį manikiūruotu pirštu. 
+
+– Teisinis mechanizmas egzistuoja tam, kad sušvelnintų trintį, Garletai, – ištarė ji, o raudonų plaukų aureolė sužibo po gelžbetoninėmis lempomis. – Net ir C4 kvadrate laisvė matuojama procentais nuo pradinės nuobaudos.
+
+Bauderio ir Ko. klientų priimamajame (entropija – 20) kondicionierius tolygiai šaldė melsvą barhatą. Bauderis, stebėdamas silicio tirpalo užpildymo sistemos pypsėjimą, gurkšnojo karštą kavą ir žvilgtelėjo į savo portatyvą su IRC kanalu `#budi`.
+
+– Žmonės vėl per daug rimtai skaičiuoja metus, – prunkštelėjo jis, dirstelėjęs į Marso stiklinį stogą, kur Deimas traukėsi per horizontą. – Tarytum laiko vienetai turėtų fizinį svorį, kurį galima pakrauti ant krovininio liftuko.
+
+Viesbučio 16-ajame aukšte Pijus sėdėjo melsvame senuolių fotelyje. Ant jo stalo plazminiame monitoriuje mirgėjo tie patys teisiniai pranešimai, tačiau jo dėmesį traukė kas kita: kriauklėje ritmiškai lašėjo vanduo, o sienomis ropoja vienišas indiškas tarakonas. Pijus išsitraukė RIP cigaretę su alyvų aromatu, prisidegė ir užsitraukė dūmą, stebėdamas dulkeles saulės spindulyje. 
+
+Aja užsuko į vestibiulį nešina padėklu su triušio troškiniu. Berėmiai akiniukai blizgėjo šviesoje, kai ji stropiai užsirašė naujus nurodymus į užrašinę. 
+
+– Sistema išvalė dar vieną eilutę, – pasakė ji, žvelgdama į Pijų. – Teismas priėmė nutartį.
+
+Pijus nepajudino net antakio. Jis tik stebėjo, kaip tarakonas perlipa per metalinę instrukcijos lentelę. Pasaulis aplink juos traškėjo, tepaluotos relės jungėsi ir išsijunginėto, o skaičiai dokumentuose keitėsi, palikdami tik tuščią tįsumą tarp sienų.
+
+---
+
