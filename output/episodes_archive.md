@@ -1225,3 +1225,34 @@ Pijus nepajudino net antakio. Jis tik stebėjo, kaip tarakonas perlipa per metal
 
 ---
 
+## [ CIKLAS 179338 ] — 2026-12-08
+- **Faktas:** "NASA’s Roman Space Telescope reveals the universe in first images"
+- **Fragmentas:** Viešbučio stiklinis vestibiulis (`fragment_pijus_aje_meeting`)
+- **Emocinis krūvis:** 0.77 | **Sentimentas:** industrial_paranoia
+
+Šešioliktajame aukšte oras dvelkė sudegusiu siliciu ir alyvų dūmais. Pijus sėdėjo melsvame senuolių fotelyje, pirštais braukdamas per porankio audinį. Sienoje už plazminio monitoriaus dūzgė ventiliatorius – jo guolis jau seniai bėgo sausas, todėl kas kelis apsisukimus metalas skaudžiai susipjaustydavo su korpusu. 
+
+Ant stiklinio staliuko lašėjo čiaupas. *Tik-tak*. Matuojamas vandens lašų svoris tirpdė paskutines Pijaus izoliacijos valandas.
+
+– Ponas Pijau, – Ajos balsas praskrodė spengiančią tylą. 
+
+Ji stovėjo vestibiulio tarpduryje, vilkėdama standžiai aprengtą kombinezoną. Berėmiai akinukai slėnė nuovargį, bet judesiai išliko mechaniškai tikslūs. Ant plastikinio padėklo garavo dubuo su triušio troškiniu ir keraminis puodelis karšto šokolado. Tirštas, riebus kvapas akimirksniu užpildė erdvę, išstumdamas RIP cigarečių nuodėgules. 
+
+Pijus pakėlė galvą. Plazminiame monitoriuje, kurį naktimis palikdavo įjungtą tiesioginiam kosminio fono stebėjimui, ką tik pasirodė naujausi „Roman“ kosminio teleskopo duomenų paketai. Vaizdas ekranuose neturėjo nieko bendra su jaukiais vaikystės atvirukais. Tai buvo žiauri, milžiniška matrica: milijonai šviesos taškų, išbarstytų per absoliučią tamsą, sukalibruoti su tokia matematinė beprotybe, kad Pijui akimirksniu suspaudė smilkinius. Visata, išskleista per pirmuosius optinius spektrus, atrodė kaip sugedusi mikroschema, kurioje trumpai sujungti visi reliniai jungikliai.
+
+– Nauji kadrai, – tarė Pijus, ranka nustumdamas į šalį melsvą asmens identifikavimo žetoną. – Žiūrėk, Aja. Tolimosios galaktikos. Ten nėra nieko, išskyrus vandenilio likučius ir šaltą fotonų triukšmą.
+
+Aja pastatė padėklą ant stalelio. Keramika tildžiai subildėjo į stiklą. Ji nežiūrėjo į monitorių; jos dėmesys buvo sutelktas į maisto temperatūros atitikimą instrukcijai. 
+
+– Troškinys prarado penkis procentus drėgmės kol pakilau liftu, – pasakė ji, tiesindama rankogalį. – Bet šokoladas karštas. Valgykite, Pijau. Izoliacijos indeksas jūsų zonoje pasiekė devyniasdešimt procentų. Jei nesuvartosite riebalų, smegenų neuronų tinklas pradės irti greičiau nei pastato pamatų betonas.
+
+Pijus paėmė šaukštą. Metalas atšalo nuo kambario vėsos. Jis žiūrėjo į tirštą, tamsiai rudią troškinio masę ir bandė įsivaizduoti žalias Marso bandzinų plantacijas ar Bauderio krautuvėlės vėsumą du šimtai šeštojoje paralelėje, kur dabar Garletas P. tikriausiai derėjosi su ponia Wau Ku dėl kreditų žetonuose. Tačiau mintys vėl grįžo prie ekrano. Ten, danguje, teleskopas registravo tai, ko negalėjo paaiškinti jokia vietinė biurokratija – begalinę, šaltą erdvę, kurioje žmogaus svoris lygus nuliui.
+
+***
+
+DIENOS ĮRAŠAS // OBJEKTAS: P-16 // ENTROPIJA: 35
+
+„Atliktas vizualinis patikrinimas: 16-ojo aukšto vestibiulis. Sieninis ventiliatorius tebekelia vibraciją per gelžbetonines peras. Užfiksuotas duomenų srautas iš 'Roman' optinės sistemos – kosminio fono dispersija viršija leistinas normas trylikta laipsniu. Subalansuota su administracine ramybe. Maisto davinys pristatytas laiku. Aja vykdo instrukcijas be nukrypimų. Tarakonas ant šiaurinės sienos pajudėjo 4 centimetrus į vakarus. Tolimesnis laukimas.“
+
+---
+
