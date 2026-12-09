@@ -1256,3 +1256,32 @@ DIENOS ĮRAŠAS // OBJEKTAS: P-16 // ENTROPIJA: 35
 
 ---
 
+## [ CIKLAS 179339 ] — 2026-12-09
+- **Faktas:** "Raphinha hands Barcelona 2-1 Champions League win over Manchester City"
+- **Fragmentas:** Majų administracijos centro vestibiulis ir užeigėlė (`fragment_wau_ku_meeting`)
+- **Emocinis krūvis:** 0.72 | **Sentimentas:** industrial_paranoia
+
+Majų administracijos centro vestibiulyje dūzgė grindų valymo robotai. Jie šlavė silicio dulkes ir Marso raudoną molį, palikdami drėgnus guminių vikšrų pėdsakus ant šlifuoto betono plokščių. Kampuose tūpčiojo kvadratiniai informacijos automatai, kas penkias sekundes išskiriantys trumpą, varlinį kvaksėjimą.
+
+Garletas P. sugriežtino savo nailoninio kostiumo siūlę ant dešinio peties, kad neirtų nuo sausio mėnesio trinties. Jo rankinis laikrodis tiksėjo Žemės laiku, nors virš stiklinio kupolo jau kėlėsi Deimas. Per portatyvo ausines lašėjo senas *acid jazz* basas, persipindamas su ventiliacijos šachtų ūžesiu. 
+
+Tarp automatinių vartų ir kavinukės staliukų Garletą palietė manikiūruoti pirštai. 
+
+– Garletai, – tarė Ponia Wau Ku.
+
+Jos plaukai buvo nudažyti sodria, cheminių reagentų sugadinta raudona spalva, kuri kontrastavo su steriliu administracijos neonu. Ilis. Vaikystės draugas iš buvusio C4 kvartalo, kur vandens daviniai dar buvo matuojami litrais, o ne skaitmeniniais bitais. Ji lengvai palietė jo suplyšusį švarko atlapą. 
+
+– Transformacija pavyko, Wau Ku, – Garletas patikrino kreditų žetoną savo kišenėje. 
+
+Užeigėlėje prie languotų staliukų sėdėjo Aja. Ji dėrėjosi su padėklu, pilnu triušio troškinio, ir kruopščiai įrašinėjo į užrašinę kiekvieną išleistą centą. Už stiklo, dulkėtoje Marso padangėje, kabojo lauko ekranas. Jo diodai, praradę trisdešimt procentų liumenų, blykčiojo geltona spalva. Per jį transliuotas archyvinis įrašas iš senosios Žemės – Čempionų lygos rungtynių kartoteka. 
+
+„Raphinha hands Barcelona 2-1 Champions League win over Manchester City,“ – traškėjo senas sintezatorius, pranešdamas rezultatą per subraižytus garsiakalbius. 
+
+Bauderis, sėdėdamas savo krautuvėlėje ketvirtajame sektoriuje, pro stiklo sieną matė šį ekraną ir garsiai nusikeikė. Jo silicio tirpalo užpildymo sistema tykiai pyptelėjo, perspėdama apie skysčio trūkumą bake. Bauderis gūžtelėjo pečiais, gurkšnodamas tirštą, riebų karštą šokoladą iš plastikinio puodelio, ir grįžo prie IRC kanalo *#budi* monitoriaus. Jo izoliacijos indeksas siekė keturiasdešimt procentų, o gyvenimo filosofija buvo paprasta: kol mašina malda dulkėse, galima pataisyti nustatymus.
+
+Tuo tarpu Pijus sėdėjo šešioliktame viešbučio aukšte. Jo melsvame senuolių fotelyje dūmijo RIP cigaretė su alyvų aromatu, o ant šviesaus medžio stalo, šalia plazminio monitoriaus, tykiai marširavo vienišas indiškas tarakonas. Pijus stebėjo jo kojelių judėjimą per nelygų popieriaus lapą. Įrenginio kriauklėje kas tris sekundes lašėjo vanduo. 
+
+Toli rytuose, senojoje dechlorizacijos stotyje, Vauris užvėrė portatyvo dangtį. Jo odinėje talpoje baigėsi propano-azoto rūgštis. Židinio liepsna šnypšdamas krito, palikdama šaltą, metalinį tvaiką. Vauris paspaudė dūzgiančio skuterio vairą, pajusdamas delne nusidėvėjusio guminio ranktūrio vibraciją. Pasaulis traškėjo per siūles, bet relės dar jungėsi.
+
+---
+
