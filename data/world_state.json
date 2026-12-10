@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179339,
-  "last_updated": "2026-12-09",
+  "cycle_id": 179340,
+  "last_updated": "2026-12-10",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,8 +23,8 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.72,
-    "dominant_sentiment": "industrial_paranoia"
+    "emotional_load": 0.52,
+    "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
     "pulse": -0.3,
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_wau_ku_meeting",
-      "chapter": "Bioprimatų streikas",
-      "character_id": "wau_ku",
-      "setting": "Majų administracijos centro vestibiulis ir užeigėlė",
-      "text": "Zujant robotams ir kvaksint automatams, Garleto petį palietė manikiūruoti pirštai. Tai buvo Ponia Wau Ku – atpažintas vaikystės draugas Ilis raudonais plaukais. Sėdint užeigėlėje prie besileidžiančios saulės, pokalbis liejosi bendromis formuluotėmis apie transformaciją ir Marso realybę."
+      "id": "fragment_bauder_reception",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "Bauderio ir Ko. klientų priimamasis",
+      "text": "Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Vauris įžengė į Bauderio ir Ko. priimamąjį, kur smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija. Įsmukęs į minkštą krėslą su karštu šokoladu, iš pasąmonės išritino klausimą apie Marso bandzinų plantacijas."
     },
-    "real_world_fact": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-    "emotional_load": 0.72
+    "real_world_fact": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "emotional_load": 0.52
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179335,
-      "fact": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "fragment_id": "fragment_garlet_broker_mars",
-      "summary": "Transporterio hermetinės durys atsidarė su sausiu pneumatiniu pokštelėjimu, įleisdamos į Majų administracijos centro vestibiulį raudoną Marso dulkíų srautą. Garletas P. patraukė ko..."
-    },
-    {
       "cycle": 179336,
       "fact": "Barrow seeking third term in Gambia's presidential election",
       "fragment_id": "fragment_pijus_16th_floor",
@@ -265,6 +259,12 @@
       "fact": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
       "fragment_id": "fragment_wau_ku_meeting",
       "summary": "Majų administracijos centro vestibiulyje dūzgė grindų valymo robotai. Jie šlavė silicio dulkes ir Marso raudoną molį, palikdami drėgnus guminių vikšrų pėdsakus ant šlifuoto betono ..."
+    },
+    {
+      "cycle": 179340,
+      "fact": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "fragment_id": "fragment_bauder_reception",
+      "summary": "Askezyje skruzdėlynas konvulsiškai tampė nervus tų, kurie dar tikėjosi rasti ramybę. Betonas ir nusidėvėjęs silicis šiais metais reikalavo vis daugiau resursų, o biurokratinė trint..."
     }
   ]
 }
