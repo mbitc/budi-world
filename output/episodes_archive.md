@@ -1314,3 +1314,28 @@ Vauris gurkštelėjo šokoladą, spausdamas po pirštais portatyvą. Pasaulis ap
 
 ---
 
+## [ CIKLAS 179341 ] — 2026-12-11
+- **Faktas:** "'American Pie' singer-songwriter Don McLean dies at 81"
+- **Fragmentas:** Viešbučio 16-as aukštas (`fragment_pijus_16th_floor`)
+- **Emocinis krūvis:** 0.2 | **Sentimentas:** neutral_drift
+
+Šešioliktas aukštas kvepėjo sudegusia izoliacija ir alyvų dūmais. Pijus tūnojo melsvame senuolių fotelyje, kojomis remdamasis į plazminio monitoriaus korpusą, ir nustojęs mirksėti stebėjo grindjuoste šliaužiantį indišką tarakoną. Vabzdžio šarvas buvo padengtas plonu radioaktyvių dulkių sluoksniu. Keliu trys – lašas po lašo iš nesandaraus vario čiaupo virtuvėlėje. *Tik-tak, tik-tak.* Vandens debitas – trys mililitrai per minutę. Sisteminis entropijos indeksas laikėsi ties 35 procentais.
+
+Pijus spustelėjo klaviatūros tarpą. Ekranas įsiplieskė blausia šviesa, išmesdamas trūkinėjančius duomenų paketus iš IRC kanalo `#budi`. Bauderiui patiko erzinti serverius silicio tirpalo užpildymo sistemos pypsėjimu, bet čia, viršuje, girdėjosi tik žemo dažnio ūžesys.
+
+Portatyvas ant stalelio dūzgė prislopintu dažniu. Aštuoniasdešimt pirmieji metai, deimantinis laikotarpis – kažkur anapus stratosferos, kur Donas Maklynas, atrodo, pagaliau nustojo dainuoti apie dieną, kai mirė muzika. Žemėje to niekas nepastebėjo. Žemėje muzika mirė daug anksčiau, nei išdegė propano-azoto rūgšties židiniai dechlorizacijos stotyse, o dabar liko tik metalo nuovargis ir sintetinė danga.
+
+– Aštuoniasdešimt vienas, – sumurmėjo Pijus, gniauždamas pirštuose asmens identifikavimo žetoną. Metalo briauna įsipjovė į nuospaudą.
+
+Tarakonas dingo po radiatoriaus sekcija.
+
+Tuo metu Majų administracijos centro vestibiulyje Garletas P. reguliavo rankinį laikrodį pagal Marso laiką, o ponia Wau Ku švelniai, manikiūruotu pirštu palytėjo jo kostiumo atlapą. 
+
+– Bandzinų plantacijų pelningumas nekinta, Garletai, – jos balse skambėjo vėsus, bet klampus aukštuomenės mandagumas. – Net jei dainininkai Žemėje pasiekia galutinį terminalo tašką.
+
+Žemiau, 206-ojoje paralelėje, Vauris spaudė dūzgiančio elektrinio skuterio vairą, viena ranka palaikydamas kuro talpą. Jo nuovargis siekė 98 procentus. Izoliacijos indeksas – 85. Senojoje dechlorizacijos stotyje tebešvilpė azotas, o portatyvas c-di grotuve suko susidėvėjusį takelį, kurio garsą stelbė skardinis vėjas.
+
+Pijus atlošė galvą. Sienos traškėjo nuo temperatūros svyravimų. Plazminiame ekrane mirgėjo nesukurtos sąmoningos sistemos užuomazgos, o čiaupo lašai mušė ritmą, kuriam nereikėjo jokių melodijų.
+
+---
+

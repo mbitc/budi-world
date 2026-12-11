@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179340,
-  "last_updated": "2026-12-10",
+  "cycle_id": 179341,
+  "last_updated": "2026-12-11",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.52,
+    "emotional_load": 0.2,
     "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_bauder_reception",
-      "chapter": "Budi liūdesys",
-      "character_id": "vauris",
-      "setting": "Bauderio ir Ko. klientų priimamasis",
-      "text": "Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Vauris įžengė į Bauderio ir Ko. priimamąjį, kur smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija. Įsmukęs į minkštą krėslą su karštu šokoladu, iš pasąmonės išritino klausimą apie Marso bandzinų plantacijas."
+      "id": "fragment_pijus_16th_floor",
+      "chapter": "Šešioliktas Pijaus aukštas",
+      "character_id": "pijus",
+      "setting": "Viešbučio 16-as aukštas",
+      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
     },
-    "real_world_fact": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-    "emotional_load": 0.52
+    "real_world_fact": "'American Pie' singer-songwriter Don McLean dies at 81",
+    "emotional_load": 0.2
   },
   "characters": [
     {
@@ -51,7 +51,7 @@
       "archetype": "Dechlorizacijos bokšto atsiskyrėlis ir keliautojas",
       "location": "senoji_dechlorizacijos_stotis",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 85,
         "obsession": "Propano-azoto rūgšties židinio liepsna ir deimantinio laikotarpio prisiminimai"
       },
@@ -73,7 +73,7 @@
       "archetype": "Funkse rekrutas, buvęs Marso C4 vadovas, dabartinis krautuvėlės savininkas",
       "location": "bauder_and_co_krautuvele",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 40,
         "obsession": "IRC channel #budi, lengvabūdiškas požiūris į gyvenimą ir hormonų auditai"
       },
@@ -94,7 +94,7 @@
       "archetype": "Viešbučio 16-o aukšto algoritmuotojas ir mąstytojas",
       "location": "viesbucio_16_aukstas",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 90,
         "obsession": "Sąmoningos sistemos sukūrimas ir indiškas tarakonas"
       },
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -137,7 +137,7 @@
       "archetype": "Senas Žemės makleris ir finansų laimės ieškotojas",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 50,
         "obsession": "Bandzinų plantacijų verslo planas ir kreditai žetone"
       },
@@ -158,7 +158,7 @@
       "archetype": "Aukštojo rango Majų administracijos vadovė",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 100,
+        "fatigue": 98,
         "isolation_index": 35,
         "obsession": "Aukštuomenės elegancija ir senų Žemės ryšių transformacija"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179336,
-      "fact": "Barrow seeking third term in Gambia's presidential election",
-      "fragment_id": "fragment_pijus_16th_floor",
-      "summary": "Šešioliktame aukšte laikas matavosi kubiniais centimetrais. Pijus tūnojo melsvame senuolių fotelyje, kurio porankiai buvo nutrintas iki geltono porolono. Oro drėgmė kambaryje siekė..."
-    },
-    {
       "cycle": 179337,
       "fact": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
       "fragment_id": "fragment_vauris_dechloris",
@@ -265,6 +259,12 @@
       "fact": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
       "fragment_id": "fragment_bauder_reception",
       "summary": "Askezyje skruzdėlynas konvulsiškai tampė nervus tų, kurie dar tikėjosi rasti ramybę. Betonas ir nusidėvėjęs silicis šiais metais reikalavo vis daugiau resursų, o biurokratinė trint..."
+    },
+    {
+      "cycle": 179341,
+      "fact": "'American Pie' singer-songwriter Don McLean dies at 81",
+      "fragment_id": "fragment_pijus_16th_floor",
+      "summary": "Šešioliktas aukštas kvepėjo sudegusia izoliacija ir alyvų dūmais. Pijus tūnojo melsvame senuolių fotelyje, kojomis remdamasis į plazminio monitoriaus korpusą, ir nustojęs mirksėti ..."
     }
   ]
 }
