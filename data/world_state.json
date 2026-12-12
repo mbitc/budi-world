@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179341,
-  "last_updated": "2026-12-11",
+  "cycle_id": 179342,
+  "last_updated": "2026-12-12",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.2,
+    "emotional_load": 0.5,
     "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_16th_floor",
+      "id": "fragment_pijus_aje_meeting",
       "chapter": "Šešioliktas Pijaus aukštas",
       "character_id": "pijus",
-      "setting": "Viešbučio 16-as aukštas",
-      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
+      "setting": "Viešbučio stiklinis vestibiulis",
+      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
     },
-    "real_world_fact": "'American Pie' singer-songwriter Don McLean dies at 81",
-    "emotional_load": 0.2
+    "real_world_fact": "Puigdemont returns to Catalonia. Can he revive its independence push?",
+    "emotional_load": 0.5
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179337,
-      "fact": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "fragment_id": "fragment_vauris_dechloris",
-      "summary": "Dangus virš senosios dechlorizacijos stoties laikėsi įtemptas kaip švininė plokštė. Budi pakraštyje šįryt dvelkė suodžiais ir drėgnu betonu. Vauris sėdėjo ant nusidėvėjusio silicio..."
-    },
-    {
       "cycle": 179338,
       "fact": "NASA’s Roman Space Telescope reveals the universe in first images",
       "fragment_id": "fragment_pijus_aje_meeting",
@@ -265,6 +259,12 @@
       "fact": "'American Pie' singer-songwriter Don McLean dies at 81",
       "fragment_id": "fragment_pijus_16th_floor",
       "summary": "Šešioliktas aukštas kvepėjo sudegusia izoliacija ir alyvų dūmais. Pijus tūnojo melsvame senuolių fotelyje, kojomis remdamasis į plazminio monitoriaus korpusą, ir nustojęs mirksėti ..."
+    },
+    {
+      "cycle": 179342,
+      "fact": "Puigdemont returns to Catalonia. Can he revive its independence push?",
+      "fragment_id": "fragment_pijus_aje_meeting",
+      "summary": "Šešioliktame aukšte plazminis monitorius cypė aukštu, pusantro kiloherco dažniu. Ekranas mirguliavo, išspjaudamas duomenų srautus iš Žemės sektorinių archyvų. Antraštė trūkinėjo ta..."
     }
   ]
 }
