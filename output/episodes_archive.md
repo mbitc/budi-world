@@ -1372,3 +1372,30 @@ Majų administracijos centre Garletas P. tikrino savo rankinio laikrodžio padė
 
 ---
 
+## [ CIKLAS 179343 ] — 2026-12-13
+- **Faktas:** "Nearly 1,000 Santas take over London streets for charity ride"
+- **Fragmentas:** Marso PMD plantacijos, C4 kvadratas (`fragment_bauder_mars_c4`)
+- **Emocinis krūvis:** 0.8 | **Sentimentas:** industrial_paranoia
+
+C4 kvadrate gelžbetoninio pastato stiklinis stogas praleidė šaltą Marso vidurnakčio dvelksmą. Deimas ir Fobas danguje judėjo skirtingais greičiais, o jų šešėliai slinko per biopradų stebėsenos ekranus. Bauderis užvertė kojas ant švieslente mirguliuojančio stalo ir palaukė, kol silicio tirpalo užpildymo sistema baigs nurodytą ciklą. 
+
+– Kanale `#budi` vėl tylu, – pasakė jis, nors niekas negirdėjo. 
+
+743 biopradai tūnojo savo ląstelėse, generuodami vienodą elektrinį pasipriešinimą. Priešais Bauderio kavinukės langą plytėjo raudona dykuma, bet šiandien jos horizontas rėžė akis neįprasta optine anomalija. Tūkstantis raudonų taškų judėjo per C4 kvadrate nubrėžtas technologines linijas. 
+
+Londono labdaros labirintų aidai pasiekė Marso serverius per pasenusius transliavimo kabelius. 1000 Kalėdų Senelių kostiumų, pagamintų iš pigios poliesterio pluošto masės, klampojo per gamybinius koridorius, nešdami labdaros krovinius ir skiedžiantys vietos pramoninį sniegą sintetiniais prakaito garais. 
+
+Senojoje dechlorizacijos stotyje Vauris spaudė dūzgiančio skuterio vairą. Jo izoliacijos indeksas siekė 85, o propano-azoto rūgšties židinys šnypštė, degindamas drėgmę patalpoje. Vauris atprato nuo šnekos; jo ausinės glemžė ci-di grotuvo traškesį. Ekranas rodė silicio stoką, bet Vauris tik stebėjo, kaip liepsna laižo metalinį kuro talpos kraštą. 
+
+Tuo tarpu viešbučio 16-ajame aukšte Pijus spoksojo į lubas. Plazminio monitoriaus šviesa apšvietė melsvą senuolių fotelį. Ant šlapios kriauklės krašto lašėjo čiaupas – lygiai kas tris sekundes. Vienišas indiškas tarakonas lėtai ropojo per grindjuostę, palikdamas mikrotrinties žymes ant dulkių sluoksnio. Aja įėjo tyliai, nešina padėklu su triušio troškiniu. Jos beremiai akinukai sublizgėjo, kai ji padavė Pijui melsvą asmens identifikavimo žetoną.
+
+– Labdaros kolonų tranzitas iš Žemės blokuotas, – tarė ji sausu, beveik beasmeniu balsu, gurkšnodama karštą šokoladą. – Tūkstantis raudonų kontūrų juda per perimetrą. Jų batai trinasi į betoną.
+
+Majų administracijos centre Garletas P. tikrino savo kostiumo siūlių tiesumą. Jis klausėsi *acid jazz* per portatyvą ir koreguojo rankinį laikrodį į Marso laiką. Ponia Wau Ku, sėdėdama prie stiklinio staliuko užeigos prieigoje, švelniai palietė jo petį manikiūruotais pirštais. Jos raudonų plaukų aureolė žibėjo po dirbtinėmis lemputėmis, o stambūs sisteminiai automatai kampuose kvaksėjo, spausdindami kredito ataskaitas žetone.
+
+– Tegul eina, – pasakė Wau Ku, šypsodamasi sena, pavargusia aukštuomenės šypsena. – Kol jie neša labdarą, entropija lieka apskaitos ribose.
+
+Bauderis paspaudė klaviatūros mygtuką ir nusiuntė žinutę į niekur. Jo silicio tirpalo užpildymo sistema vėl suvapėjo, išspjaudama porciją šalto skysčio. C4 kvadrate raudoni taškai paliko purvinus pėdsakus ant stiklo, o tyla grįžo į savo vietas, sunki ir utilitari.
+
+---
+

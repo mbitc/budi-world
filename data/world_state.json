@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179342,
-  "last_updated": "2026-12-12",
+  "cycle_id": 179343,
+  "last_updated": "2026-12-13",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,8 +23,8 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.5,
-    "dominant_sentiment": "neutral_drift"
+    "emotional_load": 0.8,
+    "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
     "pulse": -0.3,
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_aje_meeting",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio stiklinis vestibiulis",
-      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
+      "id": "fragment_bauder_mars_c4",
+      "chapter": "Bauderio klajonės",
+      "character_id": "bauder",
+      "setting": "Marso PMD plantacijos, C4 kvadratas",
+      "text": "Septyniolikmetis Bauderis iš Funkse atskrido į Marsą laimės ieškoti. C4 kvadrate jis vadovavo 743 biopradams. Gelžbetoniniame pastate su stikliniu stogu jis užvertęs kojas ant stalo gėrėjosi Marso naktiniu dangumi bei Deimu ir Fobu, o dienomis IRC kanale #budi ieškojo pašnekovo."
     },
-    "real_world_fact": "Puigdemont returns to Catalonia. Can he revive its independence push?",
-    "emotional_load": 0.5
+    "real_world_fact": "Nearly 1,000 Santas take over London streets for charity ride",
+    "emotional_load": 0.8
   },
   "characters": [
     {
@@ -51,7 +51,7 @@
       "archetype": "Dechlorizacijos bokšto atsiskyrėlis ir keliautojas",
       "location": "senoji_dechlorizacijos_stotis",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 85,
         "obsession": "Propano-azoto rūgšties židinio liepsna ir deimantinio laikotarpio prisiminimai"
       },
@@ -73,7 +73,7 @@
       "archetype": "Funkse rekrutas, buvęs Marso C4 vadovas, dabartinis krautuvėlės savininkas",
       "location": "bauder_and_co_krautuvele",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 40,
         "obsession": "IRC channel #budi, lengvabūdiškas požiūris į gyvenimą ir hormonų auditai"
       },
@@ -94,7 +94,7 @@
       "archetype": "Viešbučio 16-o aukšto algoritmuotojas ir mąstytojas",
       "location": "viesbucio_16_aukstas",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 90,
         "obsession": "Sąmoningos sistemos sukūrimas ir indiškas tarakonas"
       },
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -137,7 +137,7 @@
       "archetype": "Senas Žemės makleris ir finansų laimės ieškotojas",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 50,
         "obsession": "Bandzinų plantacijų verslo planas ir kreditai žetone"
       },
@@ -158,7 +158,7 @@
       "archetype": "Aukštojo rango Majų administracijos vadovė",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 35,
         "obsession": "Aukštuomenės elegancija ir senų Žemės ryšių transformacija"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179338,
-      "fact": "NASA’s Roman Space Telescope reveals the universe in first images",
-      "fragment_id": "fragment_pijus_aje_meeting",
-      "summary": "Šešioliktajame aukšte oras dvelkė sudegusiu siliciu ir alyvų dūmais. Pijus sėdėjo melsvame senuolių fotelyje, pirštais braukdamas per porankio audinį. Sienoje už plazminio monitori..."
-    },
-    {
       "cycle": 179339,
       "fact": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
       "fragment_id": "fragment_wau_ku_meeting",
@@ -265,6 +259,12 @@
       "fact": "Puigdemont returns to Catalonia. Can he revive its independence push?",
       "fragment_id": "fragment_pijus_aje_meeting",
       "summary": "Šešioliktame aukšte plazminis monitorius cypė aukštu, pusantro kiloherco dažniu. Ekranas mirguliavo, išspjaudamas duomenų srautus iš Žemės sektorinių archyvų. Antraštė trūkinėjo ta..."
+    },
+    {
+      "cycle": 179343,
+      "fact": "Nearly 1,000 Santas take over London streets for charity ride",
+      "fragment_id": "fragment_bauder_mars_c4",
+      "summary": "C4 kvadrate gelžbetoninio pastato stiklinis stogas praleidė šaltą Marso vidurnakčio dvelksmą. Deimas ir Fobas danguje judėjo skirtingais greičiais, o jų šešėliai slinko per bioprad..."
     }
   ]
 }
