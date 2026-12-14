@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179343,
-  "last_updated": "2026-12-13",
+  "cycle_id": 179344,
+  "last_updated": "2026-12-14",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -35,13 +35,13 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_bauder_mars_c4",
-      "chapter": "Bauderio klajonės",
-      "character_id": "bauder",
-      "setting": "Marso PMD plantacijos, C4 kvadratas",
-      "text": "Septyniolikmetis Bauderis iš Funkse atskrido į Marsą laimės ieškoti. C4 kvadrate jis vadovavo 743 biopradams. Gelžbetoniniame pastate su stikliniu stogu jis užvertęs kojas ant stalo gėrėjosi Marso naktiniu dangumi bei Deimu ir Fobu, o dienomis IRC kanale #budi ieškojo pašnekovo."
+      "id": "fragment_garlet_broker_mars",
+      "chapter": "Bandzinai–Marso ateitis / Bioprimatų streikas",
+      "character_id": "garlet_p",
+      "setting": "Transporteris link Majų centro",
+      "text": "Senas Žemės makleris Garletas P. perskaitė apie Marse dalinamus sklypus ir bandzinų derlių. Persistatęs rankinį laikrodį į Marso laiką ir ausinėse pasileidęs acid jazz, jis skrodė raudonąją atmosferą transporteriu, pasiruošęs kurti kreditus savo žetone."
     },
-    "real_world_fact": "Nearly 1,000 Santas take over London streets for charity ride",
+    "real_world_fact": "Somali Airlines back in the sky after 35-year break",
     "emotional_load": 0.8
   },
   "characters": [
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179339,
-      "fact": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-      "fragment_id": "fragment_wau_ku_meeting",
-      "summary": "Majų administracijos centro vestibiulyje dūzgė grindų valymo robotai. Jie šlavė silicio dulkes ir Marso raudoną molį, palikdami drėgnus guminių vikšrų pėdsakus ant šlifuoto betono ..."
-    },
-    {
       "cycle": 179340,
       "fact": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
       "fragment_id": "fragment_bauder_reception",
@@ -265,6 +259,12 @@
       "fact": "Nearly 1,000 Santas take over London streets for charity ride",
       "fragment_id": "fragment_bauder_mars_c4",
       "summary": "C4 kvadrate gelžbetoninio pastato stiklinis stogas praleidė šaltą Marso vidurnakčio dvelksmą. Deimas ir Fobas danguje judėjo skirtingais greičiais, o jų šešėliai slinko per bioprad..."
+    },
+    {
+      "cycle": 179344,
+      "fact": "Somali Airlines back in the sky after 35-year break",
+      "fragment_id": "fragment_garlet_broker_mars",
+      "summary": "**Dienos įrašas: 214-ieji ciklo metai. Entropijos koeficientas: 54%. Atmosferos slėgis: 980 hPa.**\n\n***\n\nGarletas P. patikslino kostiumo siūlės tiesumą ties dešiniuoju šonu. Žemės ..."
     }
   ]
 }

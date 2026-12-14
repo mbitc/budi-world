@@ -1399,3 +1399,26 @@ Bauderis paspaudė klaviatūros mygtuką ir nusiuntė žinutę į niekur. Jo sil
 
 ---
 
+## [ CIKLAS 179344 ] — 2026-12-14
+- **Faktas:** "Somali Airlines back in the sky after 35-year break"
+- **Fragmentas:** Transporteris link Majų centro (`fragment_garlet_broker_mars`)
+- **Emocinis krūvis:** 0.8 | **Sentimentas:** industrial_paranoia
+
+**Dienos įrašas: 214-ieji ciklo metai. Entropijos koeficientas: 54%. Atmosferos slėgis: 980 hPa.**
+
+***
+
+Garletas P. patikslino kostiumo siūlės tiesumą ties dešiniuoju šonu. Žemės maklerio rankinis laikrodis jau šešias valandas tiksėjo Marso laiku – jo ciferblatas buvo mechaniškai persuktas penkiasdešimt šešiomis minutėmis į priekį, prisitaikant prie vietinės gravimetrinės anomalijos. Ausinėse dešimtą kartą sukosi tas pats *acid jazz* taktas; vario dulkės nusėdo ant belaidžių ausinių pagalvėlių, traškėdamos nuo statinio krūvio. Transporterio kabinos stiklas buvo apneštas raudonu smėliu, bet matomumo perimetras pakako.
+
+Apatiniuose koridoriuose, kur 206-oji paralelė susiliejo su dumbležais, radijo imtuvai fiksavo naują transliaciją iš tolimo, beveik užmiršto sektoriaus: *„Somali Airlines vėl oruje po trisdešimt penkerių metų pertraukos“*. Pranešimas skambėjo pro metalinius liumenų garsiakalbius, plokščiai ir be emocijos. Pijus, sėdėdamas 16-ajame viešbučio aukšte melsvame senuolių fotelyje, tik tyliai patraukė dūmą iš RIP cigaretės, kurios alyvų aromatas maišėsi su švino dulkėmis. Ant jo kompiuterio plazminio monitoriaus stebėsenos taškas sekmadienio ritmu sekė vienintelio indiško tarakono maršrutą per grindjuostę.
+
+– Trisdešimt penkeri metai, – pro dantis pusrutulio terminale numetė Bauderis, mechaniniu judesiu užpildydamas silicio tirpalo piltuvą. Jo krautuvėlėje kondicionierius ūžė tolygiai, palaikydamas dvidešimt laipsnių temperatūrą, bet stiklinis Marso stogas virš galvos praleido ploną kosminio spinduliavimo šviesą. – Metalas pūva ilgiau nei žmonių atmintis.
+
+Majų administracijos centre ponia Wau Ku (Ilis) stovėjo prie panoraminio lango, apjuosta rausvų plaukų aureolės. Jos manikiūruoti pirštai švelniai palytėjo Garleto P. petį, kai šis ant stalo padėjo pluoštą popierių su žetonų kreditų schemomis. 
+
+– Bandzinai auga greitai, Garletai, – ištarė ji, o automatizuotos švieslentės kampe kvaksėdamos pranešė apie naujų bioprimatų partijos registraciją C4 kvadrate. – Tik nepamirškite, kad oras čia kainuoja daugiau nei kuras. Net ir tiems, kurie grįžta po trisdešimt penkerių metų pauzės.
+
+Tuo tarpu Vauris sėdėjo senojoje dechlorizacijos stotyje. Propano-azoto rūgšties židinys šnypštė, liepsnos vilnijimas metė ilgus, trūkinėjančius šešėlius ant aprūkusių betono sienų. Jo rankos, atpratusios nuo bet kokio žmogiško kontakto, gniaužė dūzgiančio elektrinio skuterio gumines rankenas. Centrinis monitorius mirksėjo raudona lempute – silicio stoka stotyje pasiekė kritinę ribą, bet Vaurio tai nejaudino. Jis tiesiog stebėjo, kaip žydra ugnies šerdis ryja paskutinius deguonies likučius, o ausyse tebeskambėjo tolimas, seniems motorams netipiškas *Somali* lėktuvo turbinų gaudesys, atsimušantis į dykumos plokštumas.
+
+---
+
