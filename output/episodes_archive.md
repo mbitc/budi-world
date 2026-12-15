@@ -1422,3 +1422,38 @@ Tuo tarpu Vauris sėdėjo senojoje dechlorizacijos stotyje. Propano-azoto rūgš
 
 ---
 
+## [ CIKLAS 179345 ] — 2026-12-15
+- **Faktas:** "Venezuela pardons more than 1,000 people detained over political protests"
+- **Fragmentas:** Bauderio ir Ko. klientų priimamasis (`fragment_bauder_reception`)
+- **Emocinis krūvis:** 0.8 | **Sentimentas:** industrial_paranoia
+
+Dizaino ir silicio dulkės nusėdo ant padangų protektorių. Vauris išjungė dūzgiančio skuterio variklį. Baterijos rodmuo svyravo ties kritine dešimtimi procentų, o delnai, ilgai spausti prie gumezituotų rankenų, tebejautė vibraciją. Aplinkui – drėgnas Bauderio ir Ko. priimamojo betonas. 
+
+Ant sienų tvirtintos smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija, nors pro mikrotrūkimus pastato struktūroje vis tiek smelkėsi pramoninio tepalo ir drėgmės tvaikas. Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Tūkstantis trisšimtai keturiasdešimt du politinio režimo sulaikytieji šiandien gavo generuotus amnestijos kodus iš centrinės Karibų-Pietų Amerikos terminalo linijos; biurokratiniai konvejeriai pagaliau atidarė grotas. Pasaulio mechanizmai atsileido per milimetrą, bet trintis išliko ta pati.
+
+Bauderis, sėdėdamas už silicio tirpalo užpildymo sistemos, reguliavo slėgį kavinuke. Jo pirštai, nudaužyti per Marso C4 kvadratų montavimo darbus, mikliai lietė portatyvo klavišus. 
+
+– Atleisti, paleisti, ištrinti iš sąrašų, – Bauderis prunkštelėjo, stumtelėdamas Vauriui puodelį. – Žetonai nurašyti, celės ištuštintos. Sistema bando išplauti savo paties fekalijas, Vauri. Tik mechanika nuo to švaresnė netampa.
+
+Vauris įsmuko į minkštą krėslą. Karštas šokoladas degino liežuvį, tirštas ir sintetinės kakavos kvapo. Iš giliųjų pasąmonės sluoksnių, maitinamų nusidėvėjusio silicio impulsų, išrinto klausimas apie Marso bandzinų plantacijas. Ten, po stikliniu stogu, raudono smėlio laukuose, konfiskuota žemė vėl turėjo tapti vertybinių popierių dalimi.
+
+Tuo tarpu 16-ajame viešbučio aukšte Pijus spoksojo į plazminį monitorių. Jo izoliacijos indeksas siekė devyniasdešimt procentų. Ant stalo dūmėjo lengva RIP cigaretė su alyvų aromatu, o šalia, perbraukęs celiuliozės lapą, vienišas indiškas tarakonas tikrino kampo kvadratūrą. Pijus patraukė dūmą, stebėdamas, kaip naujoji administratorė Aja per beremius akinius skrupulingai registruoja naujųjų amnestuotųjų srautus, paskirstydama triušio troškinio porcijas ir nurodymus.
+
+Vestibiulyje Garletas P., tikrindamas Marso laiku nustatyto rankinio laikrodžio dantračių eigą, derėjosi su ponią Wau Ku. Jos raudonų plaukų aureolė švietė blėstančioje neoninėje šviesoje, o manikiūruoti pirštai ramiai lietė stiklinio staliuko paviršių.
+
+– Verslo planas paruoštas, Ilis, – Garletas sučežino dokumentais. – Viskas paskaičiuota. Tūkstantis paleistų kūnų reikalauja darbo jėgos. Bandzinų plantacijos C4 kvadrate duos pelną per pirmuosius tris ketvirčius.
+
+Vauris krėsle giliai įkvėpė melsvo barhato ir padangų gumos kokteilį. Jo portatyve cypė ci-di grotuvas, o lauke, ant 206-osios paralelės dumbležų, sintetinės vaivorykštės ir toliau mirgėjo virš pramoninių nuotekų lovių. Pasaulis judėjo. Relė po relės, grandinė po grandinės, sistema tikrino pati save.
+
+---
+
+### DIENOS ĮRAŠAS: KODAS #850-VEN
+
+- **Laikas:** 04:15 zonos laiku
+- **Koordinatės:** Bauderio ir Ko. priimamasis / 206-oji paralelė
+- **Sistema:** Vykdomas masinis sulaikytųjų išlaisvinimo protokolas (Pietų Amerikos sektorinė amnestija).
+- **Entropijos indeksas:** 42.5 (kyla dėl netolygaus kuro degimo dechlorizacijos stotyje).
+- **Pastabos:** Vaurio aparatinė būsena stabili. Reikalaujamas papildomas silicio filtras kavinukės siurbliui. Bandzinų plantacijų akcijų paketas pervedamas į Garleto P. terminalą. Tyla išlaikyta.
+
+---
+

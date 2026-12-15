@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179344,
-  "last_updated": "2026-12-14",
+  "cycle_id": 179345,
+  "last_updated": "2026-12-15",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -35,13 +35,13 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_garlet_broker_mars",
-      "chapter": "Bandzinai–Marso ateitis / Bioprimatų streikas",
-      "character_id": "garlet_p",
-      "setting": "Transporteris link Majų centro",
-      "text": "Senas Žemės makleris Garletas P. perskaitė apie Marse dalinamus sklypus ir bandzinų derlių. Persistatęs rankinį laikrodį į Marso laiką ir ausinėse pasileidęs acid jazz, jis skrodė raudonąją atmosferą transporteriu, pasiruošęs kurti kreditus savo žetone."
+      "id": "fragment_bauder_reception",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "Bauderio ir Ko. klientų priimamasis",
+      "text": "Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Vauris įžengė į Bauderio ir Ko. priimamąjį, kur smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija. Įsmukęs į minkštą krėslą su karštu šokoladu, iš pasąmonės išritino klausimą apie Marso bandzinų plantacijas."
     },
-    "real_world_fact": "Somali Airlines back in the sky after 35-year break",
+    "real_world_fact": "Venezuela pardons more than 1,000 people detained over political protests",
     "emotional_load": 0.8
   },
   "characters": [
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179340,
-      "fact": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "fragment_id": "fragment_bauder_reception",
-      "summary": "Askezyje skruzdėlynas konvulsiškai tampė nervus tų, kurie dar tikėjosi rasti ramybę. Betonas ir nusidėvėjęs silicis šiais metais reikalavo vis daugiau resursų, o biurokratinė trint..."
-    },
-    {
       "cycle": 179341,
       "fact": "'American Pie' singer-songwriter Don McLean dies at 81",
       "fragment_id": "fragment_pijus_16th_floor",
@@ -265,6 +259,12 @@
       "fact": "Somali Airlines back in the sky after 35-year break",
       "fragment_id": "fragment_garlet_broker_mars",
       "summary": "**Dienos įrašas: 214-ieji ciklo metai. Entropijos koeficientas: 54%. Atmosferos slėgis: 980 hPa.**\n\n***\n\nGarletas P. patikslino kostiumo siūlės tiesumą ties dešiniuoju šonu. Žemės ..."
+    },
+    {
+      "cycle": 179345,
+      "fact": "Venezuela pardons more than 1,000 people detained over political protests",
+      "fragment_id": "fragment_bauder_reception",
+      "summary": "Dizaino ir silicio dulkės nusėdo ant padangų protektorių. Vauris išjungė dūzgiančio skuterio variklį. Baterijos rodmuo svyravo ties kritine dešimtimi procentų, o delnai, ilgai spau..."
     }
   ]
 }
