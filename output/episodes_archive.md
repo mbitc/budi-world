@@ -1457,3 +1457,29 @@ Vauris krėsle giliai įkvėpė melsvo barhato ir padangų gumos kokteilį. Jo p
 
 ---
 
+## [ CIKLAS 179346 ] — 2026-12-16
+- **Faktas:** "Trump agrees to answer questions under oath in BBC defamation lawsuit"
+- **Fragmentas:** Viešbučio 16-as aukštas (`fragment_pijus_16th_floor`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+Šešioliktame aukšte tyla turėjo svorį. Ji nusėdo ant palangių kartu su radioaktyviomis dulkėmis ir nelygiais betono sluoksniais, kuriuos per trisdešimt metų išvagojo kapiliarinė drėgmė. Pijus tūnojo melsvame senuolių fotelyje, kurio porankiai jau buvo įtrūkę, atvėrimo siūlėse palikdami geltoną porolono pūvėsinį. Jo akys, paraudusios nuo nuolatinio žiūrėjimo į plazminį monitorių, sekė vienišą indišką tarakoną. Vabzdys traškino chitiną dulkėtu grindjuostės kampu, kryptingai ropriedamas link aprūdijusio radiatoriaus sekcijos.
+
+Kompiuterio tyla buvo mechaninė. Kartkartėmis ją skaidydavo tik lašėjimas iš virtuvelės čiaupo – vanduo krito į emaliuotą kriauklę reguliariais, trisdešimties sekundžių intervalais, palikdamas kalkių žiedą. Pijus užsitraukė lengvą RIP cigaretę; alyvų aromatas susimaišė su kambaryje tvyrančiu senos sintetinės gumos ir nusidėvėjusio silicio tvaiku. Ekranas mirktelėjo. Tinklo plokštė gaudė blausius signalus iš apatinių lygmenų, kur Majų administracijos centras dabar sprendė teisinius ginčus dėl autorinių teisių ir šmeižto.
+
+Portatyve pro vėdryno šnypštimą pasiekė fragmentas iš Žemės archyvų: teisiniai mechanizmai reikalavo atsakymų priesaikos akivaizdoje. BBC ieškinio protokolai perbėgo per sisteminius filtrus, o transliacijos srautas reikalavo verifikacijos. Pijus pasilenkė prie klaviatūros. Jo pirštai, sausi ir giliai įskilę nuo šalto silicio tirpalo, prilietė mygtukus. Kiekvienas paspaudimas suskambo metaliniu *klik*. 
+
+– Melas matuojamas ne intonacija, o grandinės varža, – sumurmėjo jis į tuščią kambarį, kurio sienose aidėjo jo paties balsas.
+
+Apatiniuose blokuose, Bauderio krautuvėlėje, šiuo metu veikė silicio tirpalo užpildymo sistema. Bau, buvęs Marso C4 vadovas, gurkšnojo karštą kavą ir abejingai stebėjo, kaip IRC kanalas `#budi` mirksi pranešimais apie teismus Žemėje. Jam šis biurokratinis absurdas kėlė tik sausą, mechaninį juoką. Aja tuo metu vestibiulyje neatlygintinai derino padėklą su triušio troškiniu, o berėmiai akinukai spaudė jos nosies tiltelį. 
+
+Vauris, pasiekęs senąją dechlorizacijos stotį, spaudė dūzgiančio skuterio vairą, kol propano-azoto rūgšties židinys šnypštė švininiame rūke. Jo izoliacijos indeksas siekė aštuoniasdešimt penkis punktus. Ten, viršuje, Pijus vis dar svorį metė ant klaviatūros, bandydamas sukurti sąmoningą absoliuto sistemą, kuriai jokios priesaikos nebūtų reikalingos.
+
+---
+
+**DIENOS ĮRAŠAS: 206-oji paralelė**
+- **Laikas:** 04:12:09 (Marso laikas)
+- **Atmosfera:** Drėgmė 14%, slėgis stabilizuotas, silicio sąnaudos viršija normą 3.2%.
+- **Sisteminė pastaba:** Teisiniai dokumentai dėl šmeižto ir priesaikų pateikti apdorojimui. Tarakonas 16-ame aukšte pakeitė judėjimo trajektoriją į kairę. Subalansuota tyla nepažeista.
+
+---
+
