@@ -1483,3 +1483,21 @@ Vauris, pasiekęs senąją dechlorizacijos stotį, spaudė dūzgiančio skuterio
 
 ---
 
+## [ CIKLAS 179347 ] — 2026-12-17
+- **Faktas:** "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election"
+- **Fragmentas:** 206-oji paralelė link Askezi (`fragment_scooter_206`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+206-oji paralelė link Askezi dvelkė sudegusio tekstolito ir šlapio asfalto tvaiku. Žalsvai elektriniame danguje mirgėjo įspėjimas: „SILICIO TIREOLIO LIKUTIS – 1.4%“. Vauris atsisėdo ant dūzgiančio skuterio, nuspaudė kairįjį rankenos varžtą ir pajuto, kaip vibracija permuša per pavargusius riešus. Izoliacijos indeksas siekė 85. Pakelėje plytėjo dumbležiai, dvokiantys išmatomis, amoniaku ir prasto, reaktoriaus nuograndų kuro degėsiais. Virš tų patamsėjusių kūdrų žaižaravo sintetinės vaivorykštės, rodančios virtualias bandzinų plantacijų akcijas Marso C4 kvadrate.
+
+Perjungęs skuterį į autopilotoną, Vauris pasinėrė į ci-di grotuvo garsus. Mechaninis galvutės caksėjimas atmušė ritmą į seną nešiojamąjį portatyvą. Tuo tarpu Majų administracijos centre, po Marso stikliniu stogu, Garletas P. tikrino savo kostiumo siūlių tiesumą. Jo rankinis laikrodis signalizavo Paryžiaus apeliacinio teismo nuosprendžio ciklą. Salėje kvepėjo sausu biogenomų pelenais ir senu popieriumi. Ponia Wau Ku (Ilis), lengvai palietusi Garleto petį manikiūruotu pirštu, ramiai tarė: 
+– Teisminis mechanizmas dėl biudžetinių lėšų pasisavinimo apeliacijos startuoja prieš pat rinkimų ciklą. Byla vėl paleidžiama per instancijas. Jei sistema sutrūkinės Senojoje Žemėje, mūsų bandzinų kreditai žetone praras padengimą.
+
+Garletas P. linktelėjo, nuspausdamas ausinių mygtuką, kur grojo monotoniškas acid jazz. Jo fatigue (nuovargis) siekė šimtą procentų, kaip ir visiems likusiems šios realybės mazgams. 
+
+Tolėliau, 16-ajame viešbučio aukšte, Pijus spoksojo į plazminį monitorių. Sienomis lėtai ropojo vienišas indiškas tarakonas, palikdamas blizgų pėdsaką ant tinko. Pijus įtraukė lengvą RIP cigaretę su alyvų aromatu ir užsikosėjo. Kriauklėje ritmiškai lašėjo vanduo – *laš... laš...* – matuodamas absoliučią tylą. Aja tuo tarpu vestibiulyje nešiojo padėklą su triušio troškiniu, jos beremiai akinukai nubėgo nuo virtuvės garų, bet ji šypsojosi kerinčia, mechaniškai tikslia šypsena, vykdydama 30-ojo izoliacijos indekso nurodymus.
+
+Vaurio skuteris slydo per dumbležius. Prietaisų skydelyje mirgėjo pranešimas apie teisinį precedentinį filtrą iš Paryžiaus: „Mūsų lėšų paskirstymo algoritmas užstrigo teismų relėse“. Vauris užsimerkė. Jo gūžtoje, Senojoje dechlorizacijos stotyje, šnypštė propano-azoto rūgšties židinys, o deimantinio laikotarpio prisiminimai tirpo kaip silicio tirpalas pavasario danguje.
+
+---
+

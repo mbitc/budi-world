@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179346,
-  "last_updated": "2026-12-16",
+  "cycle_id": 179347,
+  "last_updated": "2026-12-17",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -35,13 +35,13 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_16th_floor",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio 16-as aukštas",
-      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
+      "id": "fragment_scooter_206",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "206-oji paralelė link Askezi",
+      "text": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Pakelėje pasimatė dumbležiai, dvokiantys išmatomis ir prasto kuro degėsiais, o viršuje žaižaravo sintetinės vaivorykštės. Skuterį perjungęs į auto pilotą, Vauris pasinėrė į ci-di grotuvo garsus."
     },
-    "real_world_fact": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "real_world_fact": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
     "emotional_load": 0.5
   },
   "characters": [
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179342,
-      "fact": "Puigdemont returns to Catalonia. Can he revive its independence push?",
-      "fragment_id": "fragment_pijus_aje_meeting",
-      "summary": "Šešioliktame aukšte plazminis monitorius cypė aukštu, pusantro kiloherco dažniu. Ekranas mirguliavo, išspjaudamas duomenų srautus iš Žemės sektorinių archyvų. Antraštė trūkinėjo ta..."
-    },
-    {
       "cycle": 179343,
       "fact": "Nearly 1,000 Santas take over London streets for charity ride",
       "fragment_id": "fragment_bauder_mars_c4",
@@ -265,6 +259,12 @@
       "fact": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
       "fragment_id": "fragment_pijus_16th_floor",
       "summary": "Šešioliktame aukšte tyla turėjo svorį. Ji nusėdo ant palangių kartu su radioaktyviomis dulkėmis ir nelygiais betono sluoksniais, kuriuos per trisdešimt metų išvagojo kapiliarinė dr..."
+    },
+    {
+      "cycle": 179347,
+      "fact": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
+      "fragment_id": "fragment_scooter_206",
+      "summary": "206-oji paralelė link Askezi dvelkė sudegusio tekstolito ir šlapio asfalto tvaiku. Žalsvai elektriniame danguje mirgėjo įspėjimas: „SILICIO TIREOLIO LIKUTIS – 1.4%“. Vauris atsisėd..."
     }
   ]
 }
