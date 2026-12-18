@@ -1501,3 +1501,35 @@ Vaurio skuteris slydo per dumbležius. Prietaisų skydelyje mirgėjo pranešimas
 
 ---
 
+## [ CIKLAS 179348 ] — 2026-12-18
+- **Faktas:** "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup"
+- **Fragmentas:** Viešbučio stiklinis vestibiulis (`fragment_pijus_aje_meeting`)
+- **Emocinis krūvis:** 0.8 | **Sentimentas:** industrial_paranoia
+
+Šešioliktojo aukšto stikliniame vestibiulyje dulkės sėdėjo ant palangių sluoksniu, matuojamu milimetrais. Plazminio monitoriaus karkasas zirzė 50 hercų dažniu, skleisdamas pilkšvą, neryškią šviesą į melsvą senuolių fotelį. Pijus braukė nago galu per porankio audinį, tikrindamas siūlių atsparumą trinčiai. Jo kairėje, ant žalio plastiko padėklo, dūmė triušio troškinys ir keramikinis puodelis su tirštu, riebiu karštuoju šokoladu, kurio paviršiuje plaukiojo plona riebalų plėvelė.
+
+Aja stovėjo prie įėjimo, prispaudusi berėmius akinukus prie nosies tiltelio. Jos pirštai gniaužė odinę užrašinę. 
+
+– Skaičiai sueina, – tarė ji, o jos balsas atsimušė į betonines sienas be aidėjimo. – Pirmas sektorius praneša apie stabilų slėgį. Nulis nukrypimų.
+
+Pijus nepakėlė akių. Jo žvilgsnis sekė pavienio indiškojo tarakono trajektoriją per grindjuostės įtrūkimą. Tarakonas sustojo, pakėlė anteną, pajuto šilumą iš virtuvinės zonos ir vėl pasileido į priekį, atlikdamas trumpą, staigų reidą per linoleumo siūlę. Kaip koks Nyoni per penkiasdešimtąją minutę prieš Bornmutą – jaunas, sausgyslėtas bioprodas, vienu klaidinančiu judesiu permecęs kūną pro tris gynėjus, palikdamas tik nusidėvėjusio silicio trintį ir švilpiantį ventiliacijos orą tribūnose. Solo reidas per tuščią lauką, kur vėjas švilpia pro kiaurymių blokų sienas.
+
+Tuo metu Bauderis krautuvėlėje Nr. 4 spaudė silicio tirpalo užpildymo sistemos svirtį. Skystis bulgavo guminėje žarnoje, o manometro rodyklė svyravo ties 3,4 baro riba. Portatyve mirgėjo IRC kanalas `#budi`, kuriame kiti rekrutai metė bilietus ir skundėsi dehidracija. Bau nusijuokė, nusibraukdamas tepalo dėmę nuo kaktos, ir dirstelėjo į viršų, kur per stiklinį Marso stogą matėsi blausus Deimo diskas.
+
+– Viskas juda, – pasakė jis tuščiai patalpai, kurioje vėsus kondicionierius pūtė sintetinį gėlių aromatą į veidą. 
+
+Toli pietuose, tarp dumbležų ir 206-osios paralelės, Vauris stūmė elektrinio skuterio vairą per purvą. Akumuliatoriaus indikatorius mirgėjo raudonai – liko 4 procentai energijos. Jo portatyve ci-di grotuvas toliau suko seną diską, o ratas klampojo per sintetinę vaivorykštę, palikdamas gilias vėžėse drėgnas provėžas. Propano-azoto rūgšties židinys senojoje dechlorizacijos stotyje dabar rėkė tik atmintyje, bet šiluma dar tebebuvo pirštų galiukuose.
+
+Pijus pakėlė puodelį, gurkštelėjo kartaus šokolado ir pajuto, kaip sunkumas užgulė krūtinę. Izoliacijos indeksas – 90. Sistema veikė.
+
+***
+
+**DIENOS ĮRAŠAS: 206-oji paralelė / 16-as aukštas**
+*   **Data:** 114-ieji rekonstrukcijos metai
+*   **Subjektai:** Pijus, Aja, Vauris, Bau.
+*   **Fiziniai parametrai:** Oro drėgmė vestibiulyje – 42%, temperatūra – 18.4 °C. Plazminio monitoriaus resursas išnaudotas 89%. 
+*   **Kritiniai įvykiai:** Užfiksuotas sėkmingas energijos perskirstymas iš dechlorizacijos bokštų į centrinį mazgą. Bioprodukto Nyoni trajektorijos analogas patvirtintas simuliacinėje lentelėje Nr. 7. Tarakono gyvybiniai ženklai stabiliame intervale.
+*   **Pastabos:** Pijus suvartojo karštą šokoladą. Aja užregistravo paskutinį pranešimą. Tyla laikosi pagal normatyvą.
+
+---
+
