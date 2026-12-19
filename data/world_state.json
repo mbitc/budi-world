@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179348,
-  "last_updated": "2026-12-18",
+  "cycle_id": 179349,
+  "last_updated": "2026-12-19",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.8,
+    "emotional_load": 0.87,
     "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_aje_meeting",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio stiklinis vestibiulis",
-      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
+      "id": "fragment_bauder_reception",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "Bauderio ir Ko. klientų priimamasis",
+      "text": "Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Vauris įžengė į Bauderio ir Ko. priimamąjį, kur smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija. Įsmukęs į minkštą krėslą su karštu šokoladu, iš pasąmonės išritino klausimą apie Marso bandzinų plantacijas."
     },
-    "real_world_fact": "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup",
-    "emotional_load": 0.8
+    "real_world_fact": "Stock markets rally for 3rd straight day after strong earnings results",
+    "emotional_load": 0.87
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179344,
-      "fact": "Somali Airlines back in the sky after 35-year break",
-      "fragment_id": "fragment_garlet_broker_mars",
-      "summary": "**Dienos įrašas: 214-ieji ciklo metai. Entropijos koeficientas: 54%. Atmosferos slėgis: 980 hPa.**\n\n***\n\nGarletas P. patikslino kostiumo siūlės tiesumą ties dešiniuoju šonu. Žemės ..."
-    },
-    {
       "cycle": 179345,
       "fact": "Venezuela pardons more than 1,000 people detained over political protests",
       "fragment_id": "fragment_bauder_reception",
@@ -265,6 +259,12 @@
       "fact": "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup",
       "fragment_id": "fragment_pijus_aje_meeting",
       "summary": "Šešioliktojo aukšto stikliniame vestibiulyje dulkės sėdėjo ant palangių sluoksniu, matuojamu milimetrais. Plazminio monitoriaus karkasas zirzė 50 hercų dažniu, skleisdamas pilkšvą,..."
+    },
+    {
+      "cycle": 179349,
+      "fact": "Stock markets rally for 3rd straight day after strong earnings results",
+      "fragment_id": "fragment_bauder_reception",
+      "summary": "Bauderio ir Ko. priimamajame melsvas barhatas sugėrė triukšmą, palikdamas tik kondicionieriaus kompresoriaus žemą dūzgimą. Plastiko plokštės ant sienų, smėliuotos per pastaruoju de..."
     }
   ]
 }

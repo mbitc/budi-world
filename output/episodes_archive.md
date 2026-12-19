@@ -1533,3 +1533,30 @@ Pijus pakėlė puodelį, gurkštelėjo kartaus šokolado ir pajuto, kaip sunkuma
 
 ---
 
+## [ CIKLAS 179349 ] — 2026-12-19
+- **Faktas:** "Stock markets rally for 3rd straight day after strong earnings results"
+- **Fragmentas:** Bauderio ir Ko. klientų priimamasis (`fragment_bauder_reception`)
+- **Emocinis krūvis:** 0.87 | **Sentimentas:** industrial_paranoia
+
+Bauderio ir Ko. priimamajame melsvas barhatas sugėrė triukšmą, palikdamas tik kondicionieriaus kompresoriaus žemą dūzgimą. Plastiko plokštės ant sienų, smėliuotos per pastaruoju dešimtmečiu kilusias silicio audras, atspindėjo blyškią Marso saulės šviesą. Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones, o terminalų ekranuose jau trečią parą muštis kilę biržos rodikliai traukė skaitmenines kreives aukštyn. Prie pelningumo ataskaitų prisirišę algoritmai skaičiavo dividendus, bet patalpoje tvyrojo tik chemiškai išvalytas oras ir deginto cukraus kvapas.
+
+Vauris įžengė tyliai, nustumdamas elektrinio skuterio vairą į kampą. Jo pirštai, atpratę nuo šiltų patalpų, dar tebelaikė kuro talpos kvapą. Jo izoliacijos indeksas siekė 85 procentus – skaičius, kurį rodė po odą įaugęs žetonas. Bauderis pasitiko jį už silicio tirpalo užpildymo sistemos stovo, lengvai spragtelėdamas relėmis.
+
+– Trečia diena, Vauri. C4 sektoriaus popieriai šauna viršon, o tu vis dar kvepi dechlorizacijos dūmais, – Bauderis pastūmė per stalą puodelį su karštu šokoladu. Skystis buvo tirštas, sunkiai svyrauti pradmenyse, bet sušildė delnus. – Garletas P. jau nuo ryto skaičiuoja Marso bandzinų plantacijų maržą. Sako, kad derlius padengs visus senus Žemės kreditus.
+
+Vauris atsisėdo į minkštą krėslą. Jo sąmonė iš pasąmonės ritino senus vaizdus: deimantinio laikotarpio prisiminimus, propano-azoto rūgšties židinio šnypštimą stotyje ir mintį, kad pelno marža tėra dar viena iliuzija metaliniame narve.
+
+Tuo tarpu šešioliktame aukšte Pijus spoksojo į plazminį monitorių. Vienišas indiškas tarakonas lėtai ropojo per stiklinį paviršių, palikdamas silpną riebalų pėdsaką. Pijus užtraukė lengvą RIP cigaretę su alyvų aromatu; dūmas lėtai kilo link lubų, kur kabėjo seni identifikavimo žetonai. Aja, praeidama pro šalį su beremiais akinukais, tyliai užfiksavo kavinukės lankytojų srautą – biržos pakilimas atvijo net tuos, kurie dešimtmečius sėdėjo rūsiuose.
+
+Vestibiulyje ponia Wau Ku, liesdama Garleto P. kostiumo siūlę manikiūruotais pirštais, šypsojosi. Jos raudonų plaukų aureolė žibėjo po dirbtinėmis lemputėmis, o stiklinė užeigos staliuko prieiga kvaksėjo, pranešdama apie naują pelno bangą. Garletas P., reguliuodamas laikrodį pagal Marso laiką, tikrino dokumentus.
+
+Vauris gurkštelėjo šokolado. Karmelinis saldumas sunkiai gulė ant skrandžio sienelių. 
+
+***
+
+**DIENOS ĮRAŠAS: 2147-ieji, C4 Kvadratas**
+- **Sistemos entropija:** 38%
+- **Veiksmo žurnalas:** Biržos indeksai kilo trečią dieną iš eilės remdamiesi manipuliacinėmis bandzinų plantacijų ataskaitomis. Vauris užregistruotas Bauderio priimamajame; fizinis nuovargis – kritinis (100%). Pijus šešioliktame aukšte fiksuoja tarakono judėjimo trajektoriją. Atmosferos drėgmė – 22%. Silicio atsargos senka.
+
+---
+
