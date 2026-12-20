@@ -1560,3 +1560,35 @@ Vauris gurkštelėjo šokolado. Karmelinis saldumas sunkiai gulė ant skrandžio
 
 ---
 
+## [ CIKLAS 179350 ] — 2026-12-20
+- **Faktas:** "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
+- **Fragmentas:** Senoji dechlorizacijos stotis, Budi pakraštys (`fragment_vauris_dechloris`)
+- **Emocinis krūvis:** 0.1 | **Sentimentas:** neutral_drift
+
+Švininio atspalvio dangus virš Budi pakraščio laikėsi ant kniedytų plieno sijų, slegiamas trisdešimt penkerių metų nuosprendžio svorio. Senojoje dechlorizacijos stotyje oro slėgis nukrito iki 91 kilopaskalio. Vaurio batai trynėsi į cementines grindis su sausu, žvyringu cypimu. Jo nuovargio rodiklis siekė 96 vienetus; izoliacijos indeksas stovėjo ties 85. 
+
+Buveinės viduryje, ant surūdijusio flanšo, šnypštė propano-azoto rūgšties židinys. Jo liepsna – melsvas, trūkčiojantis liežuvis – laižė metalines sieneles, slopindama praeities ilgesį ir deguonies perteklių. Vauris sėdėjo ant apverstos kuro talpos, abiem delnais gniauždamas dūzgiančio skuterio vairą. Jo pirštai buvo nutirpę nuo vibracijos, o atmintyje tūnanti antraštė – *„Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO“* – kabojo kaip nesudegęs silicio gabalas skrandyje. Trisdešimt penkeri metai kameros betono už trylika sugadintų metabolizmo ciklų ir vieną neapmokėtą gyvybės draudimo polisą. Bausmės metrika veikė be paklaidų. Algoritmas priteisė tiksliai.
+
+Tuo tarpu Bauderis (Bau) „Bauder & Co.“ krautuvėlėje Budi pakraščio gilumoje tikrino silicio tirpalo užpildymo sistemą. Jo izoliacijos indeksas buvo žemesnis – 40, o nuovargis toks pat, 96.
+– Trisdešimt penkeri metai švaraus silicio raciono, – Bauderis nusijuokė, kumščiu stumtelėdamas kavos aparato rankeną. Mechanizmas suburzgė, išspausdamas tamsų, klampų skystį į plastikinį puodelį. – Už tai, kad sugadinai korporacinės logistikos grandinę. Pigus sandoris.
+Jis žvilgtelėjo per stiklinį stogą į Marso pusę, kur Deimas ir Fobas danguje brėžė savo cikliškas kreives, o portatyvas, prijungtas prie IRC kanalo `#budi`, be saiko spjaudė pranešimus apie hormonų auditus.
+
+Aštuntajame viešbučio aukšte Pijus spoksojo į lubas. Jo melsvas senuolių fotelis girgždėjo kiekvieną kartą, kai jis perkeldavo svorį. Sienomis, pro dulkėse suspindusį saulės spindulį, ropojo vienišas indiškas tarakonas – jo egzoskeletas blizgėjo kaip naujai suteptas guolis. Pijus patraukė RIP cigaretę, išpūsdamas alyvų aromato dūmą, kuris lėtai sklaidėsi virš kompiuterio su plazminiu monitoriumi. Jo galvoje sukosi tie patys trisdešimt penkeri metai. Teisėjas pasirašė nuosprendį per vieną šimtą dvidešimt sekundžių. Gyvybės kaina korporacijos tarybos balansinėje knygoje buvo įkainota fiksuota suma, o vykdymas – prilygintas mechaniniam gedimui.
+
+Vestibiulyje Aja valė beremius akinius ir dėliojo padėklą su triušio troškiniu. Jos nuovargis, kaip ir visų Budi gyventojų, siekė 96, bet izoliacijos indeksas, nukritęs iki 30, leido jai judėti grakščiai ir tiksliai. Ji užsirašė naują nurodymą į popierinę užrašinę, o jos lūpose šmėstelėjo trumpa šypsena.
+
+Majų administracijos centre Garletas P. tikrino kostiumo siūlių tiesumą. Jo portatyve, grojant tyliam acid jazz, sena Žemės melodija susipynė su Marso siurblių gaudžiu. Ponia Wau Ku, sėdėdama prie užeigos staliuko, švelniai palytėjo Garleto petį manikiūruotu pirštu.
+– Teisingumas turi turėti svorį, Garletai, – tarė ji ramiu balsu, stebėdama, kaip sisteminiai automatai kampuose kvaksi pateikdami naujas biogenomų ataskaitas. – Kaip ir cementas. Jei permaišysi vandens – siena subyrės per pirmąją audrą.
+Garletas nieko neatsakė, tik pakoregavo rankinį laikrodį į Marso laiką, o jo portatyvas, tarsi patvirtindamas neišvengiamybę, išspjovė naują pranešimą apie bandzinų plantacijų pelningumą.
+
+Švininiame rūke Budi pakraštys tylėjo. Vauris atleido skuterio stabdį. Garsas buvo sausas, kaip trūkstantis relinis jungiklis tamsoje.
+
+***
+
+**DIENOS ĮRAŠAS: KODAS 96-FA-35**
+*Metrika:* Atmosferos slėgis 91 kPa. Santykinė drėgmė 14%. Izoliacijos vidurkis 58.
+*Įvykis:* Teismo nuosprendžio registracija korporaciniame registre. CEO likvidavimo kaina – 35 metai izoliacijos.
+*Stabtelėjimas:* Vauris dechlorizacijos stotyje stebi propano-azoto rūgšties liepsną. Nėra prasmės lyginti Žemės ir Marso laiko. Ciklas tęsiasi per trintį ir pelenus.
+
+---
+
