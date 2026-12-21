@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179350,
-  "last_updated": "2026-12-20",
+  "cycle_id": 179351,
+  "last_updated": "2026-12-21",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.1,
+    "emotional_load": 0.5,
     "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_vauris_dechloris",
-      "chapter": "Budi liūdesys",
-      "character_id": "vauris",
-      "setting": "Senoji dechlorizacijos stotis, Budi pakraštys",
-      "text": "Po švininio atspalvio sukaustytu dangumi driekėsi surūdijusio geležies miestas. Sename dechlorizacijos bokšte Vaurio beprasmiškos dienos slinko lėtai, kaip rytais blėstantis rūkas. Buveinės viduryje visada šnypšdavo propano-azoto rūgšties židinys, slopinamai ramindamas praeities ilgesį."
+      "id": "fragment_wau_ku_meeting",
+      "chapter": "Bioprimatų streikas",
+      "character_id": "wau_ku",
+      "setting": "Majų administracijos centro vestibiulis ir užeigėlė",
+      "text": "Zujant robotams ir kvaksint automatams, Garleto petį palietė manikiūruoti pirštai. Tai buvo Ponia Wau Ku – atpažintas vaikystės draugas Ilis raudonais plaukais. Sėdint užeigėlėje prie besileidžiančios saulės, pokalbis liejosi bendromis formuluotėmis apie transformaciją ir Marso realybę."
     },
-    "real_world_fact": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "emotional_load": 0.1
+    "real_world_fact": "Tops and flops: Which AI predictions came true in 2026?",
+    "emotional_load": 0.5
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179346,
-      "fact": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "fragment_id": "fragment_pijus_16th_floor",
-      "summary": "Šešioliktame aukšte tyla turėjo svorį. Ji nusėdo ant palangių kartu su radioaktyviomis dulkėmis ir nelygiais betono sluoksniais, kuriuos per trisdešimt metų išvagojo kapiliarinė dr..."
-    },
-    {
       "cycle": 179347,
       "fact": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
       "fragment_id": "fragment_scooter_206",
@@ -265,6 +259,12 @@
       "fact": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "fragment_id": "fragment_vauris_dechloris",
       "summary": "Švininio atspalvio dangus virš Budi pakraščio laikėsi ant kniedytų plieno sijų, slegiamas trisdešimt penkerių metų nuosprendžio svorio. Senojoje dechlorizacijos stotyje oro slėgis ..."
+    },
+    {
+      "cycle": 179351,
+      "fact": "Tops and flops: Which AI predictions came true in 2026?",
+      "fragment_id": "fragment_wau_ku_meeting",
+      "summary": "Majų administracijos centro vestibiulyje grūstis pasiekė 0.5 apkrovos koeficientą. Oro kondicionieriai pūtė sausą, 14 procentų drėgmės Marso orą, kuris degino nosiaryklę. Perimetro..."
     }
   ]
 }

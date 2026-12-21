@@ -1592,3 +1592,28 @@ Garletas nieko neatsakė, tik pakoregavo rankinį laikrodį į Marso laiką, o j
 
 ---
 
+## [ CIKLAS 179351 ] — 2026-12-21
+- **Faktas:** "Tops and flops: Which AI predictions came true in 2026?"
+- **Fragmentas:** Majų administracijos centro vestibiulis ir užeigėlė (`fragment_wau_ku_meeting`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+Majų administracijos centro vestibiulyje grūstis pasiekė 0.5 apkrovos koeficientą. Oro kondicionieriai pūtė sausą, 14 procentų drėgmės Marso orą, kuris degino nosiaryklę. Perimetro švieslentėse mirgėjo metų pradžios prognozių ataskaitos: *„Tops and flops: 2026-ųjų algoritmų realybės patikra“*. Sistema pripažino, kad autonominiai pilotai ir sintetinės prognozės subyrėjo į betono dulkes, palikdamos tik biurokratinius karkasus ir dešimtis tūkstančių tonų nenaudojamo silicio.
+
+Automatai kvaksėjo kampuose, spjaudydami geltonus plastiko žetonus su bandzinų plantacijų akcijų koeficientais. Garletas P. tikrino savo rankinio chronometro tikslumą pagal Marso laiką. Jo kostiumas, siūtas iš pigios sintetinės vilnos, kairėje pažastyje jau skundėsi prakaito drėgme. Kelią blokavo trys zujantys valymo robotai, kurių guma obliavo granito grindis su metaliniu cypimu.
+
+– Ponas Garletas? – manikiūruoti pirštai lengvai, beveik nejuntamai palietė jo dešinį petį per audinio klostę.
+
+Garletas atsigręžė. Ponia Wau Ku stovėjo su raudonų plaukų aureole, kuri po neoninėmis vestibiulio lempomis atrodė kaip nusidėvėjęs laidų pluoštas. Jos veidas išlaikė nepriekaištingą, šaltą Majų administracijos vadovės simetriją, nors akyse žibėjo tas pats senas Žemės ilgesys, kurio algoritmai nesugebėjo ištrinti per tris dešimtmečius tremtyje.
+
+– Ilis? – Garleto gerklėje sušnypštė sausas oras.
+
+– Wau Ku, – ji pataisė beremius akinukus, kurių stiklai atspindėjo švieslentės užrašus apie 2026-ųjų technologinį fiasko. – Vardai čia tėra pasenusi metaduomenų eilutė, Garletai. Einam į užeigėlę, kol nesibaigė pietų pertraukos limitas. Saulėleidis pro stiklinį kupolą šiandien rodys penkiasdešimt antrąjį spektro toną.
+
+Jie patraukė per salę. Kairėje, prie prieigos terminalo, sėdėjo Aja – ji stropiai užsirašinėjo nurodymus į popierinę užrašinę, nes visi planšetiniai kompiuteriai prieš valandą blokavosi dėl centrinio serverio perkrovos. Ant jos padėklo stypsojo pusiau suvalgytas triušio troškinio dubenėlis ir karšto šokolado puodelis, kurio paviršiuje džiūvo riebalų plėvelė.
+
+Tuo tarpu anapus C4 kvadrato, Senojoje dechlorizacijos stotyje, Vauris sėdėjo apsuptas švininio dangaus ir propano-azoto rūgšties židinio šnypštimo. Jo izoliacijos indeksas siekė 85 punktus. Jis lėtai spaudė dūzgiančio skuterio vairą, o portatyve gurguliavo senas ci-di grotuvas, grojantis subyrėjusio pasaulio garsus. Vauris žiūrėjo į liepsnos vilnijimą ir laukė, kol silicio stoka sustabdys paskutinius stoties ventiliatorius. 
+
+O Pijus, sėdėdamas 16-ajame viešbučio aukšte, spoksojo į vienišą indišką tarakoną, ropojantį kalkėta siena. Jo rankose smilko RIP cigaretė su alyvų aromatu, o kriauklėje monotoniškai lašėjo vanduo – po lašą kas keturiasdešimt sekundžių. Sistema tylėjo. Prognozės pasitvirtino tik iš dalies, o išlikimas čia, po Marso stiklu, turėjo labai konkrečią, geležimi ir dulkėmis atsiduodančią kainą.
+
+---
+
