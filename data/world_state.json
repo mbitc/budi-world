@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179351,
-  "last_updated": "2026-12-21",
+  "cycle_id": 179352,
+  "last_updated": "2026-12-22",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -35,13 +35,13 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_wau_ku_meeting",
-      "chapter": "Bioprimatų streikas",
-      "character_id": "wau_ku",
-      "setting": "Majų administracijos centro vestibiulis ir užeigėlė",
-      "text": "Zujant robotams ir kvaksint automatams, Garleto petį palietė manikiūruoti pirštai. Tai buvo Ponia Wau Ku – atpažintas vaikystės draugas Ilis raudonais plaukais. Sėdint užeigėlėje prie besileidžiančios saulės, pokalbis liejosi bendromis formuluotėmis apie transformaciją ir Marso realybę."
+      "id": "fragment_garlet_broker_mars",
+      "chapter": "Bandzinai–Marso ateitis / Bioprimatų streikas",
+      "character_id": "garlet_p",
+      "setting": "Transporteris link Majų centro",
+      "text": "Senas Žemės makleris Garletas P. perskaitė apie Marse dalinamus sklypus ir bandzinų derlių. Persistatęs rankinį laikrodį į Marso laiką ir ausinėse pasileidęs acid jazz, jis skrodė raudonąją atmosferą transporteriu, pasiruošęs kurti kreditus savo žetone."
     },
-    "real_world_fact": "Tops and flops: Which AI predictions came true in 2026?",
+    "real_world_fact": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
     "emotional_load": 0.5
   },
   "characters": [
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179347,
-      "fact": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
-      "fragment_id": "fragment_scooter_206",
-      "summary": "206-oji paralelė link Askezi dvelkė sudegusio tekstolito ir šlapio asfalto tvaiku. Žalsvai elektriniame danguje mirgėjo įspėjimas: „SILICIO TIREOLIO LIKUTIS – 1.4%“. Vauris atsisėd..."
-    },
-    {
       "cycle": 179348,
       "fact": "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup",
       "fragment_id": "fragment_pijus_aje_meeting",
@@ -265,6 +259,12 @@
       "fact": "Tops and flops: Which AI predictions came true in 2026?",
       "fragment_id": "fragment_wau_ku_meeting",
       "summary": "Majų administracijos centro vestibiulyje grūstis pasiekė 0.5 apkrovos koeficientą. Oro kondicionieriai pūtė sausą, 14 procentų drėgmės Marso orą, kuris degino nosiaryklę. Perimetro..."
+    },
+    {
+      "cycle": 179352,
+      "fact": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
+      "fragment_id": "fragment_garlet_broker_mars",
+      "summary": "Transporteris kvepėjo karštu silikonu, sendintu poliesteriu ir dulkėtomis Marso dirvožemio išskalvomis. Garletas P. pasitaisė rankinį laikrodį, perstatydamas mechanizmą iš Žemės ek..."
     }
   ]
 }

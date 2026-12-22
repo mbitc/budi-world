@@ -1617,3 +1617,31 @@ O Pijus, sėdėdamas 16-ajame viešbučio aukšte, spoksojo į vienišą indišk
 
 ---
 
+## [ CIKLAS 179352 ] — 2026-12-22
+- **Faktas:** "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package"
+- **Fragmentas:** Transporteris link Majų centro (`fragment_garlet_broker_mars`)
+- **Emocinis krūvis:** 0.5 | **Sentimentas:** neutral_drift
+
+Transporteris kvepėjo karštu silikonu, sendintu poliesteriu ir dulkėtomis Marso dirvožemio išskalvomis. Garletas P. pasitaisė rankinį laikrodį, perstatydamas mechanizmą iš Žemės ekvivalentinių atskaitų į vietinį, sunkesnį Marso laiką. Ausinėse monotoniškai bumbsėjo *acid jazz* boso linija, maskuodama kairiojo variklio guolio cypimą. 
+
+Vašingtono kanceliarijos pranešimas pro šalčio tiltus pasiekė Majų centro terminalus: $1.8 milijardo vertės *Black Hawk* korpusų ir sraigtinio mazgo pirkimo paketas Kanados šiauriniam sektoriui buvo patvirtintas be didesnių biurokratinių trikdžių. Šis faktas Garletui reiškė viena – metalo laužo vertė biržose kils, o paskolos maržos pasislinks. Jis patikrino kostiumo antkrūtinio siūlių tiesumą. Portatyve mirgėjo bandzinų derliaus prognozės C4 kvadrate.
+
+– Jūsų dokumentai, ponas Garletai, – ponia Wau Ku (Ilis) švelniai paliesė jo petį manikiūruotu pirštu. Jos raudonų plaukų aureolė degė sausame stikliniame stogo apšvietime. – Majų administracija vertina stabilumą. Net jei Žemėje vis dar skaičiuojami sraigtasparnių rotoriai ir karinis plienas.
+
+Garletas sumirksėjo, išjungė ausines ir įsidėjo portatyvą į kišenę. 
+– Plienas lieka plienu, ponia Wau Ku. Tik čia jis dengiamas geležies oksidu. Man reikalingi sklypai su veikiančia laistymo sistema ir dešimt hektarų bandzinų. Žetone turiu pakankamai kreditų.
+
+Tuo metu 206-osios paralelės dumbležuose, kur oras tvaikė pelėsiais ir nekokybiško kuro degėsiais, Vauris spaudė dūzgiančio skuterio vairą. Jo izoliacijos indeksas siekė 85, o nuovargis stūmė regėjimų link – Senosios dechlorizacijos stoties propano-azoto rūgšties židinys mintyse šnypštė šiluma, kurios čia, sintetinio asfalto koridoriuose, trūko kaip deguonies. 
+
+– Per daug tikslumo, – murmėjo Vauris, pravažiuodamas pro virtualius reklamos stendus, siūlančius investuoti į Marso žemės ūkį. 
+
+Bauderio ir Ko. krautuvėlėje melsvas barhatas sugerė skuterio padangų šnarėjimą. Bau, buvęs Marso C4 vadovas, pildė silicio tirpalo sistemą ir stebėjo ekraną, kuriame IRC kanale *#budi* degė geltoni pranešimai. 
+
+– Karšto šokolado? – Bau pakėlė akis, žvelgdamas į Vaurio apdulkėjusį švarką. – Kanadietiški sraigtasparniai jau pakeliui į šiaurinius terminalus, o tu vis dar bandai sureguliuoti savo dechlorizacijos bokštą. 
+
+Vauris neatsakė. Jis atsisėdo ant plastiko plokštės, išsitraukė portatyvą ir tiesiog stebėjo, kaip skystis laša į matavimo indą. Tyla buvo tiršta, mechaninė ir utilitari. 
+
+Tuo tarpu 16-ajame viešbučio aukšte Pijus spoksojo į plazminį monitorių. Sienomis lėtai, beveik nejuntamai ropojo vienišas indiškas tarakonas. Kriauklėje kas tris sekundes lašėjo vanduo. Pijus įtraukė RIP cigaretės su alyvų aromatu dūmą, užsimerkė ir leido sistemai pereiti į savireguliacijos ciklą. Aja tuo metu vestibiulyje dėliojo padėklą su triušio troškiniu, jos beremiai akinukai švytėjo blausioje lempos šviesoje, o lūpose tebėraustyvėjo stropi, nieko nežadanti šypsena. Pasaulis sukas toliau – per dolerius, sraigtasparnius, gelžbetonį ir raudoną dulkių sluoksnį.
+
+---
+
