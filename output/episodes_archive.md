@@ -1645,3 +1645,26 @@ Tuo tarpu 16-ajame viešbučio aukšte Pijus spoksojo į plazminį monitorių. S
 
 ---
 
+## [ CIKLAS 179353 ] — 2026-12-23
+- **Faktas:** "Christmas comes early for Spain's El Gordo lottery winners"
+- **Fragmentas:** 206-oji paralelė link Askezi (`fragment_scooter_206`)
+- **Emocinis krūvis:** 0.85 | **Sentimentas:** industrial_paranoia
+
+206-oji paralelė kvepėjo sugedusiu antifrizu ir skrudintų sojų riebalais. Žalsvai elektriniame danguje dešimtys tūkstančių vatuojančių diodų švytino sintetine vaivorykšte, primenančia nusidėvėjusio polimerio plėvelę ant balutės. 
+
+Vauris atsisėdo ant dūzgiančio skuterio sėdynės, kurios vinilas jau seniai buvo įtrūkęs, atvėrumas geltoną poroloną. Pakelėje dumbležiuose burbuliavo klampios išmatos ir prasto kuro degėsiai. Prieš kelias minutes centrinio monitoriaus relė traškėdama pranešė apie silicio tirpalo stoką dešimtajame sektoriuje. Skuterio variklis gausiai vibraciškai atsimušė į šonkaulius. Vauris perjungė svirtį į autopiloto padėtį, pirštu braukdamas per apsinešusį ci-di grotuvo korpusą. Viduje sušvilpė optinė galvutė.
+
+Tuo metu Bauderio krautuvėlėje „Bauder & Co.“ melsvas barhatas sugerė drėgmę iš kondicionieriaus. Bau, buvęs Marso C4 vadovas, pirštais braukė per silicio tirpalo užpildymo sistemos manometrą. Rodyklė staiga suprakaitavo ties kritine riba. 
+
+– Šimtasis koeficientas, – sumurmėjo jis, žiūrėdamas į nešiojamojo portatyvo ekraną, kur spindėjo IRC kanalas `#budi`.
+
+Šiandien Žemės sektoriuje dalino „El Gordo“ loterijos dividendus. Ponia Wau Ku Majų administracijos centre, pataisydama raudonų plaukų aureolę, stebėjo, kaip biogenomų kampuose šviečia švieslentės. Senas Žemės makleris Garletas P., kvepėdamas pigiu odekolonu ir tiesindamas kostiumo siūles, džiaugėsi netikėtu žetonų priplūdimu į sąskaitą. Kalėdiniai pervedimai iš Madrido archyvų pasiekė net Marso C4 kvadratą. 743 biopradų stebėsenos sistemos dzvingtelėjo lyg sužadintos relės. 
+
+Pijus, sėdėdamas 16-ajame viešbučio aukšte ant melsvo senuolių fotelio, stebėjo saulės spindulyje dulkiančias pelenų daleles. Ant sienos, šalia plazminio monitoriaus, lėtai ropojo vienišas indiškas tarakonas. Kriauklėje kas tris sekundes lašėjo surūdijęs čiaupas. Pijus patraukė dūmą iš lengvos RIP cigaretės, kurios alyvų aromatas sumišo su kambario tyla. 
+
+Aja įžengė į vestibiulį nešina padėklu su triušio troškiniu. Beremiai akinukai sušoko nuo šilumos. Ji nusišypsojo Wau Ku, o tuomet atsivertė užrašinę, kurioje kruopščiai brėžė linijas. 
+
+Vaurio skuteris riedėjo per dumbležius. C-di grotuve skambėjo iškraipyti bosai, o mechaninė skuterio šakė cypė kiekvienoje duobėje. Izoliacijos indeksas siekė 85 punktus. Tolumoje, už sintezatorių sugeneruotų vaivorykščių, tamsiame Askezi danguje krito pirmi radioaktyvių dulkių lašai.
+
+---
+

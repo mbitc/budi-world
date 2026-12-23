@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179352,
-  "last_updated": "2026-12-22",
+  "cycle_id": 179353,
+  "last_updated": "2026-12-23",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,8 +23,8 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.5,
-    "dominant_sentiment": "neutral_drift"
+    "emotional_load": 0.85,
+    "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
     "pulse": -0.3,
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_garlet_broker_mars",
-      "chapter": "Bandzinai–Marso ateitis / Bioprimatų streikas",
-      "character_id": "garlet_p",
-      "setting": "Transporteris link Majų centro",
-      "text": "Senas Žemės makleris Garletas P. perskaitė apie Marse dalinamus sklypus ir bandzinų derlių. Persistatęs rankinį laikrodį į Marso laiką ir ausinėse pasileidęs acid jazz, jis skrodė raudonąją atmosferą transporteriu, pasiruošęs kurti kreditus savo žetone."
+      "id": "fragment_scooter_206",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "206-oji paralelė link Askezi",
+      "text": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Pakelėje pasimatė dumbležiai, dvokiantys išmatomis ir prasto kuro degėsiais, o viršuje žaižaravo sintetinės vaivorykštės. Skuterį perjungęs į auto pilotą, Vauris pasinėrė į ci-di grotuvo garsus."
     },
-    "real_world_fact": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
-    "emotional_load": 0.5
+    "real_world_fact": "Christmas comes early for Spain's El Gordo lottery winners",
+    "emotional_load": 0.85
   },
   "characters": [
     {
@@ -51,7 +51,7 @@
       "archetype": "Dechlorizacijos bokšto atsiskyrėlis ir keliautojas",
       "location": "senoji_dechlorizacijos_stotis",
       "dynamic_state": {
-        "fatigue": 96,
+        "fatigue": 100,
         "isolation_index": 85,
         "obsession": "Propano-azoto rūgšties židinio liepsna ir deimantinio laikotarpio prisiminimai"
       },
@@ -73,7 +73,7 @@
       "archetype": "Funkse rekrutas, buvęs Marso C4 vadovas, dabartinis krautuvėlės savininkas",
       "location": "bauder_and_co_krautuvele",
       "dynamic_state": {
-        "fatigue": 96,
+        "fatigue": 100,
         "isolation_index": 40,
         "obsession": "IRC channel #budi, lengvabūdiškas požiūris į gyvenimą ir hormonų auditai"
       },
@@ -94,7 +94,7 @@
       "archetype": "Viešbučio 16-o aukšto algoritmuotojas ir mąstytojas",
       "location": "viesbucio_16_aukstas",
       "dynamic_state": {
-        "fatigue": 96,
+        "fatigue": 100,
         "isolation_index": 90,
         "obsession": "Sąmoningos sistemos sukūrimas ir indiškas tarakonas"
       },
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 96,
+        "fatigue": 100,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -137,7 +137,7 @@
       "archetype": "Senas Žemės makleris ir finansų laimės ieškotojas",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 96,
+        "fatigue": 100,
         "isolation_index": 50,
         "obsession": "Bandzinų plantacijų verslo planas ir kreditai žetone"
       },
@@ -158,7 +158,7 @@
       "archetype": "Aukštojo rango Majų administracijos vadovė",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 96,
+        "fatigue": 100,
         "isolation_index": 35,
         "obsession": "Aukštuomenės elegancija ir senų Žemės ryšių transformacija"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179348,
-      "fact": "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup",
-      "fragment_id": "fragment_pijus_aje_meeting",
-      "summary": "Šešioliktojo aukšto stikliniame vestibiulyje dulkės sėdėjo ant palangių sluoksniu, matuojamu milimetrais. Plazminio monitoriaus karkasas zirzė 50 hercų dažniu, skleisdamas pilkšvą,..."
-    },
-    {
       "cycle": 179349,
       "fact": "Stock markets rally for 3rd straight day after strong earnings results",
       "fragment_id": "fragment_bauder_reception",
@@ -265,6 +259,12 @@
       "fact": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
       "fragment_id": "fragment_garlet_broker_mars",
       "summary": "Transporteris kvepėjo karštu silikonu, sendintu poliesteriu ir dulkėtomis Marso dirvožemio išskalvomis. Garletas P. pasitaisė rankinį laikrodį, perstatydamas mechanizmą iš Žemės ek..."
+    },
+    {
+      "cycle": 179353,
+      "fact": "Christmas comes early for Spain's El Gordo lottery winners",
+      "fragment_id": "fragment_scooter_206",
+      "summary": "206-oji paralelė kvepėjo sugedusiu antifrizu ir skrudintų sojų riebalais. Žalsvai elektriniame danguje dešimtys tūkstančių vatuojančių diodų švytino sintetine vaivorykšte, primenan..."
     }
   ]
 }
