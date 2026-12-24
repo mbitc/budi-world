@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179353,
-  "last_updated": "2026-12-23",
+  "cycle_id": 179354,
+  "last_updated": "2026-12-24",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.85,
+    "emotional_load": 0.8,
     "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_scooter_206",
-      "chapter": "Budi liūdesys",
-      "character_id": "vauris",
-      "setting": "206-oji paralelė link Askezi",
-      "text": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Pakelėje pasimatė dumbležiai, dvokiantys išmatomis ir prasto kuro degėsiais, o viršuje žaižaravo sintetinės vaivorykštės. Skuterį perjungęs į auto pilotą, Vauris pasinėrė į ci-di grotuvo garsus."
+      "id": "fragment_pijus_aje_meeting",
+      "chapter": "Šešioliktas Pijaus aukštas",
+      "character_id": "pijus",
+      "setting": "Viešbučio stiklinis vestibiulis",
+      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
     },
-    "real_world_fact": "Christmas comes early for Spain's El Gordo lottery winners",
-    "emotional_load": 0.85
+    "real_world_fact": "\"Carol of the bells\" returns to Kyiv",
+    "emotional_load": 0.8
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179349,
-      "fact": "Stock markets rally for 3rd straight day after strong earnings results",
-      "fragment_id": "fragment_bauder_reception",
-      "summary": "Bauderio ir Ko. priimamajame melsvas barhatas sugėrė triukšmą, palikdamas tik kondicionieriaus kompresoriaus žemą dūzgimą. Plastiko plokštės ant sienų, smėliuotos per pastaruoju de..."
-    },
-    {
       "cycle": 179350,
       "fact": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "fragment_id": "fragment_vauris_dechloris",
@@ -265,6 +259,12 @@
       "fact": "Christmas comes early for Spain's El Gordo lottery winners",
       "fragment_id": "fragment_scooter_206",
       "summary": "206-oji paralelė kvepėjo sugedusiu antifrizu ir skrudintų sojų riebalais. Žalsvai elektriniame danguje dešimtys tūkstančių vatuojančių diodų švytino sintetine vaivorykšte, primenan..."
+    },
+    {
+      "cycle": 179354,
+      "fact": "\"Carol of the bells\" returns to Kyiv",
+      "fragment_id": "fragment_pijus_aje_meeting",
+      "summary": "Šešioliktame aukšte tyla laikėsi įsikibusi į kiliminės dangos pluoštą. Pijus sėdėjo melsvame senuolių fotelyje, spoksodamas į plazminį monitorių. Ekrano stiklas spinduliavo dulkes,..."
     }
   ]
 }

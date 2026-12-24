@@ -1668,3 +1668,32 @@ Vaurio skuteris riedėjo per dumbležius. C-di grotuve skambėjo iškraipyti bos
 
 ---
 
+## [ CIKLAS 179354 ] — 2026-12-24
+- **Faktas:** ""Carol of the bells" returns to Kyiv"
+- **Fragmentas:** Viešbučio stiklinis vestibiulis (`fragment_pijus_aje_meeting`)
+- **Emocinis krūvis:** 0.8 | **Sentimentas:** industrial_paranoia
+
+Šešioliktame aukšte tyla laikėsi įsikibusi į kiliminės dangos pluoštą. Pijus sėdėjo melsvame senuolių fotelyje, spoksodamas į plazminį monitorių. Ekrano stiklas spinduliavo dulkes, kurios lėtai krito tiesiai į riebaluotą šviesos spindulį. Ant betoninės sienos, greta trūkusio tinko plyšio, rytinių kojų mikrotaktu judėjo indiškas tarakonas. 
+
+– Šimtasis ciklas, – pasakė Pijus, išpūsdamas lengvos RIP cigaretės alyvų aromato dūmą. 
+
+Vestibiulyje prie įėjimo sėdėjo Aja. Berėmiai akinukai slinko žemyn jos nosies tilteliu, kol ji kruopščiai įrašinėjo inventoriaus trūkumus į popierinį sąsiuvinį. Šlapio betono ir rūdžių kvapas per alkūnines ventiliacijos angas sklido iš apačios, bet čia, viršuje, viską dengė karšto šokolado ir virtos mėsos tvaikas. Aja pastatė padėklą ant stalo: keramikiniame dubenėlyje glaudėsi triušio troškinys, o šalia, metaliniame puodelyje, rūko tirštas, riebus karštas šokoladas. 
+
+Pijus paimdavo šaukštą, jo pirštai brūkštelėjo per šaltą metalą. Jo izoliacijos indeksas siekė devyniasdešimt procentų; pasaulis už stiklo buvo tik abstraktus triukšmas.
+
+Tuo metu per portatyvą, kurį Vauris tempėsi per dumbležų zoną, ir per Baus stiklinės stogo krautuvėlės garsiakalbius, kur silicio tirpalo užpildymo sistema dūzgė tonuodama aplinką, nusirito transliacija. Senosios Žemės dažnių juosta atgijo po šešerių metų tylos. 
+
+Kijeve, po subyrėjusio gelžbetonio kupolais, kur radioaktyvios dulkės sėdo ant išdaužytų tramvajaus bėgių, per garsiakalbių tinklelius atskriejo *„Carol of the bells“*. Metaliniai varpelių tonai skambėjo sausai ir aštriai, tarsi dildė, braukianti per surūdijusį plieną. Garletas P., stovėdamas Majų administracijos centre ir tikrindamas kostiumo siūlių tiesumą, trumpam sustingo. Jo portatyve iš ausinių sklido *acid jazz*, bet šis naujas, senojo pasaulio dažnis įsiterpė į ritmą, sukeldamas trumpą rezonansą rankiniame laikrodyje, kuris vis dar rodė Marso laiką.
+
+– Girdisi per toli, – murmėjo Vauris, sėdėdamas Senojoje dechlorizacijos stotyje prie propano-azoto rūgšties židinio. 
+
+Jo degiklis šnypštė, liepsna vilnijo melsvai, šildydama sudrėkusias pirštų pirštines. Kelių šimtų kilometrų atstumu skambantys varpeliai neturėjo jokios praktinės vertės – nei silicio, nei kuro, nei vandens. Tik virpesys švininiame danguje. Bauderis, stovėdamas už savo barhato prekystalio Bauder & Co. krautuvėlėje, žvilgtelėjo pro langą į Marso stiklinį stogą, virš kurio pakibęs Fobas spardė dulkių šešėlius. 
+
+– Vėl kažkas paleido senus archyvus, – pasakė jis, nusijuokdamas sausu, mechaniniu juoku. – Ponia Wau Ku, ar girdite? Žemė siunčia garso bangas. Joms turbūt baigėsi kuras, tai dabar groja metalinėmis skardinėmis.
+
+Ponia Wau Ku, stovėdama šalia su stikline užeigos staliuko prieiga, tik nusišypsojo, jos raudonų plaukų aureolė sužibo po neoninėmis lempomis, o manikiūruotais pirštais ji perbraukė per administracijos prieigos kodą. 
+
+Viršuje, šešioliktame aukšte, Pijus baigė valgyti triušieną. Mėsa buvo kieta, skaidulota, primenanti sintetinį pluoštą. Tarakonas dingo už grindjuostės. Varpelių auras pasiekė ir šį aukštą, virpindamas plazminio monitoriaus stiklą. Aja paėmė tuščią padėklą, jos šypsena buvo nepriekaištinga, o žingsnis – tylus. Pasaulis lėtai sukosi ant savo nusidėvėjusių ašių, o sistema funkcionavo toliau, tikrindama kiekvieno gyvo vieneto temperatūrą ir svorį.
+
+---
+
