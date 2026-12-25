@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179354,
-  "last_updated": "2026-12-24",
+  "cycle_id": 179355,
+  "last_updated": "2026-12-25",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.8,
+    "emotional_load": 0.72,
     "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_aje_meeting",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio stiklinis vestibiulis",
-      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
+      "id": "fragment_wau_ku_meeting",
+      "chapter": "Bioprimatų streikas",
+      "character_id": "wau_ku",
+      "setting": "Majų administracijos centro vestibiulis ir užeigėlė",
+      "text": "Zujant robotams ir kvaksint automatams, Garleto petį palietė manikiūruoti pirštai. Tai buvo Ponia Wau Ku – atpažintas vaikystės draugas Ilis raudonais plaukais. Sėdint užeigėlėje prie besileidžiančios saulės, pokalbis liejosi bendromis formuluotėmis apie transformaciją ir Marso realybę."
     },
-    "real_world_fact": "\"Carol of the bells\" returns to Kyiv",
-    "emotional_load": 0.8
+    "real_world_fact": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "emotional_load": 0.72
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179350,
-      "fact": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "fragment_id": "fragment_vauris_dechloris",
-      "summary": "Švininio atspalvio dangus virš Budi pakraščio laikėsi ant kniedytų plieno sijų, slegiamas trisdešimt penkerių metų nuosprendžio svorio. Senojoje dechlorizacijos stotyje oro slėgis ..."
-    },
-    {
       "cycle": 179351,
       "fact": "Tops and flops: Which AI predictions came true in 2026?",
       "fragment_id": "fragment_wau_ku_meeting",
@@ -265,6 +259,12 @@
       "fact": "\"Carol of the bells\" returns to Kyiv",
       "fragment_id": "fragment_pijus_aje_meeting",
       "summary": "Šešioliktame aukšte tyla laikėsi įsikibusi į kiliminės dangos pluoštą. Pijus sėdėjo melsvame senuolių fotelyje, spoksodamas į plazminį monitorių. Ekrano stiklas spinduliavo dulkes,..."
+    },
+    {
+      "cycle": 179355,
+      "fact": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "fragment_id": "fragment_wau_ku_meeting",
+      "summary": "Majų administracijos centro vestibiulyje dūzgė grindų valymo robotai, savo guminiais šepečiais trindami raudono smėlio apnašas nuo sintetinio marmuro. Švieslentės virš informacijos..."
     }
   ]
 }

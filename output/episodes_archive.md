@@ -1697,3 +1697,32 @@ Viršuje, šešioliktame aukšte, Pijus baigė valgyti triušieną. Mėsa buvo k
 
 ---
 
+## [ CIKLAS 179355 ] — 2026-12-25
+- **Faktas:** "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension"
+- **Fragmentas:** Majų administracijos centro vestibiulis ir užeigėlė (`fragment_wau_ku_meeting`)
+- **Emocinis krūvis:** 0.72 | **Sentimentas:** industrial_paranoia
+
+Majų administracijos centro vestibiulyje dūzgė grindų valymo robotai, savo guminiais šepečiais trindami raudono smėlio apnašas nuo sintetinio marmuro. Švieslentės virš informacijos langelių mirgėjo pranešimais: *„C4 kvadratas tiekimą atnaujino 87 procentais. Paliaubų sutartis ratifikuota dar devyniasdešimt parų. Frontas tyli“*. 
+
+Garletas P. pabarškino pirštu į portatyvo korpusą, tikrindamas rankinio laikrodžio suderinamumą su Marso laiku. Jo kostiumas, nepriekaištingai išlygintas dar nusileidimo platformoje, jau kaupė dulkes ant alkūnių. 
+
+– Paliaubos išlaikytos, – pasakė Garletas, labiau sau nei šalia ant chromuoto užeigos stalo sėdinčiai moteriai. – Sąjungininkai reikalauja pratęsimo. Vamzdynai pamažu praleidžia azotą, bet fronte – tyla. Bent jau popieriuose.
+
+Ponia Wau Ku – Ilis – pakėlė galvą. Jos raudoni plaukai, veikiami sauso Marso kondicionavimo oro, šiek tiek statinosi, bet manikiūruoti pirštai išliko ramybės oazė tarp mechaninio triukšmo. Ji palietė Garleto petį. Prisilietimas buvo lengvas, beveik nejaučiamas per milimetrinio audinio siūlę.
+
+– Transformacija reikalauja tylos, Garletai, – jos balse skambėjo nusistovėjęs administratorės dažnis. – Nesvarbu, ar tai Žemės dumbležiai, ar fronto linijos prie Donecko baseino. Žmonėms reikia pauzės, kad jie spėtų pasirašyti naujus kreditų žetonus.
+
+Tuo tarpu Bauderiui priklausančioje krautuvėlėje „Bauder & Co.“ melsvas barhatas sugerė paskutinius pro stiklinį stogą besiskverbiančius saulės spindulius. Bauderis stebėjo silicio tirpalo užpildymo sistemą, kurios kolba ritmingai burbuliavo. Jo izoliacijos indeksas siekė vos keturiasdešimt – per žemas šiam sektoriui, todėl jis nuolat šypsojosi ir tikrino IRC kanalą #budi. 
+
+– Paliaubos veikia, vyrai, – pranešė jis per portalą Vauriui, sėdinčiam senojoje dechlorizacijos stotyje prie šnypščiančio propano-azoto rūgšties židinio. – Bet koks skirtumas, kiek laiko jie nešaudo, jei silicio atsargos terminaluose baigiasi.
+
+Vauris neatrašė. Jo portatyvas dūzgė ant apsvilusio stalo, šalia kuro talpos. Jo paties nuovargis siekė šimtą procentų – kūnas apsunko, pripratęs prie nuolatinio stoties gaudesio ir švininio dangaus vaizdo pro užnerdintą langą. Jis tik gūžtelėjo pečiais, žiūrėdamas į liepsnos vilnijimą, ir pasuko elektrinio skuterio vairą giliau į stoties tamsą.
+
+Tuo tarpu šešioliktame viešbučio aukšte Pijus rūkė lengvą RIP cigaretę su alyvų aromatu. Melsvas dūmas kilo prie lubų, kur tarp melsvų senuolių fotelių ir plazminio monitoriaus ekrano lėtai kėlėsi vienišas indiškas tarakonas. Čia, viršutiniame taške, spengianti tyla sugėrė visus naujienų pranešimus apie pasirašytas taikos pratęsimo sutartis Žemėje. Aja, atsinešusi padėklą su triušio troškiniu ir beremiais akinukais ant nosies, sustojo tarpduryje.
+
+– Administracija praneša, kad ugnis nutraukta neribotam laikui, – pasakė ji, o jos šypsena priminė mechaninio laikrodžio dantratį.
+
+Pijus nesureagavo. Jo akys sekė tarakono kojelių judėjimą ant grindjuostės. Pasaulis aplinkui traškėjo nuo senstančių relinių jungiklių, bet kol kas viskas dar laikėsi kartu.
+
+---
+
