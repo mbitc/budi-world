@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179356,
-  "last_updated": "2026-12-26",
+  "cycle_id": 179357,
+  "last_updated": "2026-12-27",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.33,
+    "emotional_load": 0.42,
     "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_bauder_reception",
+      "id": "fragment_scooter_206",
       "chapter": "Budi liūdesys",
       "character_id": "vauris",
-      "setting": "Bauderio ir Ko. klientų priimamasis",
-      "text": "Askezyje knibždantis skruzdėlynas konvulsiškai valdė ramybės siekiančius žmones. Vauris įžengė į Bauderio ir Ko. priimamąjį, kur smėliavo plastiko plokštės saulėje virto melsvo barhato fantazija. Įsmukęs į minkštą krėslą su karštu šokoladu, iš pasąmonės išritino klausimą apie Marso bandzinų plantacijas."
+      "setting": "206-oji paralelė link Askezi",
+      "text": "Ankstyvo pavasario rytą žalsvai elektriniam dangui pranešus apie silicio tirpalo stoką, Vauris atsisėdo ant dūzgiančio skuterio. Pakelėje pasimatė dumbležiai, dvokiantys išmatomis ir prasto kuro degėsiais, o viršuje žaižaravo sintetinės vaivorykštės. Skuterį perjungęs į auto pilotą, Vauris pasinėrė į ci-di grotuvo garsus."
     },
-    "real_world_fact": "Sydney records coldest Christmas in 14 years",
-    "emotional_load": 0.33
+    "real_world_fact": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+    "emotional_load": 0.42
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179352,
-      "fact": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
-      "fragment_id": "fragment_garlet_broker_mars",
-      "summary": "Transporteris kvepėjo karštu silikonu, sendintu poliesteriu ir dulkėtomis Marso dirvožemio išskalvomis. Garletas P. pasitaisė rankinį laikrodį, perstatydamas mechanizmą iš Žemės ek..."
-    },
-    {
       "cycle": 179353,
       "fact": "Christmas comes early for Spain's El Gordo lottery winners",
       "fragment_id": "fragment_scooter_206",
@@ -265,6 +259,12 @@
       "fact": "Sydney records coldest Christmas in 14 years",
       "fragment_id": "fragment_bauder_reception",
       "summary": "Sidnėjaus meteorologiniai terminalai į Askezio serverius atsiuntė skaitmeninį protokolą: keturiolika metų nematytas šalčio rekordas Kalėdų dieną. Celsijaus skalė nukrito iki taško,..."
+    },
+    {
+      "cycle": 179357,
+      "fact": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "fragment_id": "fragment_scooter_206",
+      "summary": "206-osios paralelės asfaltas traškėjo po padangomis, skaidydamas druskos ir prasto kuro nuosėdas. Žalsvai elektrinis dangus virš galvos švytėjo įtempta, sterilia danga, o pakelės d..."
     }
   ]
 }

@@ -1757,3 +1757,28 @@ Entropija kilo iki septyniasdešimties procentų. Viskas traškėjo, bet mechani
 
 ---
 
+## [ CIKLAS 179357 ] — 2026-12-27
+- **Faktas:** "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
+- **Fragmentas:** 206-oji paralelė link Askezi (`fragment_scooter_206`)
+- **Emocinis krūvis:** 0.42 | **Sentimentas:** neutral_drift
+
+206-osios paralelės asfaltas traškėjo po padangomis, skaidydamas druskos ir prasto kuro nuosėdas. Žalsvai elektrinis dangus virš galvos švytėjo įtempta, sterilia danga, o pakelės dumbležiai garavo amoniaku ir organiniu tvaiku. Viršutiniame horizonto sluoksnyje, ties modifikuotų plantacijų riba, trumpam įsižiebė sintetinė vaivorykštė – dešimties spalvų spektras, kalibruotas dulkėtam orui ir masiniam regėjimui stimuliuoti. 
+
+Vauris spaudė dūzgiančio skuterio rankeną. Jo pirštai, sudirgę nuo nuolatinio propano-azoto rūgšties garų poveikio, kietai laikė guminius griebtuvus. 99 procentų nuovargio koeficientas sunkiais svoriais slėgė pečius, o izoliacijos indeksas siekė 85 punktus – atstumas nuo bet kokio gyvo pulso tapo fiziniu dydžiu, kurį reikėjo nugalėti gramas po gramo. 
+
+Tuo metu Islamabado biuro uždarymo protokolas, transliuojamas per senus transatlantinius relay tiltus, pasiekė Majų administracijos centrinį vestibiulį. Švieslentės mirktelėjo, išspjaudamos oficialų *Al Jazeera* atsakymą į Pakistano valstybės institucijų sprendimą. Emocinis krūvis 0.42 akimirksniu nusėto ant terminalų ekranų, virsdamas sausais bitais ir biurokratinėmis nuobaudomis. 
+
+Majų administracijos centre Garletas P. tikrino kostiumo siūlių tiesumą. Jo rankinis laikrodis tiksėjo Marso laiku, išmušdamas sekundes su mechaniniu tikslumu, o ausinėse grojo prislopintas acid jazz. Ponia Wau Ku, sėdėdama prie administracinio stalelio su raudonų plaukų aureole aplink smilkinius, švelniu, manikiūruotu pirštu palietė stiklinį paviršių. 
+
+– Informacijos srautas ribojamas, Garletai, – ištarė ji ramia aukštuomenės maniera, akimis sekdama automato kvarksėjimą. – Netgi Žemės archyvuose tiesa dabar matuojama kvadratiniais metrais ir leidimais.
+
+Pijus 16-ajame viešbučio aukšte to nepastebėjo. Jo melsvas senuolių fotelis girgždėjo po kūno svoriu, o melsvas plazminis monitorius švietė į tuščias akis. Ant balintos sienos, visiškai nepaisydamas algoritmo logikos, lėtai ropojo vienišas indiškas tarakonas. Kriauklėje kas tris sekundes lašėjo vanduo – tikslus, mechaninis lašas, matuojantis kambario entropiją. Pijus įtraukė lengvos *RIP* cigaretės dūmo su alyvų aromatu ir išpūtė jį tiesiai į saulės spindulį, kuriame dulkės suspindo kaip mirusios žvaigždutės.
+
+Bauderis tuo metu krautuvėlėje *Bauder & Co.* stebėjo, kaip silicio tirpalo užpildymo sistema pypsi, skaičiuodama paskutinius skysčio lašus. Kondicionierius ūžė tolygiai, palaikydamas dvidešimties laipsnių vėsą virš melsvo barhato stalviršio. 
+
+– Tegul uždarinėja ką nori, – Bauderis nusijuokė, kreipdamasis į nieką per IRC kanalą #budi. – Kol veikia siurbliai ir degalai dega tolygiai, pasaulio pabaiga tėra dar viena techninė ataskaita.
+
+Vauris įvažiavo į kiemą, išjungė skuterio variklį ir pajuto, kaip nutirpusiose rankose nutūpė tyla. Ci-di grotuvas portatyve dar kelias akimirkas praleido mechaninį traškėjimą, kol celiulioidinio disko apsisukimai visiškai sustojo. Silicio stoka danguje pranešė apie naujos dienos pradžią.
+
+---
+
