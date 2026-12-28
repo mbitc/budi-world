@@ -1782,3 +1782,25 @@ Vauris įvažiavo į kiemą, išjungė skuterio variklį ir pajuto, kaip nutirpu
 
 ---
 
+## [ CIKLAS 179358 ] — 2026-12-28
+- **Faktas:** "Recipe: New Year’s Eve lobster summer rolls with caviar and nước chấm"
+- **Fragmentas:** Viešbučio 16-as aukštas (`fragment_pijus_16th_floor`)
+- **Emocinis krūvis:** 0.73 | **Sentimentas:** industrial_paranoia
+
+16-asis viešbučio aukštas kvepėjo sudegusia izoliacija, pelėsiais ir drėgnu betonu. Pijus tūnojo melsvame senuolių fotelyje, kurio atlošas buvo nutrintas iki armatūros tinklo, ir nejudėdamas žiūrėjo į plyšį grindyse. Ten, ant dulkių sluoksnio, lėtai traukėsi indiškas tarakonas – jo chitinicė nugarėlė atspindėjo plazminio monitoriaus blausų švytėjimą. 
+
+Laikrodžio mechanizmo nebuvo. Laiką skaidė tik lašas po lašo iš subraižyto žalvario čiaupo krintantis vanduo. *Toks, tokšt, tokšt.* Intervalas – 3,4 sekundės. 
+
+Pijus pasislinko. Kompiuterio klaviatūra sugirgždėjo po pirštais – silicio dulkės užkimšo tarpo klavišą. Ekrane be perstojo tekėjo kodo eilutės, kuriomis jis bandė apibrėžti absoliučiojo algoritmo ribas. Kitoje patalpos pusėje ant aprūkusio stalviršio gulėjo atverstas plastikuotas lapas, atgabentas iš Žemės logistikos likučių. Ant jo, tarp riebalinių dėmių ir surūdijusių varžtų, buvo išspausdintas Marso užeigų tinklo meniu fragmentas, kurio Pijus nesivargino perskaityti iki galo: *Naujųjų išvakarių omarų suktinukai su ikrais ir nuoc mam padažu*. Emocinis krūvis – 0.73. Receptas reikalavo šviežio ledo ir ryžių popieriaus, kurių šiame sektoriuje nebūta nuo paskutiniojo hidro-transporto gedimo. Čia tebuvo pilkas sintetinis gliukozės tirpalas ir vakarykštis triušio troškinys iš Ajos padėklo.
+
+Tuo metu Bauderis „Bauder & Co.“ krautuvėlėje Marso C4 kvadrate spaudė silicio tirpalo užpildymo sistemos mygtuką. Siurblys dūzgė žemu, dantis tolygiai virpinančiu dažniu. 
+– Izoliacijos indeksas keturiasdešimt, Bau, – per portatyvą pranešė Vauris iš dechlorizacijos stoties, kur jo veidą nušvietė tik propano-azoto rūgšties židinio liepsna. – Degimas stabilus. Bet geležis pamažu pūva.
+– Tebūna pūva, – atsakė Bauderis, pirštu nubraukdamas dulkes nuo kavos aparato valdymo skydelio. Jo atmintyje vis dar kirbėjo IRC kanalo #budi žinutės ir mintys apie lengvabūdiškus hormonų auditus. – Kol silicis nebaigėsi, mes egzistuojame.
+
+Per kelis kilometrus į pietus, Majų administracijos centro vestibiulyje, Garletas P. tikrino savo kostiumo siūlių tiesumą. Ausinėse grojo prislopintas acid jazz, o mechaninis laikrodis jau trečią kartą per valandą koregavosi prie Marso laiko. Ponia Wau Ku, liečiamuoju manikiūruotu pirštu braukdama per stiklinio staliuko prieigą, šypsojosi su rausvų plaukų aureole aplink smilkinius. 
+– Žemės kontraktai nebegalioja, Garletai, – tarė ji ramiu, vėsios salės tonu. – Čia mes skaičiuojame tik biopradų stebėsenos signalus ir ventiliacijos atsparumą.
+
+Viešbučio 16-ajame aukšte Pijus užsitraukė RIP cigaretę. Alyvų dūmas susimaišė su sunkiu kambario tvaiku. Jo pirštai vėl palytėjo klaviatūrą. Algoritmas stringa ties ketvirtąja sąmonės kilpa, o tarakonas jau dingo už grindjuostės, palikdamas po savęs švarų mikro-pėdsaką pelenų sluoksnyje. Vanduo lašėjo toliau.
+
+---
+
