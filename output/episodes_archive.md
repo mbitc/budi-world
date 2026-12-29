@@ -1804,3 +1804,28 @@ Viešbučio 16-ajame aukšte Pijus užsitraukė RIP cigaretę. Alyvų dūmas sus
 
 ---
 
+## [ CIKLAS 179359 ] — 2026-12-29
+- **Faktas:** "Beau Greaves: History-making darts player aiming for world title"
+- **Fragmentas:** Majų administracijos centro vestibiulis ir užeigėlė (`fragment_wau_ku_meeting`)
+- **Emocinis krūvis:** 0.77 | **Sentimentas:** industrial_paranoia
+
+Majų administracijos centro vestibiulyje dešimčių kvadratinių metrų stiklinis stogas praleido ploną, rausvą Marso saulės spindulį. Oras čia kvepėjo sausa sintetine kilimine danga, ozonu ir karštu spausdintuvų tepalu. Per salę zujantys asmens tarptautinio judėjimo robotai kvaksėjo trumpais, metaliniais signalais, fiksuodami praeivių biogenomus.
+
+Garletas P. sugriežtino kostiumo siūlę ties dešiniuoju petimi, patikrino rankinio laikrodžio ciferblatą – Marso laikas reikalavo tikslumo, o portatyve ausinėse toliau grojo monotoniškas *acid jazz* ritmas. Jo kelioninis krepšys gultėlėje prie įėjimo svėrė lygiai dvidešimt du kilogramus. Šalia stovinčių automatų ekranuose mirgėjo tiesioginės transliacijos iš Žemės sporto arenų. Dideliame švieslentės kvadrate blykčiojo antraštė: *Beau Greaves: Istoriją kurianti smiginio žaidėja taikosi į pasaulio titulą*. Skaičiai rodo pataikymo tikslumą – 0.77 procentinės paklaidos koeficientas skriejančiam plienui pasiekus centrinį taikinį. 
+
+Vandens lašas krito į stiklinę užeigos staliuko prieigą. Garletas P. kilstelėjo galvą. 
+
+Jo petį palietė manikiūruoti pirštai. Šalta, tiksli nago plokštelė. 
+
+Tai buvo Ponia Wau Ku. Jos raudonų plaukų aureolė degė dirbtinėje vestibiulio šviesoje. Ilis. Vaikystės draugas iš tų laikų, kai betonas dar nebuvo toks porėtas, o vanduo iš čiaupų bėgo švarus.
+
+– Marso realybė, Garletai, reikalauja mažesnės paklaidos nei tavo portatyvo ritmas, – ji nusišypsojo ramia, nusistovėjusia aukštuomenės maniera, sėsdamasi prie žemo staliuko. – Žiūrėk į ekranus. Ten taikinys nejuda. Čia – juda viskas. Net akmenys po stikliniu stogu slenka trys milimetrai per parą.
+
+Užeigėlėje prie jų stalo automatas kvaksėdamas išspjovė du puodelius sintetinio karšto šokolado. Kvapą gniaužė. Aja, neseniai pervesta į šį sektorių administratorė, stovėjo už baro, stropiai pildydama nurodymus savo beremiuose akiniuose mirksinčiose eilutėse. 
+
+Tuo tarpu šešioliktame viešbučio aukšte Pijus spoksojo į lubas. Jo melsvame senuolių fotelyje dūmė RIP cigaretė su sunkiai pastebimu alyvų aromatu. Sienos kairėje vienišas indiškas tarakonas lėtai ropojo per silicio tinklo plokštę, palikdamas vos matomą riebaluotą pėdsaką. Kriauklėje kas keturias sekundes lašėjo vanduo. 
+
+O toliau, už Majų plantacijų C4 kvadrato ribų, kur Deimas ir Fobas jau kilo virš horizonto, Vauris sėdėjo Senojoje dechlorizacijos stotyje. Jo dešinė ranka spaudė dūzgiančio skuterio vairą, o žvilgsnis nesiskyrė nuo propano-azoto rūgšties židinio liepsnos. Centrinis stoties monitorius dūzgė pranešdamas apie kritinę silicio stoką, bet Vauris tylėjo. Jo izoliacijos indeksas siekė aštuoniasdešimt penkis punktus. Jo pasaulis buvo sudarytas tik iš liepsnos šnypštimo, metalo nuovargio ir tų tolimų, beveik išblėsusių prisiminimų apie miestus, kur žmonės dar taikėsi į taikinius be klaidų.
+
+---
+

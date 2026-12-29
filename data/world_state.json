@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179358,
-  "last_updated": "2026-12-28",
+  "cycle_id": 179359,
+  "last_updated": "2026-12-29",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.73,
+    "emotional_load": 0.77,
     "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_16th_floor",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio 16-as aukštas",
-      "text": "Padžiuvęs tamsaus gymio Pijus tūnojo apleistame 16-o aukšto kambaryje. Kompiuterio tyla ir vandens lašėjimas iš čiaupo skaidė erdvę į mechaniškus laiko intervalus. Pijus sekė akimis vienišą indišką tarakoną, minkė klaviatūrą ir svajojo sukurti sąmoningą absoliuto sistemą."
+      "id": "fragment_wau_ku_meeting",
+      "chapter": "Bioprimatų streikas",
+      "character_id": "wau_ku",
+      "setting": "Majų administracijos centro vestibiulis ir užeigėlė",
+      "text": "Zujant robotams ir kvaksint automatams, Garleto petį palietė manikiūruoti pirštai. Tai buvo Ponia Wau Ku – atpažintas vaikystės draugas Ilis raudonais plaukais. Sėdint užeigėlėje prie besileidžiančios saulės, pokalbis liejosi bendromis formuluotėmis apie transformaciją ir Marso realybę."
     },
-    "real_world_fact": "Recipe: New Year’s Eve lobster summer rolls with caviar and nước chấm",
-    "emotional_load": 0.73
+    "real_world_fact": "Beau Greaves: History-making darts player aiming for world title",
+    "emotional_load": 0.77
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179354,
-      "fact": "\"Carol of the bells\" returns to Kyiv",
-      "fragment_id": "fragment_pijus_aje_meeting",
-      "summary": "Šešioliktame aukšte tyla laikėsi įsikibusi į kiliminės dangos pluoštą. Pijus sėdėjo melsvame senuolių fotelyje, spoksodamas į plazminį monitorių. Ekrano stiklas spinduliavo dulkes,..."
-    },
-    {
       "cycle": 179355,
       "fact": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "fragment_id": "fragment_wau_ku_meeting",
@@ -265,6 +259,12 @@
       "fact": "Recipe: New Year’s Eve lobster summer rolls with caviar and nước chấm",
       "fragment_id": "fragment_pijus_16th_floor",
       "summary": "16-asis viešbučio aukštas kvepėjo sudegusia izoliacija, pelėsiais ir drėgnu betonu. Pijus tūnojo melsvame senuolių fotelyje, kurio atlošas buvo nutrintas iki armatūros tinklo, ir n..."
+    },
+    {
+      "cycle": 179359,
+      "fact": "Beau Greaves: History-making darts player aiming for world title",
+      "fragment_id": "fragment_wau_ku_meeting",
+      "summary": "Majų administracijos centro vestibiulyje dešimčių kvadratinių metrų stiklinis stogas praleido ploną, rausvą Marso saulės spindulį. Oras čia kvepėjo sausa sintetine kilimine danga, ..."
     }
   ]
 }
