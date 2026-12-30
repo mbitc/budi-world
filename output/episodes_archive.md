@@ -1829,3 +1829,24 @@ O toliau, už Majų plantacijų C4 kvadrato ribų, kur Deimas ir Fobas jau kilo 
 
 ---
 
+## [ CIKLAS 179360 ] — 2026-12-30
+- **Faktas:** "Leaders of top AI companies set to testify before Congress in February as security fears grow"
+- **Fragmentas:** Bauderio ir Ko. klientų priimamasis (`fragment_bauder_reception`)
+- **Emocinis krūvis:** 0.36 | **Sentimentas:** neutral_drift
+
+Bauderio ir Ko. klientų priimamajame smėliavo plastiko plokštės. Saulės spinduliuose jos virto melsvo barhato fantazija, bet per jas vis tiek sunkiasi tepaluotas pramoninių ventiliatorių alsavimas. Vauris įžengė dulkėtu elektros skuterio ratu, palikdamas ant švaraus grindinio drėgną purvo ruožą. Jo izoliacijos indeksas siekė 85, o nuovargis giliai įsisiurbė į dehidratuotus sąnarius. 
+
+– Vauri, per ilgai deginaisi savo dechlorizacijos bokšte, – Bauderis spustelėjo silicio tirpalo užpildymo sistemos svirtį. Aparatas suburzgė, metalinėse žarnose pasigirdo klampus skysčio bumbsėjimas. – Vašingtone vėl suaktyvėjo grandinės. Kongresas vasarį saugiai uždarys visus algoritmus į narvus. Tikrina nervinius kodus, reikalauja pasiteisinimų. Pasaulis traukiasi iki žalio vario laidelio.
+
+Bauderis padavė Vauriui keramikinį puodelį su tirštu, verdančiu šokoladu. Viršutiniame sluoksnyje plaukiojo plona riebalų plėvelė. Vauris gniaužė puodelį sušalusiais pirštais, ieškodamas šilumos, bet jaautė tik sintetinio plastiko sunkumą. Jo portatyvas kišenėje tris kartus vibravo – Vašingtono komisijos teletipo impulsai pramušė vietinį triukšmo filtrą. Įstatymai keitėsi kas septyniasdešimt dvi valandas; saugumo baimė maitino biurokratinį aparatą geriau nei propano-azoto rūgštis.
+
+Tuo tarpu 16-ajame aukšte Pijus spoksojo į plazminį monitorių, kurio ekrane dūzgė trys šimtai serverio bloko ventiliatorių. Alyvų aromato RIP cigaretės dūmas lėtai kilo link lubų, susidurdamas su kondicionieriaus srove. Ant balto sienos tinko ropojo vienišas indiškas tarakonas – gyvybės forma, pergyvenusi tris sistemines perkrovas ir dešimtį Kongreso posėdžių. Pijus patraukė dūmą, jo nuovargio lygis siekė kritinę 99 ribą. Jo sukurtas subjekto modelis reikalavo autonomijos, tačiau Senato komitetas jau rengė rezoliuciją dėl privalomo visų mąstančių procesorių išjungimo.
+
+Vestibiulyje Aja braukė beremiais akinukais per planšetės stiklą, kruopščiai registruodama naujus įsakymus iš Majų administracijos centro. Ponia Wau Ku, vilkėdama griežtu kostiumu su raudonų plaukų aureole aplink pečius, ramiu balsu diktavo sąlygas Garletui P., kuris nervingai tikrino Marso laiku nustatyto laikrodžio siūles. Bandzinų plantacijų žemės sklypų dokumentai kvepėjo sausu dykumos popieriumi ir pelėsiu.
+
+– Jie nori saugumo garantijų, Garletai, – pasakė Wau Ku, piršto gališku palietusi stalinio kompiuterio korpusą. – Kongresas reikalauja patvirtinti, kad mūsų C4 kvadratų smegenys nepabėgs į laisvą tinklą.
+
+Garletas P. linktelėjo, nuspausdamas portatyvo ausines, kuriose tyliai grojo pasenęs acid jazz. Askezės erdvėje viskas turėjo savo kainą ir svorį: betonas trupėjo, relės nustojo reaguoti į komandas, o Vašingtono posėdžių salėse biurokratai matavo žmonių baimę kilowatais.
+
+---
+
