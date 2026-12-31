@@ -1850,3 +1850,26 @@ Garletas P. linktelėjo, nuspausdamas portatyvo ausines, kuriose tyliai grojo pa
 
 ---
 
+## [ CIKLAS 179361 ] — 2026-12-31
+- **Faktas:** "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba"
+- **Fragmentas:** Viešbučio stiklinis vestibiulis (`fragment_pijus_aje_meeting`)
+- **Emocinis krūvis:** 0.33 | **Sentimentas:** neutral_drift
+
+Šešioliktas aukštas dvelkė atvėsusiu betonu ir alyvų dūmu. Pijus sėdėjo melsvame senuolių fotelyje, pirštais braukdamas per asmens identifikavimo žetono kraštą. Metalas buvo drėgnas nuo delno prakaito; nuovargis siekė 98 procentus, o izoliacijos indeksas stabiliame trisdešimtmetyje pylė tylą kaip smėlį į skardinę. Sienos plyšiuose ropojo vienišas indiškas tarakonas – jo chitinėlis šnarėjo į tapetų klijų sluoksnį.
+
+Stikliniame vestibiulyje, prie plazminio monitoriaus, kurio šviesa gaiviai apsivėlė aplink berėmius akinius, sėdėjo naujoji administratorė Aja. Ji perbraukė užrašinės lapą kietu pieštuko grafitu ir padėkle atnešė triušio troškinį bei karštą šokoladą. 
+
+– Režimo konversijos modeliai neveikia pagal Karibų baseino algoritmą, – pasakė ji, gurkštelėdama tiršto, klabaus gėrimo, kuris apsivėlė ant lūpų krašto. Pijus linktelėjo, nors jo mintys klaidžiojo toliau už stiklinio lango, kur Marso dulkės ir Žemės geopolitinių ataskaitų nuolaužos trintis kėlė trumpus jungimus sistemos centrinėse magistralėse. Karibų salos, kažkada garsėjusios tabaku ir nepajudinamomis politinėmis struktūromis, dabar ekrane mirgėjo kaip pasenę C4 kvadratų kodo blokai. Vašingtono bandymai pritaikyti naftos valstijų tranzito schemą – tą patinusią Venesuelos kopiją – Kubos granito sienose subyrėjo į smulkias silicio nuolaužas. Senos doktrinos neturėjo frikcijos. 
+
+– Jie nori pakeisti viršūnę per trisdešimt dienų, neskaidydami bazinio kodo, – Pijus užrūkė RIP cigaretę, leisdamas dūmui nusėsti ant palangės. 
+
+Tuo metu Bauderis savo krautuvėlėje stebėjo silicio tirpalo užpildymo sistemą. IRC kanalas `#budi` pylė pranešimus apie hormonų auditus ir nutrūkusius kabelius Dechlorizacijos stotyje, kur Vauris, suspaudęs dūzgiančio skuterio vairą, spoksojo į propano-azoto rūgšties židinio liepsną. Vaurio nuovargis – lygiai 98 procentai – vibracija prisišliejo prie portatyvo korpuso. 
+
+– Nėra jokios Venesuelos formulės salose, Bau, – spausdamas klavišus pranešė Vauris per vietinį tinklą. – Ten cementas per senas. Ir cukranendrės šaknys remiasi į branduolinį šachtos pamatą. Jokie dekretai neišmuš jų iš tų pačių vėžių.
+
+Bauderis tik prunkštelėjo, nusukdamas kavos aparato slėgio vožtuvą. Garletas P., sėdėdamas Majų administracijos centre ir tikrindamas kostiumo siūlių tiesumą pagal Marso laiką, klausėsi *acid jazz*, bet jo portatyvo baterija jau mirgėjo geltona spalva. Ponia Wau Ku, švelniai prisilietusi manikiūruotu pirštu prie Garleto peties, priminė, kad jokie atvežtiniai perversmo planai nepadengia vietinių biogenomų defektų.
+
+Pijus pabaigė troškinį. Aliuminio šaukštas atsimušė į lėkštės dugną. Aja uždarė užrašinę. Sistema tylėjo, skaičiuodama entropiją, kurioje jokie iš vanilinių kabinetų atsiųsti scenarijai neįgavo svorio.
+
+---
+
