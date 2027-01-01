@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179361,
-  "last_updated": "2026-12-31",
+  "cycle_id": 179362,
+  "last_updated": "2027-01-01",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,7 +23,7 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.33,
+    "emotional_load": 0.42,
     "dominant_sentiment": "neutral_drift"
   },
   "external_signal": {
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_pijus_aje_meeting",
-      "chapter": "Šešioliktas Pijaus aukštas",
-      "character_id": "pijus",
-      "setting": "Viešbučio stiklinis vestibiulis",
-      "text": "Stikliniame vestibiulyje prie plazminio monitoriaus sėdėjo šatenė Aja berėmiais akinukais. Pijui nusileidus, ji prisistatė esanti naujoji administratorė. Vėliau Aja atnešė triušio troškinį ir karštą šokoladą, o Pijus nuklydo į idiliškas vakarienės fantazijas."
+      "id": "fragment_vauris_dechloris",
+      "chapter": "Budi liūdesys",
+      "character_id": "vauris",
+      "setting": "Senoji dechlorizacijos stotis, Budi pakraštys",
+      "text": "Po švininio atspalvio sukaustytu dangumi driekėsi surūdijusio geležies miestas. Sename dechlorizacijos bokšte Vaurio beprasmiškos dienos slinko lėtai, kaip rytais blėstantis rūkas. Buveinės viduryje visada šnypšdavo propano-azoto rūgšties židinys, slopinamai ramindamas praeities ilgesį."
     },
-    "real_world_fact": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
-    "emotional_load": 0.33
+    "real_world_fact": "In rare move, Trump administration continues TPS legal status for Ukraine",
+    "emotional_load": 0.42
   },
   "characters": [
     {
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179357,
-      "fact": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "fragment_id": "fragment_scooter_206",
-      "summary": "206-osios paralelės asfaltas traškėjo po padangomis, skaidydamas druskos ir prasto kuro nuosėdas. Žalsvai elektrinis dangus virš galvos švytėjo įtempta, sterilia danga, o pakelės d..."
-    },
-    {
       "cycle": 179358,
       "fact": "Recipe: New Year’s Eve lobster summer rolls with caviar and nước chấm",
       "fragment_id": "fragment_pijus_16th_floor",
@@ -265,6 +259,12 @@
       "fact": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
       "fragment_id": "fragment_pijus_aje_meeting",
       "summary": "Šešioliktas aukštas dvelkė atvėsusiu betonu ir alyvų dūmu. Pijus sėdėjo melsvame senuolių fotelyje, pirštais braukdamas per asmens identifikavimo žetono kraštą. Metalas buvo drėgna..."
+    },
+    {
+      "cycle": 179362,
+      "fact": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "fragment_id": "fragment_vauris_dechloris",
+      "summary": "Senojo dechlorizacijos bokšto betoninėse siūlėse džiūvo drėgmė. Vauris sėdėjo ant apverstos kuro talpos, blauzdomis jausdamas pulsuojantį propano-azoto rūgšties židinio karštį. Šny..."
     }
   ]
 }

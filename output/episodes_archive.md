@@ -1873,3 +1873,22 @@ Pijus pabaigė troškinį. Aliuminio šaukštas atsimušė į lėkštės dugną.
 
 ---
 
+## [ CIKLAS 179362 ] — 2027-01-01
+- **Faktas:** "In rare move, Trump administration continues TPS legal status for Ukraine"
+- **Fragmentas:** Senoji dechlorizacijos stotis, Budi pakraštys (`fragment_vauris_dechloris`)
+- **Emocinis krūvis:** 0.42 | **Sentimentas:** neutral_drift
+
+Senojo dechlorizacijos bokšto betoninėse siūlėse džiūvo drėgmė. Vauris sėdėjo ant apverstos kuro talpos, blauzdomis jausdamas pulsuojantį propano-azoto rūgšties židinio karštį. Šnypštimas slopino kitus garsus – išorėje, po švininiu Budi pakraščio dangumi, vėl smulkiai dulkėjo radioaktyvus suodžių lietus, aplipęs surūdijusį geležies miestą. 
+
+Portatyvo ekrane mirgėjo biurokratinė eilutė. Administracijos algoritmai, nusileidę per subalansuotą tarpžemyninį kanalą, patvirtino tęstinį TPS statusą Ukrainos sektoriaus darbininkams. Žinutės svoris siekė 0.42 punkto emocinio krūvio – sausas, neliečiamas skaičius, kurio Vaurio nuovargis nebesugebėjo absorbuoti. Jo izoliacijos indeksas stovėjo ties 85, o deimantinio laikotarpio prisiminimai traukėsi į smegenų žievės pakraščius kaip apdegusi plėvelė.
+
+– Duomenys atnaujinti, – pranešė mechaninis balsas iš stoties centrinio monitoriaus, pranešdamas apie silicio stoką. 
+
+Vauris nesureagavo. Jo pirštai, atpratę nuo bet kokio žmogiško prisilietimo, spaudė dūzgiančio skuterio vairą. Baterijos lygis rodo 14 procentų. Pakanka nusigauti iki 206-osios paralelės dumbležų, kur Bauderis (Bau) savo krautuvėlėje veikiausiai jau jungia silicio tirpalo užpildymo sistemą. Bauderio nuovargis siekė tokius pačius 98 punkterus, bet jo izoliacijos indeksas laikėsi ties 40 – tikriausiai dėl IRC kanalo `#budi` nuolatinio birzgimo ir karšto šokolado aparato nuosėdų.
+
+Tuo tarpu 16-ajame viešbučio aukšte Pijus spoksojo į plazminį monitorių. Jo melsvas senuolių fotelis kvepėjo lengva RIP cigarete su alyvų aromatu. Sienomis lėtai, skaičiuodamas centimetrus, ropojo vienišas indiškas tarakonas – vienintelė gyva būtybė, atitinkanti Pijaus sąmoningos sistemos reikalavimus. Vestibiulyje Aja tuo metu dėliojo padėklą su triušio troškiniu, jos beremiai akinukai šiek tiek rasojo nuo šilumos. 
+
+Majų administracijos centre ponia Wau Ku (Ilis), su raudonų plaukų aureole aplink smilkinius, palietė Garleto P. petį. Garletas, tikrindamas savo kostiumo siūlių tiesumą ir Marso laiku suderintą rankinį laikrodį, klausėsi acid jazz per portatyvo ausines. Bandzinų plantacijų verslo planas 743 biopradų stebėsenos sistemoje tiksėjo be trikdžių. Dokumentai buvo patvirtinti. Teisiniai statusai nesikeitė. Švininis dangus virš jų galvų išliko plokščias, nepermatomas ir nejudrus.
+
+---
+
