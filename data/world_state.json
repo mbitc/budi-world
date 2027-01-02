@@ -1,6 +1,6 @@
 {
-  "cycle_id": 179362,
-  "last_updated": "2027-01-01",
+  "cycle_id": 179363,
+  "last_updated": "2027-01-02",
   "narrative_arc": {
     "title": "Askezi: Budi ir Marso fragmentai",
     "current_milestone_index": 0,
@@ -23,8 +23,8 @@
     ]
   },
   "telemetry": {
-    "emotional_load": 0.42,
-    "dominant_sentiment": "neutral_drift"
+    "emotional_load": 0.79,
+    "dominant_sentiment": "industrial_paranoia"
   },
   "external_signal": {
     "pulse": -0.3,
@@ -35,14 +35,14 @@
   },
   "current_episode": {
     "fragment": {
-      "id": "fragment_vauris_dechloris",
-      "chapter": "Budi liūdesys",
-      "character_id": "vauris",
-      "setting": "Senoji dechlorizacijos stotis, Budi pakraštys",
-      "text": "Po švininio atspalvio sukaustytu dangumi driekėsi surūdijusio geležies miestas. Sename dechlorizacijos bokšte Vaurio beprasmiškos dienos slinko lėtai, kaip rytais blėstantis rūkas. Buveinės viduryje visada šnypšdavo propano-azoto rūgšties židinys, slopinamai ramindamas praeities ilgesį."
+      "id": "fragment_garlet_broker_mars",
+      "chapter": "Bandzinai–Marso ateitis / Bioprimatų streikas",
+      "character_id": "garlet_p",
+      "setting": "Transporteris link Majų centro",
+      "text": "Senas Žemės makleris Garletas P. perskaitė apie Marse dalinamus sklypus ir bandzinų derlių. Persistatęs rankinį laikrodį į Marso laiką ir ausinėse pasileidęs acid jazz, jis skrodė raudonąją atmosferą transporteriu, pasiruošęs kurti kreditus savo žetone."
     },
-    "real_world_fact": "In rare move, Trump administration continues TPS legal status for Ukraine",
-    "emotional_load": 0.42
+    "real_world_fact": "In pictures: World rings in new year with spectacular celebrations",
+    "emotional_load": 0.79
   },
   "characters": [
     {
@@ -51,7 +51,7 @@
       "archetype": "Dechlorizacijos bokšto atsiskyrėlis ir keliautojas",
       "location": "senoji_dechlorizacijos_stotis",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 85,
         "obsession": "Propano-azoto rūgšties židinio liepsna ir deimantinio laikotarpio prisiminimai"
       },
@@ -73,7 +73,7 @@
       "archetype": "Funkse rekrutas, buvęs Marso C4 vadovas, dabartinis krautuvėlės savininkas",
       "location": "bauder_and_co_krautuvele",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 40,
         "obsession": "IRC channel #budi, lengvabūdiškas požiūris į gyvenimą ir hormonų auditai"
       },
@@ -94,7 +94,7 @@
       "archetype": "Viešbučio 16-o aukšto algoritmuotojas ir mąstytojas",
       "location": "viesbucio_16_aukstas",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 90,
         "obsession": "Sąmoningos sistemos sukūrimas ir indiškas tarakonas"
       },
@@ -116,7 +116,7 @@
       "archetype": "Naujoji viešbučio administratorė",
       "location": "viesbucio_vestibiulis_ir_kavinuke",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 30,
         "obsession": "Stropus nurodymų vykdymas ir grakšti tvarka"
       },
@@ -137,7 +137,7 @@
       "archetype": "Senas Žemės makleris ir finansų laimės ieškotojas",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 50,
         "obsession": "Bandzinų plantacijų verslo planas ir kreditai žetone"
       },
@@ -158,7 +158,7 @@
       "archetype": "Aukštojo rango Majų administracijos vadovė",
       "location": "maju_administracijos_centras",
       "dynamic_state": {
-        "fatigue": 98,
+        "fatigue": 100,
         "isolation_index": 35,
         "obsession": "Aukštuomenės elegancija ir senų Žemės ryšių transformacija"
       },
@@ -237,12 +237,6 @@
   ],
   "history": [
     {
-      "cycle": 179358,
-      "fact": "Recipe: New Year’s Eve lobster summer rolls with caviar and nước chấm",
-      "fragment_id": "fragment_pijus_16th_floor",
-      "summary": "16-asis viešbučio aukštas kvepėjo sudegusia izoliacija, pelėsiais ir drėgnu betonu. Pijus tūnojo melsvame senuolių fotelyje, kurio atlošas buvo nutrintas iki armatūros tinklo, ir n..."
-    },
-    {
       "cycle": 179359,
       "fact": "Beau Greaves: History-making darts player aiming for world title",
       "fragment_id": "fragment_wau_ku_meeting",
@@ -265,6 +259,12 @@
       "fact": "In rare move, Trump administration continues TPS legal status for Ukraine",
       "fragment_id": "fragment_vauris_dechloris",
       "summary": "Senojo dechlorizacijos bokšto betoninėse siūlėse džiūvo drėgmė. Vauris sėdėjo ant apverstos kuro talpos, blauzdomis jausdamas pulsuojantį propano-azoto rūgšties židinio karštį. Šny..."
+    },
+    {
+      "cycle": 179363,
+      "fact": "In pictures: World rings in new year with spectacular celebrations",
+      "fragment_id": "fragment_garlet_broker_mars",
+      "summary": "Transporteris spaudė dulkes per C4 kvadratą. Marso stiklinis stogas trūkinėjo nuo temperatūros svyravimų, o horizontas degė oranžine spalva. Naujųjų metų naktis Žemėje spindėjo pir..."
     }
   ]
 }

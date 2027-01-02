@@ -1892,3 +1892,32 @@ Majų administracijos centre ponia Wau Ku (Ilis), su raudonų plaukų aureole ap
 
 ---
 
+## [ CIKLAS 179363 ] — 2027-01-02
+- **Faktas:** "In pictures: World rings in new year with spectacular celebrations"
+- **Fragmentas:** Transporteris link Majų centro (`fragment_garlet_broker_mars`)
+- **Emocinis krūvis:** 0.79 | **Sentimentas:** industrial_paranoia
+
+Transporteris spaudė dulkes per C4 kvadratą. Marso stiklinis stogas trūkinėjo nuo temperatūros svyravimų, o horizontas degė oranžine spalva. Naujųjų metų naktis Žemėje spindėjo pirotechnikos blyksniais, bet ekrano pikseliai švytėjo tik perdegusiu siliciu ir dulkėmis.
+
+Garletas P. pataisė kostiumo apykaklę, kad siūlės neįpjautų dehidratuotos odos. Jo rankinis laikrodis tiksėjo 00:00 Žemės laiku, nors Marso diena traukėsi lėtai, kaip šaltas gamyklinis tepalas. Ausinėse skambėjo acid jazz – metaliniai bosai ir traškantys ritmai slopino purvo siurblių gaudesį už briaunos. 
+
+– Sklypai derlingi, – pasakė ponia Wau Ku, liesdama jo petį manikiūruotu, vėsiu pirštu. Jos raudonų plaukų aureolė degė silpnoje neoninėje šviesoje. – Bandzinai auga greitai. Žemė reikalavo per daug mokesčių, Garletai. Čia mokate tik už orą, kurį kvėpuojate.
+
+Garletas P. linktelėjo ir paspaudė žetono klavišą. Jo portatyvas rodė kreditų likutį: 0.79. Skaičius mirgėjo, pranešdamas apie minimalų rezervą, kurio vos pakaks grįžimui į bazę.
+
+Tuo tarpu 16-ajame viešbučio aukšte Pijus spoksojo į plazminį monitorių. Langas rasojo nuo drėgmės. Ant palangės pūpsojo peleninė su RIP cigarečių nuorūkomis, skleidžiančiomis salstelėjusį alyvų dūmą. Sienos plyšiu judėjo vienišas indiškas tarakonas – jo chitininis šarvas atspindėjo blyksnius iš tolimų monitorių, rodančių Naujųjų metų fejerverkus virš Atlanto korporacijų bokštų.
+
+– Algoritmas veikia, – tarė Pijus į tuštumą. – Sistema skaičiuoja metus pagal sudegusio kuro tonas.
+
+Vestibiulyje Aja dėliojo padėklą su triušio troškiniu ir beremiais akinukais stebėjo, kaip lėtai sukasi sena ventiliacijos sklendė. Jos izoliacijos indeksas siekė trisdešimt, bet nuovargis spaudė smilkinius. Karštas šokoladas garavo stiklinėje, skleisdamas cukraus ir pramoninio pieno kvapą.
+
+Tolumoje, Bauderio ir Ko. priimamajame, Bau valė silicio tirpalo užpildymo sistemą. Mechanizmas dūzgė tonu žemiau nei įprastai.
+
+– Žemė švenčia, – pasakė Bau, spoksodamas į IRC langelį kanale `#budi`. – Šaudo pirotechniką į ozono skyles. Kvaila chemija.
+
+Vauris sėdėjo Senojoje dechlorizacijos stotyje, spausdamas dūzgiančio skuterio vairą. Propano-azoto rūgšties židinys šnypštė, mesdamas į tamsą žalsvus liepsnos liežuvius. Jo nuovargis pasiekė šimtą balų – kūnas sėdo ant betono grindų kaip nusidėvėjęs guolis. Portatyvo ci-di grotuvas sukosi be garso, tik relinės jungiklių galvutės traškėjo ritmiškai, skaičiuodamos paskutines sekundes iki naujo ciklo pradžios.
+
+Pasaulis nesustojo. Jis tik pakeitė pavarą.
+
+---
+
